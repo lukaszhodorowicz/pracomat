@@ -1,0 +1,993 @@
+{
+ "data": [
+  {
+   "guid": "049f49c7-6e9d-4587-bae1-dcc6a108203d",
+   "slug": "in4ge-sp-z-o-o--it-performance-manager-warszawa-pm",
+   "title": "IT Performance Manager",
+   "workplaceType": "remote",
+   "workingTime": "b2b_contract",
+   "experienceLevel": "mid",
+   "category": {
+    "key": "pm",
+    "parentKey": null
+   },
+   "city": "Warszawa",
+   "street": "-",
+   "latitude": 52.2296756,
+   "longitude": 21.0122287,
+   "isRemoteInterview": false,
+   "companyName": "in4ge sp. z o.o.",
+   "companyLogoThumbUrl": "https://imgproxy.justjoinit.tech/Kk4T34oI1IhtFOjPyyLVzZXDv7Su7P17j-dd2v0CHTU/h:200/w:200/plain/https://public.justjoin.it/companies/logos/original/350c50ee2a28c15cd47b0a812e9f777b7afb153a.png",
+   "publishedAt": "2026-11-20T10:40:00.3683102Z",
+   "isOpenToHireUkrainians": false,
+   "locations": [
+    {
+     "city": "Warszawa",
+     "street": "-",
+     "latitude": 52.2296756,
+     "longitude": 21.0122287,
+     "slug": "in4ge-sp-z-o-o--it-performance-manager-warszawa-pm"
+    },
+    {
+     "city": "Katowice",
+     "street": "-",
+     "latitude": 50.26489189999999,
+     "longitude": 19.0237815,
+     "slug": "in4ge-sp-z-o-o--it-performance-manager-katowice-pm"
+    },
+    {
+     "city": "Poznań",
+     "street": "-",
+     "latitude": 52.40567859999999,
+     "longitude": 16.9312766,
+     "slug": "in4ge-sp-z-o-o--it-performance-manager-poznan-pm"
+    },
+    {
+     "city": "Wrocław",
+     "street": "-",
+     "latitude": 51.10929480000001,
+     "longitude": 17.0386019,
+     "slug": "in4ge-sp-z-o-o--it-performance-manager-wroclaw-pm"
+    },
+    {
+     "city": "Łódź",
+     "street": "-",
+     "latitude": 51.7592924,
+     "longitude": 19.4558778,
+     "slug": "in4ge-sp-z-o-o--it-performance-manager-lodz-pm"
+    }
+   ],
+   "employmentTypes": [
+    {
+     "from": 25200.0,
+     "fromPerUnit": 150.0,
+     "to": 28560.0,
+     "toPerUnit": 170.0,
+     "currency": "PLN",
+     "currencySource": "original",
+     "type": "b2b",
+     "unit": "Hour",
+     "gross": false
+    },
+    {
+     "from": 6299.0,
+     "fromPerUnit": 37.4934386482365,
+     "to": 7139.0,
+     "toPerUnit": 42.4925638013347,
+     "currency": "USD",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Hour",
+     "gross": false
+    },
+    {
+     "from": 5721.0,
+     "fromPerUnit": 34.0537595350527,
+     "to": 6484.0,
+     "toPerUnit": 38.59426080639306,
+     "currency": "EUR",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Hour",
+     "gross": false
+    },
+    {
+     "from": 5293.0,
+     "fromPerUnit": 31.5079715167938,
+     "to": 5999.0,
+     "toPerUnit": 35.70903438569964,
+     "currency": "CHF",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Hour",
+     "gross": false
+    },
+    {
+     "from": 4776.0,
+     "fromPerUnit": 28.42631898120075,
+     "to": 5412.0,
+     "toPerUnit": 32.21649484536085,
+     "currency": "GBP",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Hour",
+     "gross": false
+    }
+   ],
+   "requiredSkills": [
+    {
+     "skillId": "eba09642-a84d-4319-91b3-0c40dc0e5453",
+     "name": "KPI Reporting",
+     "level": 4,
+     "group": null
+    },
+    {
+     "skillId": "7d819dbc-7275-4ac7-94c4-4d9244be94ab",
+     "name": "Insurance Industry",
+     "level": 4,
+     "group": null
+    },
+    {
+     "skillId": "6805407b-bf74-4f50-b531-6f8ef3fed5d7",
+     "name": "Stakeholder Management",
+     "level": 4,
+     "group": null
+    },
+    {
+     "skillId": "241f38d1-896f-4bea-aeae-d29117665aaf",
+     "name": "Change Management",
+     "level": 4,
+     "group": null
+    },
+    {
+     "skillId": "4f825680-3b84-4b16-ac3a-a0973563dbbf",
+     "name": "DevSecOps",
+     "level": 3,
+     "group": null
+    },
+    {
+     "skillId": "cae8c494-83b2-44bf-9950-9220158bb255",
+     "name": "Performance Management",
+     "level": 3,
+     "group": null
+    },
+    {
+     "skillId": "56771f39-e540-4ec1-a5a9-c007c18cefec",
+     "name": "Claude",
+     "level": 3,
+     "group": null
+    }
+   ],
+   "niceToHaveSkills": [],
+   "languages": [
+    {
+     "code": "en",
+     "level": "C1"
+    }
+   ],
+   "isPromoted": false,
+   "isSuperOffer": false,
+   "applyMethod": "external",
+   "applyUrl": "https://in4ge.traffit.com/public/form/a/9964fe8fd4f95741e0e756c3e98015934f666453",
+   "lastPublishedAt": "2026-11-10T10:37:46.322528Z",
+   "expiredAt": "2026-12-31T22:59:59.999Z",
+   "companyProfileSlug": null,
+   "hybridWorkSchedule": null
+  },
+  {
+   "guid": "f90d70c4-cdc8-46f1-8c4e-fdde100d53c2",
+   "slug": "reffine-project-manager-warszawa-pm-8a12a4d0",
+   "title": "Project Manager",
+   "workplaceType": "remote",
+   "workingTime": "b2b_contract",
+   "experienceLevel": "mid",
+   "category": {
+    "key": "pm",
+    "parentKey": null
+   },
+   "city": "Warszawa",
+   "street": "Chocimska",
+   "latitude": 52.2099515,
+   "longitude": 21.0232475,
+   "isRemoteInterview": false,
+   "companyName": "Reffine",
+   "companyLogoThumbUrl": "https://imgproxy.justjoinit.tech/jkd69TlqNxq0mvhHqZdR4MeA3dN5_XcskS_OvDeD4jA/h:200/w:200/plain/https://public.rocketjobs.pl/companies/logos/original/81f603111c1cd40d7cd85133c40046a5cda71ff8.png",
+   "publishedAt": "2026-11-20T10:40:00.3643927Z",
+   "isOpenToHireUkrainians": false,
+   "locations": [
+    {
+     "city": "Warszawa",
+     "street": "Chocimska",
+     "latitude": 52.2099515,
+     "longitude": 21.0232475,
+     "slug": "reffine-project-manager-warszawa-pm-8a12a4d0"
+    }
+   ],
+   "employmentTypes": [
+    {
+     "from": 13000.0,
+     "fromPerUnit": 13000.0,
+     "to": 15000.0,
+     "toPerUnit": 15000.0,
+     "currency": "PLN",
+     "currencySource": "original",
+     "type": "b2b",
+     "unit": "Month",
+     "gross": false
+    },
+    {
+     "from": 3262.0,
+     "fromPerUnit": 3262.069657733614,
+     "to": 3764.0,
+     "toPerUnit": 3763.92652815417,
+     "currency": "USD",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Month",
+     "gross": false
+    },
+    {
+     "from": 2950.0,
+     "fromPerUnit": 2949.85250737463,
+     "to": 3404.0,
+     "toPerUnit": 3403.67597004765,
+     "currency": "EUR",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Month",
+     "gross": false
+    },
+    {
+     "from": 2730.0,
+     "fromPerUnit": 2730.060061321346,
+     "to": 3150.0,
+     "toPerUnit": 3150.06930152463,
+     "currency": "CHF",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Month",
+     "gross": false
+    },
+    {
+     "from": 2465.0,
+     "fromPerUnit": 2465.062479852856,
+     "to": 2844.0,
+     "toPerUnit": 2844.30286136868,
+     "currency": "GBP",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Month",
+     "gross": false
+    }
+   ],
+   "requiredSkills": [
+    {
+     "skillId": "9a74dd17-b51b-4f53-8a1e-2825d58e4b73",
+     "name": "Project Management",
+     "level": 3,
+     "group": null
+    }
+   ],
+   "niceToHaveSkills": [],
+   "languages": [],
+   "isPromoted": false,
+   "isSuperOffer": false,
+   "applyMethod": "external",
+   "applyUrl": "https://reffine.peopleforce.io/careers/v/247563-project-manager?source_id=31188",
+   "lastPublishedAt": "2026-10-23T10:35:52.874185Z",
+   "expiredAt": "2026-11-22T10:35:52.874185Z",
+   "companyProfileSlug": null,
+   "hybridWorkSchedule": null
+  },
+  {
+   "guid": "d436be0b-4927-4686-9e6f-15d1138fc44f",
+   "slug": "antal-sp-z-o-o--mid-software-engineer-backend-engineer---ai-platform-warszawa-ai",
+   "title": "Mid Software Engineer / Backend Engineer – AI Platform",
+   "workplaceType": "remote",
+   "workingTime": "full_time",
+   "experienceLevel": "mid",
+   "category": {
+    "key": "ai",
+    "parentKey": null
+   },
+   "city": "Warszawa",
+   "street": "Centrum",
+   "latitude": 52.23584,
+   "longitude": 21.011959,
+   "isRemoteInterview": false,
+   "companyName": "Antal Sp. z o.o.",
+   "companyLogoThumbUrl": "https://imgproxy.justjoinit.tech/Uz1m_KrR3VkxVrveY67-9ecouh8wUIiDYE7QBm3PNvk/h:200/w:200/plain/https://public.justjoin.it/companies/logos/original/2e0080af317134208fe254c324f6c759a522bc1f.png",
+   "publishedAt": "2026-11-20T10:35:02.4476527Z",
+   "isOpenToHireUkrainians": false,
+   "locations": [
+    {
+     "city": "Warszawa",
+     "street": "Centrum",
+     "latitude": 52.23584,
+     "longitude": 21.011959,
+     "slug": "antal-sp-z-o-o--mid-software-engineer-backend-engineer---ai-platform-warszawa-ai"
+    }
+   ],
+   "employmentTypes": [
+    {
+     "from": null,
+     "fromPerUnit": null,
+     "to": null,
+     "toPerUnit": null,
+     "currency": "GBP",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "month",
+     "gross": false
+    },
+    {
+     "from": null,
+     "fromPerUnit": null,
+     "to": null,
+     "toPerUnit": null,
+     "currency": "USD",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "month",
+     "gross": false
+    },
+    {
+     "from": null,
+     "fromPerUnit": null,
+     "to": null,
+     "toPerUnit": null,
+     "currency": "CHF",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "month",
+     "gross": false
+    },
+    {
+     "from": null,
+     "fromPerUnit": null,
+     "to": null,
+     "toPerUnit": null,
+     "currency": "EUR",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "month",
+     "gross": false
+    },
+    {
+     "from": null,
+     "fromPerUnit": null,
+     "to": null,
+     "toPerUnit": null,
+     "currency": "PLN",
+     "currencySource": "original",
+     "type": "b2b",
+     "unit": "month",
+     "gross": false
+    }
+   ],
+   "requiredSkills": [
+    {
+     "skillId": "4895711f-9a55-4045-98b3-63bbaf9ccd84",
+     "name": "AI",
+     "level": 5,
+     "group": null
+    },
+    {
+     "skillId": "c7fe4cf1-6da4-4a99-abb1-6bec33ec5dc1",
+     "name": "Java",
+     "level": 3,
+     "group": null
+    },
+    {
+     "skillId": "cfffe232-fe72-4555-b8d5-5cd1974d9343",
+     "name": "JavaScript",
+     "level": 3,
+     "group": null
+    },
+    {
+     "skillId": "e07ae37c-51da-4b35-b067-0e7f95d61039",
+     "name": "Python",
+     "level": 3,
+     "group": null
+    }
+   ],
+   "niceToHaveSkills": [],
+   "languages": [],
+   "isPromoted": false,
+   "isSuperOffer": false,
+   "applyMethod": "external",
+   "applyUrl": "https://antalpl.traffit.com/public/form/a/1fdb3487b203942593d7942feb7e314b485266484139733d?source=justjoin.it",
+   "lastPublishedAt": "2026-10-16T10:31:38.785372Z",
+   "expiredAt": "2026-12-31T22:59:59.999Z",
+   "companyProfileSlug": null,
+   "hybridWorkSchedule": null
+  },
+  {
+   "guid": "5f502457-d003-4fdd-923a-6ad39ac06ab3",
+   "slug": "n-ix-senior-leader-kotlin-engineer-krakow-data",
+   "title": "Senior Leader Kotlin Engineer",
+   "workplaceType": "remote",
+   "workingTime": "full_time",
+   "experienceLevel": "senior",
+   "category": {
+    "key": "data",
+    "parentKey": null
+   },
+   "city": "Kraków",
+   "street": "Zabłocie 43A",
+   "latitude": 50.04921530000001,
+   "longitude": 19.9659287,
+   "isRemoteInterview": false,
+   "companyName": "N-iX",
+   "companyLogoThumbUrl": "https://imgproxy.justjoinit.tech/ReZztNiMSyLpQuFvNaj-08M_xcU2ipqEZoEvO_kfHx8/h:200/w:200/plain/https://public.justjoin.it/companies/logos/original/a066f3df4076f45b6aa70fb74a48e1f3a361829d.png",
+   "publishedAt": "2026-11-20T10:10:14.1012646Z",
+   "isOpenToHireUkrainians": false,
+   "locations": [
+    {
+     "city": "Kraków",
+     "street": "Zabłocie 43A",
+     "latitude": 50.04921530000001,
+     "longitude": 19.9659287,
+     "slug": "n-ix-senior-leader-kotlin-engineer-krakow-data"
+    },
+    {
+     "city": "Warszawa",
+     "street": "Poznańska 37",
+     "latitude": 52.22876429999999,
+     "longitude": 21.0097512,
+     "slug": "n-ix-senior-leader-kotlin-engineer-warszawa-data"
+    },
+    {
+     "city": "Wrocław",
+     "street": "Gen. Władysława Sikorskiego 26",
+     "latitude": 51.11364589999999,
+     "longitude": 17.021003,
+     "slug": "n-ix-senior-leader-kotlin-engineer-wroclaw-data"
+    }
+   ],
+   "employmentTypes": [
+    {
+     "from": 30005.0,
+     "fromPerUnit": 30005.25,
+     "to": 34006.0,
+     "toPerUnit": 34005.95,
+     "currency": "PLN",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Month",
+     "gross": false
+    },
+    {
+     "from": 7500.0,
+     "fromPerUnit": 7500.0,
+     "to": 8500.0,
+     "toPerUnit": 8500.0,
+     "currency": "USD",
+     "currencySource": "original",
+     "type": "b2b",
+     "unit": "Month",
+     "gross": false
+    },
+    {
+     "from": 6812.0,
+     "fromPerUnit": 6811.94378859426,
+     "to": 7720.0,
+     "toPerUnit": 7720.202960406828,
+     "currency": "EUR",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Month",
+     "gross": false
+    },
+    {
+     "from": 6303.0,
+     "fromPerUnit": 6302.697082361835,
+     "to": 7143.0,
+     "toPerUnit": 7143.056693343413,
+     "currency": "CHF",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Month",
+     "gross": false
+    },
+    {
+     "from": 5686.0,
+     "fromPerUnit": 5686.2587174044875,
+     "to": 6444.0,
+     "toPerUnit": 6444.426546391753,
+     "currency": "GBP",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Month",
+     "gross": false
+    }
+   ],
+   "requiredSkills": [
+    {
+     "skillId": "50269ee6-f81f-4ef7-bc3f-76e0839814b9",
+     "name": "Kotlin",
+     "level": 5,
+     "group": null
+    },
+    {
+     "skillId": "087b9b7b-3d28-4b4a-82a1-ce8f9b91690b",
+     "name": "AWS",
+     "level": 4,
+     "group": null
+    },
+    {
+     "skillId": "ac51bb7f-dc82-4fe4-b1d6-d0c09846332e",
+     "name": "Kubernetes",
+     "level": 4,
+     "group": null
+    },
+    {
+     "skillId": "a1f6af47-a042-4902-9b69-93777f8910df",
+     "name": "MySQL",
+     "level": 3,
+     "group": null
+    },
+    {
+     "skillId": "486fbc4a-0bb8-4b5a-94e5-fca6f20849f6",
+     "name": "DynamoDB",
+     "level": 3,
+     "group": null
+    }
+   ],
+   "niceToHaveSkills": [],
+   "languages": [],
+   "isPromoted": false,
+   "isSuperOffer": false,
+   "applyMethod": "external",
+   "applyUrl": "https://careers.n-ix.com/jobs/4528644101-kotlin-leader/?utm_source=justjoinit&utm_medium=referral&utm_campaign=JJITads",
+   "lastPublishedAt": "2026-10-01T10:05:23.686617Z",
+   "expiredAt": "2026-11-23T21:59:59.999Z",
+   "companyProfileSlug": "n-ix",
+   "hybridWorkSchedule": null
+  },
+  {
+   "guid": "a6a4ec66-d129-41f2-803f-76b850a3fb87",
+   "slug": "leverx-senior-sap-hcm-consultant-with-polish--warszawa-erp",
+   "title": "Senior SAP HCM Consultant (with Polish)",
+   "workplaceType": "remote",
+   "workingTime": "full_time",
+   "experienceLevel": "senior",
+   "category": {
+    "key": "erp",
+    "parentKey": null
+   },
+   "city": "Warszawa",
+   "street": "Al. Jerozolimskie 98",
+   "latitude": 52.2221365,
+   "longitude": 20.9774627,
+   "isRemoteInterview": false,
+   "companyName": "LeverX",
+   "companyLogoThumbUrl": "https://imgproxy.justjoinit.tech/s9vkrc6iz6lQJO8QYwQF8XpazJwimIcKt15x3npgYFs/h:200/w:200/plain/https://public.justjoin.it/companies/logos/original/70a3fb7b9dfe5b0c44c7eaca97eafeffecda6bcc.jpg",
+   "publishedAt": "2026-11-20T09:15:08.3023502Z",
+   "isOpenToHireUkrainians": false,
+   "locations": [
+    {
+     "city": "Warszawa",
+     "street": "Al. Jerozolimskie 98",
+     "latitude": 52.2221365,
+     "longitude": 20.9774627,
+     "slug": "leverx-senior-sap-hcm-consultant-with-polish--warszawa-erp"
+    },
+    {
+     "city": "Wrocław",
+     "street": "Marszałka Józefa Piłsudskiego 69",
+     "latitude": 51.1007742,
+     "longitude": 17.0311213,
+     "slug": "leverx-senior-sap-hcm-consultant-with-polish--wroclaw-erp"
+    }
+   ],
+   "employmentTypes": [
+    {
+     "from": null,
+     "fromPerUnit": null,
+     "to": null,
+     "toPerUnit": null,
+     "currency": "GBP",
+     "currencySource": "conversion",
+     "type": "permanent",
+     "unit": "month",
+     "gross": true
+    },
+    {
+     "from": null,
+     "fromPerUnit": null,
+     "to": null,
+     "toPerUnit": null,
+     "currency": "EUR",
+     "currencySource": "conversion",
+     "type": "permanent",
+     "unit": "month",
+     "gross": true
+    },
+    {
+     "from": null,
+     "fromPerUnit": null,
+     "to": null,
+     "toPerUnit": null,
+     "currency": "CHF",
+     "currencySource": "conversion",
+     "type": "permanent",
+     "unit": "month",
+     "gross": true
+    },
+    {
+     "from": null,
+     "fromPerUnit": null,
+     "to": null,
+     "toPerUnit": null,
+     "currency": "USD",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "month",
+     "gross": false
+    },
+    {
+     "from": null,
+     "fromPerUnit": null,
+     "to": null,
+     "toPerUnit": null,
+     "currency": "EUR",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "month",
+     "gross": false
+    },
+    {
+     "from": null,
+     "fromPerUnit": null,
+     "to": null,
+     "toPerUnit": null,
+     "currency": "CHF",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "month",
+     "gross": false
+    },
+    {
+     "from": null,
+     "fromPerUnit": null,
+     "to": null,
+     "toPerUnit": null,
+     "currency": "USD",
+     "currencySource": "conversion",
+     "type": "permanent",
+     "unit": "month",
+     "gross": true
+    },
+    {
+     "from": null,
+     "fromPerUnit": null,
+     "to": null,
+     "toPerUnit": null,
+     "currency": "GBP",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "month",
+     "gross": false
+    },
+    {
+     "from": null,
+     "fromPerUnit": null,
+     "to": null,
+     "toPerUnit": null,
+     "currency": "PLN",
+     "currencySource": "original",
+     "type": "b2b",
+     "unit": "month",
+     "gross": false
+    },
+    {
+     "from": null,
+     "fromPerUnit": null,
+     "to": null,
+     "toPerUnit": null,
+     "currency": "PLN",
+     "currencySource": "original",
+     "type": "permanent",
+     "unit": "month",
+     "gross": true
+    }
+   ],
+   "requiredSkills": [
+    {
+     "skillId": "652262c1-0b41-4c50-837d-e650360c2134",
+     "name": "SAP",
+     "level": 4,
+     "group": null
+    },
+    {
+     "skillId": "d717f6c0-f1f5-464d-9bb8-dd02d7338735",
+     "name": "SAP HCM",
+     "level": 4,
+     "group": null
+    },
+    {
+     "skillId": "7b7dccde-485a-47e0-9483-14824d0d3914",
+     "name": "HR",
+     "level": 4,
+     "group": null
+    }
+   ],
+   "niceToHaveSkills": [],
+   "languages": [
+    {
+     "code": "en",
+     "level": "B2"
+    },
+    {
+     "code": "pl",
+     "level": "B2"
+    }
+   ],
+   "isPromoted": false,
+   "isSuperOffer": false,
+   "applyMethod": "external",
+   "applyUrl": "https://career.leverx.com/vacancies/senior-sap-hcm-consultant?utm_source=justjoin-it&utm_medium=job-board&utm_campaign=senior-hcm-consultant-pl&utm_content=job-post-apantsialei-03-11-2026",
+   "lastPublishedAt": "2026-11-04T09:13:02.524441Z",
+   "expiredAt": "2026-12-04T09:13:02.524441Z",
+   "companyProfileSlug": null,
+   "hybridWorkSchedule": null
+  },
+  {
+   "guid": "6499e169-1d31-41e9-8e08-88db1ad72238",
+   "slug": "fibertide-site-reliability-engineer-sre-with-computer-science-wroclaw-devops",
+   "title": "Site Reliability Engineer (SRE) with Computer Science",
+   "workplaceType": "remote",
+   "workingTime": "full_time",
+   "experienceLevel": "mid",
+   "category": {
+    "key": "devops",
+    "parentKey": null
+   },
+   "city": "Wrocław",
+   "street": "-",
+   "latitude": 51.10929480000001,
+   "longitude": 17.0386019,
+   "isRemoteInterview": false,
+   "companyName": "Fibertide",
+   "companyLogoThumbUrl": "https://imgproxy.justjoinit.tech/jrgYilR8bvQk5dJAZnpTbKjO5tNnWQb_ZoCGe0cEtZg/h:200/w:200/plain/https://imgproxy.justjoinit.tech/-cWdSABwCyk_m4RtpDmW7E3zlnFH3j9zr9ogtaBk9A8/h:200/w:200/plain/https://imgproxy.justjoinit.tech/bxkGpal9JVXF0a-SO3kpgGST6kN_M9olJ2jXBt9_wbg/h:200/w:200/plain/https://public.justjoin.it/companies/logos/original/188bb464c4214841ed00ea1c2d0e68622bdd4f88.png",
+   "publishedAt": "2026-11-20T09:10:07.7026288Z",
+   "isOpenToHireUkrainians": false,
+   "locations": [
+    {
+     "city": "Wrocław",
+     "street": "-",
+     "latitude": 51.10929480000001,
+     "longitude": 17.0386019,
+     "slug": "fibertide-site-reliability-engineer-sre-with-computer-science-wroclaw-devops"
+    },
+    {
+     "city": "Warszawa",
+     "street": "-",
+     "latitude": 52.2296756,
+     "longitude": 21.0122287,
+     "slug": "fibertide-site-reliability-engineer-sre-with-computer-science-warszawa-devops"
+    },
+    {
+     "city": "Kraków",
+     "street": "-",
+     "latitude": 50.06465009999999,
+     "longitude": 19.9449799,
+     "slug": "fibertide-site-reliability-engineer-sre-with-computer-science-krakow-devops"
+    },
+    {
+     "city": "Poznań",
+     "street": "-",
+     "latitude": 52.40567859999999,
+     "longitude": 16.9312766,
+     "slug": "fibertide-site-reliability-engineer-sre-with-computer-science-poznan-devops"
+    }
+   ],
+   "employmentTypes": [
+    {
+     "from": 21840.0,
+     "fromPerUnit": 130.0,
+     "to": 28560.0,
+     "toPerUnit": 170.0,
+     "currency": "PLN",
+     "currencySource": "original",
+     "type": "b2b",
+     "unit": "Hour",
+     "gross": false
+    },
+    {
+     "from": 17976.0,
+     "fromPerUnit": 107.0,
+     "to": 23520.0,
+     "toPerUnit": 140.0,
+     "currency": "PLN",
+     "currencySource": "original",
+     "type": "mandate_contract",
+     "unit": "Hour",
+     "gross": true
+    },
+    {
+     "from": 5545.0,
+     "fromPerUnit": 33.00413821117569,
+     "to": 7251.0,
+     "toPerUnit": 43.15925766076821,
+     "currency": "USD",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Hour",
+     "gross": false
+    },
+    {
+     "from": 4943.0,
+     "fromPerUnit": 29.42174946248733,
+     "to": 6464.0,
+     "toPerUnit": 38.47459545094497,
+     "currency": "EUR",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Hour",
+     "gross": false
+    },
+    {
+     "from": 4564.0,
+     "fromPerUnit": 27.16494452765999,
+     "to": 5971.0,
+     "toPerUnit": 35.54291807357382,
+     "currency": "USD",
+     "currencySource": "conversion",
+     "type": "mandate_contract",
+     "unit": "Hour",
+     "gross": true
+    },
+    {
+     "from": 4552.0,
+     "fromPerUnit": 27.09292874559739,
+     "to": 5952.0,
+     "toPerUnit": 35.42921451347351,
+     "currency": "CHF",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Hour",
+     "gross": false
+    },
+    {
+     "from": 4131.0,
+     "fromPerUnit": 24.58907866613705,
+     "to": 5402.0,
+     "toPerUnit": 32.15494902494845,
+     "currency": "GBP",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Hour",
+     "gross": false
+    },
+    {
+     "from": 4068.0,
+     "fromPerUnit": 24.216363019124188,
+     "to": 5323.0,
+     "toPerUnit": 31.68496095960174,
+     "currency": "EUR",
+     "currencySource": "conversion",
+     "type": "mandate_contract",
+     "unit": "Hour",
+     "gross": true
+    },
+    {
+     "from": 3746.0,
+     "fromPerUnit": 22.29956442906862,
+     "to": 4902.0,
+     "toPerUnit": 29.17700018756642,
+     "currency": "CHF",
+     "currencySource": "conversion",
+     "type": "mandate_contract",
+     "unit": "Hour",
+     "gross": true
+    },
+    {
+     "from": 3400.0,
+     "fromPerUnit": 20.238703209820496,
+     "to": 4449.0,
+     "toPerUnit": 26.4805462558399,
+     "currency": "GBP",
+     "currencySource": "conversion",
+     "type": "mandate_contract",
+     "unit": "Hour",
+     "gross": true
+    }
+   ],
+   "requiredSkills": [
+    {
+     "skillId": "031eac94-8c85-440b-9ba8-cd9cad74afed",
+     "name": "Programming",
+     "level": 4,
+     "group": null
+    },
+    {
+     "skillId": "087b9b7b-3d28-4b4a-82a1-ce8f9b91690b",
+     "name": "AWS",
+     "level": 4,
+     "group": null
+    },
+    {
+     "skillId": "19ac380e-54cb-496b-b53e-d6f96ba72ba6",
+     "name": "Computer science",
+     "level": 4,
+     "group": null
+    },
+    {
+     "skillId": "28e9530e-3f12-4b6a-a7a7-c0824fb42e53",
+     "name": "IaC",
+     "level": 4,
+     "group": null
+    },
+    {
+     "skillId": "45737101-0b01-428a-914d-dc9e704455bd",
+     "name": "Algorithms",
+     "level": 4,
+     "group": null
+    },
+    {
+     "skillId": "8829e461-31d0-4bc1-9137-79513bf78861",
+     "name": "GCP",
+     "level": 4,
+     "group": null
+    },
+    {
+     "skillId": "8e346384-22ae-4914-9e7a-45045296cb9a",
+     "name": "Networks",
+     "level": 4,
+     "group": null
+    },
+    {
+     "skillId": "aad49dec-0a99-461d-9a9b-1f8c4ff8c2f3",
+     "name": "English",
+     "level": 5,
+     "group": null
+    },
+    {
+     "skillId": "d4d5436f-99f5-49bd-ad34-44a8540540ee",
+     "name": "Polish",
+     "level": 5,
+     "group": null
+    },
+    {
+     "skillId": "f9f790fb-8d84-486a-9dda-12f39c14b201",
+     "name": "SRE",
+     "level": 5,
+     "group": null
+    }
+   ],
+   "niceToHaveSkills": [],
+   "languages": [
+    {
+     "code": "en",
+     "level": "C1"
+    },
+    {
+     "code": "pl",
+     "level": "C1"
+    }
+   ],
+   "isPromoted": false,
+   "isSuperOffer": false,
+   "applyMethod": "external",
+   "applyUrl": "https://fibertide.com/joinus-JJ/",
+   "lastPublishedAt": "2026-10-01T09:08:19.472664Z",
+   "expiredAt": "2026-12-09T22:59:59.999Z",
+   "companyProfileSlug": null,
+   "hybridWorkSchedule": null
+  }
+ ],
+ "meta": {
+  "from": 0,
+  "totalItems": 4818,
+  "prev": {
+   "cursor": null,
+   "itemsCount": 100
+  },
+  "next": {
+   "cursor": 100,
+   "itemsCount": 100
+  }
+ }
+}

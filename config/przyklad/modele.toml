@@ -1,0 +1,45 @@
+# Jedno miejsce wyboru modelu AI dla całego automatu (D-2026-11-05-01, D-2026-11-06-01).
+# Gdzie każdy etap szuka tego pliku (nazwa pliku zawsze modele.toml):
+#   automat (potok CV)        obok automat.toml
+#   agent wysyłki na Macu     obok wysylka-mac.toml
+#   nocny odsiew              obok automat.toml wskazanego przez --config-automatu lub CV_MATCH_CONFIG,
+#                             a w dalszej kolejności obok odsiew.json
+# Zmienna CV_MATCH_MODELE wskazuje jeden plik dla wszystkich etapów i wygrywa z plikiem obok.
+[model]
+# dostawca: claude-cli | api | chatgpt. claude-cli płaci z abonamentu Claude przez program `claude`;
+# api płaci z kredytów API Anthropic kluczem z pola klucz (wymagane; agent potrzebuje pakietu
+# claude-agent-sdk z requirements.txt). chatgpt płaci abonamentem ChatGPT przez program `codex`
+# zalogowany kontem użytkownika w katalogu CV_MATCH_CODEX_HOME (domyślnie ~/.codex-cv-match, nigdy ~/.codex);
+# logowanie kodem w panelu: Ustawienia → Modele → Konto ChatGPT. Przy chatgpt nazwa
+# modelu claude-… oznacza model domyślny konta ChatGPT; inną nazwę (np. gpt-5.5) codex dostaje wprost.
+# Zobacz docs/logowanie-chatgpt-panel.md.
+dostawca = "claude-cli"
+model = "default"            # model polecany dla wybranego połączenia
+wysilek = "medium"
+klucz = ""                   # skąd brać klucz API: "keychain:<nazwa>", "plik:<ścieżka>", "env:<ZMIENNA>"; pusty = bez klucza
+
+[nadpisania]                 # opcjonalnie inny model dla jednego etapu; brak wpisu = [model].model
+# Etapy: odsiew_prosty, odsiew_agent, ocena_wymogow, research, cv, filtry, wysylka, nowy_system, baza_wyciag,
+# baza_pytania, baza_odpowiedz, baza_koszyki, baza_koszyki_porzadek
+# (baza_wyciag: wypisanie faktów z wklejonego tekstu CV do bazy faktów kandydata;
+#  baza_pytania: pytania o narzędzia i skalę pod szukane stanowiska w rozmowie uzupełniającej;
+#  baza_odpowiedz: zamiana odpowiedzi z tej rozmowy na fakt do zatwierdzenia;
+#  baza_koszyki: katalog szerokich obszarów umiejętności na podstawie zdań z bazy faktów;
+#  baza_koszyki_porzadek: porządkowanie koszyków, po którym każda umiejętność leży w jednym koszyku)
+# cv = "claude-opus-5-5"
+
+[filtry]                     # opcjonalnie: model albo włącznik dla każdego z pięciu filtrów CV; brak wpisu = jak etap `filtry`
+# Klucze: fakty, jezyk, deklaracje, jasnosc, dopasowanie. Wartość: nazwa modelu albo false (filtr wyłączony;
+# weryfikacja.md pokaże go jako „wyłączony w konfiguracji”). Wyłączenie filtra faktów dopisuje do protokołu
+# i do pytania.md ostrzeżenie „CV bez kontroli faktów”.
+# fakty = "claude-opus-5-5"
+# jezyk = "claude-sonnet-5-5"
+# deklaracje = "claude-sonnet-5-5"
+# jasnosc = "claude-sonnet-5-5"
+# dopasowanie = "claude-sonnet-5-5"
+
+[model_pol]                  # lokalny model odczytu pól ofert (NuExtract3 na serwerze llama.cpp); obowiązkowy, bez wyłącznika
+# Odsiew wysyła każde ogłoszenie do <adres>/completion. Dozwolony tylko adres na tym komputerze
+# (localhost, 127.0.0.1 albo ::1) z portem, jak adres Ollamy. Panel: Agent AI → ustawienia zaawansowane.
+adres = "http://127.0.0.1:8904"
+limit_czasu_s = 2400         # limit jednego zapytania w sekundach; po nim błąd modelu, nie pusty wynik

@@ -1,0 +1,2991 @@
+{
+ "postings": [
+  {
+   "id": "data-engineer-openapi-azure-python-1dea-Remote",
+   "name": "1dea",
+   "location": {
+    "places": [
+     {
+      "city": "Remote",
+      "url": "data-engineer-openapi-azure-python-1dea-remote-1"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Warszawa",
+      "street": "Flory 9",
+      "postalCode": "00-586",
+      "geoLocation": {
+       "latitude": 52.2134618,
+       "longitude": 21.0237531
+      },
+      "url": "data-engineer-openapi-azure-python-1dea-warszawa"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lower-silesian",
+      "url": "data-engineer-openapi-azure-python-1dea-lower-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "kuyavian-pomeranian",
+      "url": "data-engineer-openapi-azure-python-1dea-kuyavian-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lodz",
+      "url": "data-engineer-openapi-azure-python-1dea-lodz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lublin",
+      "url": "data-engineer-openapi-azure-python-1dea-lublin",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "data-engineer-openapi-azure-python-1dea-lubusz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lesser-poland",
+      "url": "data-engineer-openapi-azure-python-1dea-lesser-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "data-engineer-openapi-azure-python-1dea-opole",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "subcarpathian",
+      "url": "data-engineer-openapi-azure-python-1dea-subcarpathian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "podlaskie",
+      "url": "data-engineer-openapi-azure-python-1dea-podlaskie",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "pomeranian",
+      "url": "data-engineer-openapi-azure-python-1dea-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "silesian",
+      "url": "data-engineer-openapi-azure-python-1dea-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "data-engineer-openapi-azure-python-1dea-holy-cross",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "data-engineer-openapi-azure-python-1dea-warmian-masurian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "greater-poland",
+      "url": "data-engineer-openapi-azure-python-1dea-greater-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "west-pomeranian",
+      "url": "data-engineer-openapi-azure-python-1dea-west-pomeranian",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": "",
+    "type": "remote"
+   },
+   "posted": 1793972397826,
+   "title": "Data Engineer (OpenAPI | Azure | Python)",
+   "technology": "Python",
+   "category": "data",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "data-engineer-openapi-azure-python-1dea-remote-1",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 25200.0,
+    "to": 26880.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "period": "Month",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false,
+    "containsSalary": "VISIBLE"
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "0SKZUG7K",
+   "searchBoost": true,
+   "onlineInterviewAvailable": true
+  },
+  {
+   "id": "senior-javascript-developer-angular-augmenta-Remote-2",
+   "name": "Augmenta",
+   "location": {
+    "places": [
+     {
+      "city": "Remote",
+      "url": "senior-javascript-developer-angular-augmenta-remote-3"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lower-silesian",
+      "url": "senior-javascript-developer-angular-augmenta-lower-silesian-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "kuyavian-pomeranian",
+      "url": "senior-javascript-developer-angular-augmenta-kuyavian-pomeranian-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lodz",
+      "url": "senior-javascript-developer-angular-augmenta-lodz-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lublin",
+      "url": "senior-javascript-developer-angular-augmenta-lublin-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "senior-javascript-developer-angular-augmenta-lubusz-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lesser-poland",
+      "url": "senior-javascript-developer-angular-augmenta-lesser-poland-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "masovian",
+      "url": "senior-javascript-developer-angular-augmenta-masovian-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "senior-javascript-developer-angular-augmenta-opole-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "subcarpathian",
+      "url": "senior-javascript-developer-angular-augmenta-subcarpathian-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "podlaskie",
+      "url": "senior-javascript-developer-angular-augmenta-podlaskie-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "pomeranian",
+      "url": "senior-javascript-developer-angular-augmenta-pomeranian-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "silesian",
+      "url": "senior-javascript-developer-angular-augmenta-silesian-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "senior-javascript-developer-angular-augmenta-holy-cross-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "senior-javascript-developer-angular-augmenta-warmian-masurian-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "greater-poland",
+      "url": "senior-javascript-developer-angular-augmenta-greater-poland-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "west-pomeranian",
+      "url": "senior-javascript-developer-angular-augmenta-west-pomeranian-2",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": "",
+    "type": "remote"
+   },
+   "posted": 1793972032456,
+   "title": "Senior JavaScript Developer (Angular)",
+   "technology": "Angular",
+   "category": "frontend",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "senior-javascript-developer-angular-augmenta-remote-3",
+   "regions": [
+    "pl",
+    "hu",
+    "cz",
+    "sk"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 30000.0,
+    "to": 35000.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "period": "Month",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false,
+    "containsSalary": "VISIBLE"
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "3LVUZIG5",
+   "searchBoost": true,
+   "onlineInterviewAvailable": true
+  },
+  {
+   "id": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-Remote",
+   "name": "AVENGA (Agencja Pracy, nr KRAZ: 8448)",
+   "location": {
+    "places": [
+     {
+      "city": "Remote",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-remote"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Warszawa",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 52.2296756,
+       "longitude": 21.0122287
+      },
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-warszawa"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Kraków",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 50.06465009999999,
+       "longitude": 19.9449799
+      },
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-krakow"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Wrocław",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 51.10929480000001,
+       "longitude": 17.0386019
+      },
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-wroclaw"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Szczecin",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 53.4285438,
+       "longitude": 14.5528116
+      },
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-szczecin"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Gdańsk",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 54.35202520000001,
+       "longitude": 18.6466384
+      },
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-gdansk"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Sopot",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 54.441581,
+       "longitude": 18.5600956
+      },
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-sopot"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "kuyavian-pomeranian",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-kuyavian-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lodz",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-lodz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lublin",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-lublin",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-lubusz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-opole",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "subcarpathian",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-subcarpathian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "podlaskie",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-podlaskie",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "silesian",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-holy-cross",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-warmian-masurian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "greater-poland",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-greater-poland",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": "",
+    "type": "remote"
+   },
+   "posted": 1791894786330,
+   "renewed": 1793971986330,
+   "title": "AML Analyst",
+   "category": "businessAnalyst",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-remote",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 20160.0,
+    "to": 23520.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "period": "Month",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false,
+    "containsSalary": "VISIBLE"
+   },
+   "flavors": [
+    "it",
+    "business"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "SUNNGDQ7",
+   "searchBoost": true,
+   "onlineInterviewAvailable": false
+  },
+  {
+   "id": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-Remote",
+   "name": "AVENGA (Agencja Pracy, nr KRAZ: 8448)",
+   "location": {
+    "places": [
+     {
+      "city": "Remote",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-remote"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Warszawa",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 52.2296756,
+       "longitude": 21.0122287
+      },
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-warszawa"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Kraków",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 50.06465009999999,
+       "longitude": 19.9449799
+      },
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-krakow"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Wrocław",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 51.10929480000001,
+       "longitude": 17.0386019
+      },
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-wroclaw"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Szczecin",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 53.4285438,
+       "longitude": 14.5528116
+      },
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-szczecin"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Gdańsk",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 54.35202520000001,
+       "longitude": 18.6466384
+      },
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-gdansk"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Sopot",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 54.441581,
+       "longitude": 18.5600956
+      },
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-sopot"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "kuyavian-pomeranian",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-kuyavian-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lodz",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-lodz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lublin",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-lublin",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-lubusz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-opole",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "subcarpathian",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-subcarpathian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "podlaskie",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-podlaskie",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "silesian",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-holy-cross",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-warmian-masurian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "greater-poland",
+      "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-greater-poland",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": "",
+    "type": "remote"
+   },
+   "posted": 1791894786330,
+   "renewed": 1793971986330,
+   "title": "AML Analyst",
+   "category": "businessAnalyst",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "aml-analyst-avenga-agencja-pracy-nr-kraz-8448-remote",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 20160.0,
+    "to": 23520.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "period": "Month",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false,
+    "containsSalary": "VISIBLE"
+   },
+   "flavors": [
+    "it",
+    "business"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "SUNNGDQ7",
+   "searchBoost": true,
+   "onlineInterviewAvailable": false
+  },
+  {
+   "id": "senior-android-developer-logistics-digital-services-f-m-x-sii-polska-Remote",
+   "name": "Sii Polska",
+   "location": {
+    "places": [
+     {
+      "city": "Remote",
+      "url": "senior-android-developer-logistics-digital-services-f-m-x-sii-polska-remote"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Kraków",
+      "street": "ul. Wadowicka 12",
+      "postalCode": "30-415",
+      "geoLocation": {
+       "latitude": 50.0310399,
+       "longitude": 19.937972
+      },
+      "url": "senior-android-developer-logistics-digital-services-f-m-x-sii-polska-krakow"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Poznań",
+      "street": "ul. Królowej Jadwigi 43",
+      "postalCode": "61-872",
+      "geoLocation": {
+       "latitude": 52.3990525,
+       "longitude": 16.9308248
+      },
+      "url": "senior-android-developer-logistics-digital-services-f-m-x-sii-polska-poznan"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Warszawa",
+      "street": "Aleja Niepodległości 69",
+      "postalCode": "02-626",
+      "geoLocation": {
+       "latitude": 52.1904708,
+       "longitude": 21.015751
+      },
+      "url": "senior-android-developer-logistics-digital-services-f-m-x-sii-polska-warszawa"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Toruń",
+      "street": "ul. Tadeusza Kościuszki 71",
+      "postalCode": "87-100",
+      "geoLocation": {
+       "latitude": 53.0252547,
+       "longitude": 18.6254707
+      },
+      "url": "senior-android-developer-logistics-digital-services-f-m-x-sii-polska-torun"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Wrocław",
+      "street": "ul. Na Ostatnim Groszu 3",
+      "postalCode": "54-207",
+      "geoLocation": {
+       "latitude": 51.1251369,
+       "longitude": 16.9764299
+      },
+      "url": "senior-android-developer-logistics-digital-services-f-m-x-sii-polska-wroclaw"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Rzeszów",
+      "street": "al. Rejtana 20b",
+      "postalCode": "35-310",
+      "geoLocation": {
+       "latitude": 50.02712030000001,
+       "longitude": 22.0160864
+      },
+      "url": "senior-android-developer-logistics-digital-services-f-m-x-sii-polska-rzeszow"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Bydgoszcz",
+      "street": "Plac Kościeleckich 3",
+      "postalCode": "85-033",
+      "geoLocation": {
+       "latitude": 53.1206676,
+       "longitude": 18.0034964
+      },
+      "url": "senior-android-developer-logistics-digital-services-f-m-x-sii-polska-bydgoszcz"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Łódź",
+      "street": "ul. Piotrkowska 157 A",
+      "postalCode": "90-440",
+      "geoLocation": {
+       "latitude": 51.75967720000001,
+       "longitude": 19.4564045
+      },
+      "url": "senior-android-developer-logistics-digital-services-f-m-x-sii-polska-lodz"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Białystok",
+      "street": "ul. Józefa Marjańskiego 3/7",
+      "postalCode": "15-402",
+      "geoLocation": {
+       "latitude": 53.12976889999999,
+       "longitude": 23.154625
+      },
+      "url": "senior-android-developer-logistics-digital-services-f-m-x-sii-polska-bialystok"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Piła",
+      "street": "ul. Wojciecha Kossaka 20",
+      "postalCode": "64-920",
+      "geoLocation": {
+       "latitude": 53.1579615,
+       "longitude": 16.7557003
+      },
+      "url": "senior-android-developer-logistics-digital-services-f-m-x-sii-polska-pila"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Lublin",
+      "street": "ul. Szeligowskiego 6B",
+      "postalCode": "20-883",
+      "geoLocation": {
+       "latitude": 51.25586819999999,
+       "longitude": 22.5576291
+      },
+      "url": "senior-android-developer-logistics-digital-services-f-m-x-sii-polska-lublin"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Katowice",
+      "street": "Al. Roździeńskiego 1A",
+      "postalCode": "40-202",
+      "geoLocation": {
+       "latitude": 50.2646402,
+       "longitude": 19.0263463
+      },
+      "url": "senior-android-developer-logistics-digital-services-f-m-x-sii-polska-katowice"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Gdańsk",
+      "street": "Al. Grunwaldzka 472 E",
+      "postalCode": "80-309",
+      "geoLocation": {
+       "latitude": 54.4043887,
+       "longitude": 18.5710007
+      },
+      "url": "senior-android-developer-logistics-digital-services-f-m-x-sii-polska-gdansk"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Szczecin",
+      "street": "ul. Storrady-Świętosławy 1B",
+      "postalCode": "71-602",
+      "geoLocation": {
+       "latitude": 53.4322966,
+       "longitude": 14.5687805
+      },
+      "url": "senior-android-developer-logistics-digital-services-f-m-x-sii-polska-szczecin"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "senior-android-developer-logistics-digital-services-f-m-x-sii-polska-lubusz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "senior-android-developer-logistics-digital-services-f-m-x-sii-polska-opole",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "senior-android-developer-logistics-digital-services-f-m-x-sii-polska-holy-cross",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "senior-android-developer-logistics-digital-services-f-m-x-sii-polska-warmian-masurian",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": "",
+    "type": "remote"
+   },
+   "posted": 1793712773464,
+   "renewed": 1793971973464,
+   "title": "Senior Android Developer - Logistics & Digital Services (f/m/x)",
+   "technology": "Android",
+   "category": "mobile",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "senior-android-developer-logistics-digital-services-f-m-x-sii-polska-remote",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 20000.0,
+    "to": 26000.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "period": "Month",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false,
+    "containsSalary": "VISIBLE"
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "IXK4NETS",
+   "searchBoost": true,
+   "onlineInterviewAvailable": false
+  },
+  {
+   "id": "devops-engineer-kubernetes-databricks-sre-1dea-Remote",
+   "name": "1dea",
+   "location": {
+    "places": [
+     {
+      "city": "Remote",
+      "url": "devops-engineer-kubernetes-databricks-sre-1dea-remote"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Warszawa",
+      "street": "Flory 9",
+      "postalCode": "00-586",
+      "geoLocation": {
+       "latitude": 52.2134618,
+       "longitude": 21.0237531
+      },
+      "url": "devops-engineer-kubernetes-databricks-sre-1dea-warszawa"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lower-silesian",
+      "url": "devops-engineer-kubernetes-databricks-sre-1dea-lower-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "kuyavian-pomeranian",
+      "url": "devops-engineer-kubernetes-databricks-sre-1dea-kuyavian-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lodz",
+      "url": "devops-engineer-kubernetes-databricks-sre-1dea-lodz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lublin",
+      "url": "devops-engineer-kubernetes-databricks-sre-1dea-lublin",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "devops-engineer-kubernetes-databricks-sre-1dea-lubusz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lesser-poland",
+      "url": "devops-engineer-kubernetes-databricks-sre-1dea-lesser-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "devops-engineer-kubernetes-databricks-sre-1dea-opole",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "subcarpathian",
+      "url": "devops-engineer-kubernetes-databricks-sre-1dea-subcarpathian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "podlaskie",
+      "url": "devops-engineer-kubernetes-databricks-sre-1dea-podlaskie",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "pomeranian",
+      "url": "devops-engineer-kubernetes-databricks-sre-1dea-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "silesian",
+      "url": "devops-engineer-kubernetes-databricks-sre-1dea-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "devops-engineer-kubernetes-databricks-sre-1dea-holy-cross",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "devops-engineer-kubernetes-databricks-sre-1dea-warmian-masurian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "greater-poland",
+      "url": "devops-engineer-kubernetes-databricks-sre-1dea-greater-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "west-pomeranian",
+      "url": "devops-engineer-kubernetes-databricks-sre-1dea-west-pomeranian",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": "",
+    "type": "remote"
+   },
+   "posted": 1793971694483,
+   "title": "DevOps Engineer (Kubernetes | Databricks | SRE)",
+   "technology": "Azure",
+   "category": "devops",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "devops-engineer-kubernetes-databricks-sre-1dea-remote",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 33600.0,
+    "to": 36120.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "period": "Month",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false,
+    "containsSalary": "VISIBLE"
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "1UL9O54R",
+   "searchBoost": true,
+   "onlineInterviewAvailable": true
+  },
+  {
+   "id": "senior-software-engineer-with-python-codilime-Remote-2",
+   "name": "CodiLime",
+   "location": {
+    "places": [
+     {
+      "city": "Remote",
+      "url": "senior-software-engineer-with-python-codilime-remote-2"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Warszawa",
+      "street": "Grzybowska 5A",
+      "postalCode": "00-132",
+      "geoLocation": {
+       "latitude": 52.23689400000001,
+       "longitude": 21.0008258
+      },
+      "url": "senior-software-engineer-with-python-codilime-warszawa-1"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lower-silesian",
+      "url": "senior-software-engineer-with-python-codilime-lower-silesian-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "kuyavian-pomeranian",
+      "url": "senior-software-engineer-with-python-codilime-kuyavian-pomeranian-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lodz",
+      "url": "senior-software-engineer-with-python-codilime-lodz-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lublin",
+      "url": "senior-software-engineer-with-python-codilime-lublin-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "senior-software-engineer-with-python-codilime-lubusz-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lesser-poland",
+      "url": "senior-software-engineer-with-python-codilime-lesser-poland-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "senior-software-engineer-with-python-codilime-opole-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "subcarpathian",
+      "url": "senior-software-engineer-with-python-codilime-subcarpathian-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "podlaskie",
+      "url": "senior-software-engineer-with-python-codilime-podlaskie-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "pomeranian",
+      "url": "senior-software-engineer-with-python-codilime-pomeranian-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "silesian",
+      "url": "senior-software-engineer-with-python-codilime-silesian-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "senior-software-engineer-with-python-codilime-holy-cross-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "senior-software-engineer-with-python-codilime-warmian-masurian-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "greater-poland",
+      "url": "senior-software-engineer-with-python-codilime-greater-poland-2",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "west-pomeranian",
+      "url": "senior-software-engineer-with-python-codilime-west-pomeranian-2",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": "",
+    "type": "remote"
+   },
+   "posted": 1792412879005,
+   "renewed": 1793971679005,
+   "title": "Senior Software Engineer with Python",
+   "technology": "Python",
+   "category": "backend",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "senior-software-engineer-with-python-codilime-remote-2",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 20500.0,
+    "to": 30000.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "period": "Month",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false,
+    "containsSalary": "VISIBLE"
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "SKQKAXAX",
+   "searchBoost": true,
+   "onlineInterviewAvailable": false
+  },
+  {
+   "id": "senior-manager-finance-process-documentation-specialist-r2r-accounting-spyrosoft-Remote",
+   "name": "Spyrosoft",
+   "location": {
+    "places": [
+     {
+      "city": "Remote",
+      "url": "senior-manager-finance-process-documentation-specialist-r2r-accounting-spyrosoft-remote"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Wrocław",
+      "street": "plac Nowy Targ 28",
+      "postalCode": "50-141",
+      "geoLocation": {
+       "latitude": 51.1104135,
+       "longitude": 17.0385273
+      },
+      "url": "senior-manager-finance-process-documentation-specialist-r2r-accounting-spyrosoft-wroclaw"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "kuyavian-pomeranian",
+      "url": "senior-manager-finance-process-documentation-specialist-r2r-accounting-spyrosoft-kuyavian-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lodz",
+      "url": "senior-manager-finance-process-documentation-specialist-r2r-accounting-spyrosoft-lodz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lublin",
+      "url": "senior-manager-finance-process-documentation-specialist-r2r-accounting-spyrosoft-lublin",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "senior-manager-finance-process-documentation-specialist-r2r-accounting-spyrosoft-lubusz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lesser-poland",
+      "url": "senior-manager-finance-process-documentation-specialist-r2r-accounting-spyrosoft-lesser-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "masovian",
+      "url": "senior-manager-finance-process-documentation-specialist-r2r-accounting-spyrosoft-masovian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "senior-manager-finance-process-documentation-specialist-r2r-accounting-spyrosoft-opole",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "subcarpathian",
+      "url": "senior-manager-finance-process-documentation-specialist-r2r-accounting-spyrosoft-subcarpathian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "podlaskie",
+      "url": "senior-manager-finance-process-documentation-specialist-r2r-accounting-spyrosoft-podlaskie",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "pomeranian",
+      "url": "senior-manager-finance-process-documentation-specialist-r2r-accounting-spyrosoft-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "silesian",
+      "url": "senior-manager-finance-process-documentation-specialist-r2r-accounting-spyrosoft-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "senior-manager-finance-process-documentation-specialist-r2r-accounting-spyrosoft-holy-cross",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "senior-manager-finance-process-documentation-specialist-r2r-accounting-spyrosoft-warmian-masurian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "greater-poland",
+      "url": "senior-manager-finance-process-documentation-specialist-r2r-accounting-spyrosoft-greater-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "west-pomeranian",
+      "url": "senior-manager-finance-process-documentation-specialist-r2r-accounting-spyrosoft-west-pomeranian",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": "",
+    "type": "remote"
+   },
+   "posted": 1793884744996,
+   "renewed": 1793971144996,
+   "title": "Senior / Manager – Finance Process Documentation Specialist (R2R / Accounting)",
+   "category": "finance",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "senior-manager-finance-process-documentation-specialist-r2r-accounting-spyrosoft-remote",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 23520.0,
+    "to": 31920.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "period": "Month",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false,
+    "containsSalary": "VISIBLE"
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "PNF79BVE",
+   "searchBoost": true,
+   "onlineInterviewAvailable": true
+  },
+  {
+   "id": "ai-ml-engineer-gen-ai-lingaro-Remote",
+   "name": "Lingaro",
+   "location": {
+    "places": [
+     {
+      "city": "Remote",
+      "url": "ai-ml-engineer-gen-ai-lingaro-remote"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Warsaw",
+      "street": "Puławska 180",
+      "postalCode": "02-670",
+      "geoLocation": {
+       "latitude": 52.1822905,
+       "longitude": 21.022598
+      },
+      "url": "ai-ml-engineer-gen-ai-lingaro-warsaw"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lower-silesian",
+      "url": "ai-ml-engineer-gen-ai-lingaro-lower-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "kuyavian-pomeranian",
+      "url": "ai-ml-engineer-gen-ai-lingaro-kuyavian-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lodz",
+      "url": "ai-ml-engineer-gen-ai-lingaro-lodz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lublin",
+      "url": "ai-ml-engineer-gen-ai-lingaro-lublin",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "ai-ml-engineer-gen-ai-lingaro-lubusz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lesser-poland",
+      "url": "ai-ml-engineer-gen-ai-lingaro-lesser-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "ai-ml-engineer-gen-ai-lingaro-opole",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "subcarpathian",
+      "url": "ai-ml-engineer-gen-ai-lingaro-subcarpathian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "podlaskie",
+      "url": "ai-ml-engineer-gen-ai-lingaro-podlaskie",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "pomeranian",
+      "url": "ai-ml-engineer-gen-ai-lingaro-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "silesian",
+      "url": "ai-ml-engineer-gen-ai-lingaro-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "ai-ml-engineer-gen-ai-lingaro-holy-cross",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "ai-ml-engineer-gen-ai-lingaro-warmian-masurian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "greater-poland",
+      "url": "ai-ml-engineer-gen-ai-lingaro-greater-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "west-pomeranian",
+      "url": "ai-ml-engineer-gen-ai-lingaro-west-pomeranian",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": "",
+    "type": "remote"
+   },
+   "posted": 1793972454767,
+   "title": "AI/ML Engineer (Gen AI)",
+   "technology": "Python",
+   "category": "artificialIntelligence",
+   "seniority": [
+    "Mid"
+   ],
+   "url": "ai-ml-engineer-gen-ai-lingaro-remote",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "type": "b2b",
+    "period": "Month",
+    "disclosedAt": "AT_FIRST_INTERVIEW",
+    "flexibleUpperBound": false,
+    "containsSalary": "NOT_PROVIDED"
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "CKWVNPBN",
+   "searchBoost": true,
+   "onlineInterviewAvailable": true
+  },
+  {
+   "id": "enterprise-ai-architect-claude-code-agentic-engineering-square-one-resources-Remote",
+   "name": "Square One Resources",
+   "location": {
+    "places": [
+     {
+      "city": "Remote",
+      "url": "enterprise-ai-architect-claude-code-agentic-engineering-square-one-resources-remote"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Warsaw",
+      "street": "Puławska 2",
+      "postalCode": "02-566",
+      "geoLocation": {
+       "latitude": 52.2125936,
+       "longitude": 21.0191832
+      },
+      "url": "enterprise-ai-architect-claude-code-agentic-engineering-square-one-resources-warsaw"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lower-silesian",
+      "url": "enterprise-ai-architect-claude-code-agentic-engineering-square-one-resources-lower-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "kuyavian-pomeranian",
+      "url": "enterprise-ai-architect-claude-code-agentic-engineering-square-one-resources-kuyavian-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lodz",
+      "url": "enterprise-ai-architect-claude-code-agentic-engineering-square-one-resources-lodz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lublin",
+      "url": "enterprise-ai-architect-claude-code-agentic-engineering-square-one-resources-lublin",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "enterprise-ai-architect-claude-code-agentic-engineering-square-one-resources-lubusz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lesser-poland",
+      "url": "enterprise-ai-architect-claude-code-agentic-engineering-square-one-resources-lesser-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "enterprise-ai-architect-claude-code-agentic-engineering-square-one-resources-opole",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "subcarpathian",
+      "url": "enterprise-ai-architect-claude-code-agentic-engineering-square-one-resources-subcarpathian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "podlaskie",
+      "url": "enterprise-ai-architect-claude-code-agentic-engineering-square-one-resources-podlaskie",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "pomeranian",
+      "url": "enterprise-ai-architect-claude-code-agentic-engineering-square-one-resources-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "silesian",
+      "url": "enterprise-ai-architect-claude-code-agentic-engineering-square-one-resources-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "enterprise-ai-architect-claude-code-agentic-engineering-square-one-resources-holy-cross",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "enterprise-ai-architect-claude-code-agentic-engineering-square-one-resources-warmian-masurian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "greater-poland",
+      "url": "enterprise-ai-architect-claude-code-agentic-engineering-square-one-resources-greater-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "west-pomeranian",
+      "url": "enterprise-ai-architect-claude-code-agentic-engineering-square-one-resources-west-pomeranian",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": "",
+    "type": "remote"
+   },
+   "posted": 1792412274175,
+   "renewed": 1793971074175,
+   "title": "Enterprise AI Architect – Claude Code & Agentic Engineering",
+   "category": "artificialIntelligence",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "enterprise-ai-architect-claude-code-agentic-engineering-square-one-resources-remote",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 30240.0,
+    "to": 33600.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "period": "Month",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false,
+    "containsSalary": "VISIBLE"
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "RFHXYLLT",
+   "searchBoost": true,
+   "onlineInterviewAvailable": false
+  },
+  {
+   "id": "senior-azure-platform-engineer-talent-pool-transition-technologies-psc-Remote",
+   "name": "Transition Technologies PSC",
+   "location": {
+    "places": [
+     {
+      "city": "Remote",
+      "url": "senior-azure-platform-engineer-talent-pool-transition-technologies-psc-remote"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Łódź",
+      "street": "Wólczańska 180",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 51.75376,
+       "longitude": 19.456424
+      },
+      "url": "senior-azure-platform-engineer-talent-pool-transition-technologies-psc-lodz"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lower-silesian",
+      "url": "senior-azure-platform-engineer-talent-pool-transition-technologies-psc-lower-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "kuyavian-pomeranian",
+      "url": "senior-azure-platform-engineer-talent-pool-transition-technologies-psc-kuyavian-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lublin",
+      "url": "senior-azure-platform-engineer-talent-pool-transition-technologies-psc-lublin",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "senior-azure-platform-engineer-talent-pool-transition-technologies-psc-lubusz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lesser-poland",
+      "url": "senior-azure-platform-engineer-talent-pool-transition-technologies-psc-lesser-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "masovian",
+      "url": "senior-azure-platform-engineer-talent-pool-transition-technologies-psc-masovian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "senior-azure-platform-engineer-talent-pool-transition-technologies-psc-opole",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "subcarpathian",
+      "url": "senior-azure-platform-engineer-talent-pool-transition-technologies-psc-subcarpathian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "podlaskie",
+      "url": "senior-azure-platform-engineer-talent-pool-transition-technologies-psc-podlaskie",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "pomeranian",
+      "url": "senior-azure-platform-engineer-talent-pool-transition-technologies-psc-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "silesian",
+      "url": "senior-azure-platform-engineer-talent-pool-transition-technologies-psc-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "senior-azure-platform-engineer-talent-pool-transition-technologies-psc-holy-cross",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "senior-azure-platform-engineer-talent-pool-transition-technologies-psc-warmian-masurian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "greater-poland",
+      "url": "senior-azure-platform-engineer-talent-pool-transition-technologies-psc-greater-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "west-pomeranian",
+      "url": "senior-azure-platform-engineer-talent-pool-transition-technologies-psc-west-pomeranian",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": "",
+    "type": "remote"
+   },
+   "posted": 1793882303785,
+   "renewed": 1793968703785,
+   "title": "Senior Azure / Platform Engineer - Talent Pool",
+   "technology": "Azure",
+   "category": "devops",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "senior-azure-platform-engineer-talent-pool-transition-technologies-psc-remote",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "type": "b2b",
+    "period": "Month",
+    "disclosedAt": "AT_FIRST_INTERVIEW",
+    "flexibleUpperBound": false,
+    "containsSalary": "NOT_PROVIDED"
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "X7K56WZZ",
+   "searchBoost": true,
+   "onlineInterviewAvailable": false
+  },
+  {
+   "id": "senior-data-engineer-with-fabric-f-m-x-sii-polska-Remote",
+   "name": "Sii Polska",
+   "location": {
+    "places": [
+     {
+      "city": "Remote",
+      "url": "senior-data-engineer-with-fabric-f-m-x-sii-polska-remote"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Kraków",
+      "street": "ul. Wadowicka 12",
+      "postalCode": "30-415",
+      "geoLocation": {
+       "latitude": 50.0310399,
+       "longitude": 19.937972
+      },
+      "url": "senior-data-engineer-with-fabric-f-m-x-sii-polska-krakow"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Poznań",
+      "street": "ul. Królowej Jadwigi 43",
+      "postalCode": "61-872",
+      "geoLocation": {
+       "latitude": 52.3990525,
+       "longitude": 16.9308248
+      },
+      "url": "senior-data-engineer-with-fabric-f-m-x-sii-polska-poznan"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Warszawa",
+      "street": "Aleja Niepodległości 69",
+      "postalCode": "02-626",
+      "geoLocation": {
+       "latitude": 52.1904708,
+       "longitude": 21.015751
+      },
+      "url": "senior-data-engineer-with-fabric-f-m-x-sii-polska-warszawa"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Toruń",
+      "street": "ul. Tadeusza Kościuszki 71",
+      "postalCode": "87-100",
+      "geoLocation": {
+       "latitude": 53.0252547,
+       "longitude": 18.6254707
+      },
+      "url": "senior-data-engineer-with-fabric-f-m-x-sii-polska-torun"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Wrocław",
+      "street": "ul. Na Ostatnim Groszu 3",
+      "postalCode": "54-207",
+      "geoLocation": {
+       "latitude": 51.1251369,
+       "longitude": 16.9764299
+      },
+      "url": "senior-data-engineer-with-fabric-f-m-x-sii-polska-wroclaw"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Rzeszów",
+      "street": "al. Rejtana 20b",
+      "postalCode": "35-310",
+      "geoLocation": {
+       "latitude": 50.02712030000001,
+       "longitude": 22.0160864
+      },
+      "url": "senior-data-engineer-with-fabric-f-m-x-sii-polska-rzeszow"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Bydgoszcz",
+      "street": "Plac Kościeleckich 3",
+      "postalCode": "85-033",
+      "geoLocation": {
+       "latitude": 53.1206676,
+       "longitude": 18.0034964
+      },
+      "url": "senior-data-engineer-with-fabric-f-m-x-sii-polska-bydgoszcz"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Łódź",
+      "street": "ul. Piotrkowska 157 A",
+      "postalCode": "90-440",
+      "geoLocation": {
+       "latitude": 51.75967720000001,
+       "longitude": 19.4564045
+      },
+      "url": "senior-data-engineer-with-fabric-f-m-x-sii-polska-lodz"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Białystok",
+      "street": "ul. Józefa Marjańskiego 3/7",
+      "postalCode": "15-402",
+      "geoLocation": {
+       "latitude": 53.12976889999999,
+       "longitude": 23.154625
+      },
+      "url": "senior-data-engineer-with-fabric-f-m-x-sii-polska-bialystok"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Piła",
+      "street": "ul. Wojciecha Kossaka 20",
+      "postalCode": "64-920",
+      "geoLocation": {
+       "latitude": 53.1579615,
+       "longitude": 16.7557003
+      },
+      "url": "senior-data-engineer-with-fabric-f-m-x-sii-polska-pila"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Lublin",
+      "street": "ul. Szeligowskiego 6B",
+      "postalCode": "20-883",
+      "geoLocation": {
+       "latitude": 51.25586819999999,
+       "longitude": 22.5576291
+      },
+      "url": "senior-data-engineer-with-fabric-f-m-x-sii-polska-lublin"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Katowice",
+      "street": "Al. Roździeńskiego 1A",
+      "postalCode": "40-202",
+      "geoLocation": {
+       "latitude": 50.2646402,
+       "longitude": 19.0263463
+      },
+      "url": "senior-data-engineer-with-fabric-f-m-x-sii-polska-katowice"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Gdańsk",
+      "street": "Al. Grunwaldzka 472 E",
+      "postalCode": "80-309",
+      "geoLocation": {
+       "latitude": 54.4043887,
+       "longitude": 18.5710007
+      },
+      "url": "senior-data-engineer-with-fabric-f-m-x-sii-polska-gdansk"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Szczecin",
+      "street": "ul. Storrady-Świętosławy 1B",
+      "postalCode": "71-602",
+      "geoLocation": {
+       "latitude": 53.4322966,
+       "longitude": 14.5687805
+      },
+      "url": "senior-data-engineer-with-fabric-f-m-x-sii-polska-szczecin"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "senior-data-engineer-with-fabric-f-m-x-sii-polska-lubusz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "senior-data-engineer-with-fabric-f-m-x-sii-polska-opole",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "senior-data-engineer-with-fabric-f-m-x-sii-polska-holy-cross",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "senior-data-engineer-with-fabric-f-m-x-sii-polska-warmian-masurian",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": "",
+    "type": "remote"
+   },
+   "posted": 1793970948620,
+   "title": "Senior Data Engineer with Fabric (f/m/x)",
+   "technology": "Fabric",
+   "category": "data",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "senior-data-engineer-with-fabric-f-m-x-sii-polska-remote",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 23100.0,
+    "to": 27300.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "period": "Month",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false,
+    "containsSalary": "VISIBLE"
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "7AK9LYDS",
+   "searchBoost": true,
+   "onlineInterviewAvailable": false
+  },
+  {
+   "id": "data-engineer-connectis--Remote-12",
+   "name": "Connectis_",
+   "location": {
+    "places": [
+     {
+      "city": "Remote",
+      "url": "data-engineer-connectis--remote-17"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Warszawa",
+      "street": "",
+      "postalCode": "",
+      "geoLocation": {
+       "latitude": 52.2296756,
+       "longitude": 21.0122287
+      },
+      "url": "data-engineer-connectis--warszawa-17"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lower-silesian",
+      "url": "data-engineer-connectis--lower-silesian-10",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "kuyavian-pomeranian",
+      "url": "data-engineer-connectis--kuyavian-pomeranian-11",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lodz",
+      "url": "data-engineer-connectis--lodz-11",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lublin",
+      "url": "data-engineer-connectis--lublin-11",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "data-engineer-connectis--lubusz-11",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lesser-poland",
+      "url": "data-engineer-connectis--lesser-poland-11",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "data-engineer-connectis--opole-11",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "subcarpathian",
+      "url": "data-engineer-connectis--subcarpathian-11",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "podlaskie",
+      "url": "data-engineer-connectis--podlaskie-11",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "pomeranian",
+      "url": "data-engineer-connectis--pomeranian-11",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "silesian",
+      "url": "data-engineer-connectis--silesian-12",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "data-engineer-connectis--holy-cross-12",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "data-engineer-connectis--warmian-masurian-11",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "greater-poland",
+      "url": "data-engineer-connectis--greater-poland-10",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "west-pomeranian",
+      "url": "data-engineer-connectis--west-pomeranian-11",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": "",
+    "type": "remote"
+   },
+   "posted": 1793970880667,
+   "title": "Data Engineer",
+   "technology": "Python",
+   "category": "data",
+   "seniority": [
+    "Mid"
+   ],
+   "url": "data-engineer-connectis--remote-17",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 21000.0,
+    "to": 26000.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "period": "Month",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false,
+    "containsSalary": "VISIBLE"
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "PRW71ENZ",
+   "searchBoost": true,
+   "onlineInterviewAvailable": false
+  },
+  {
+   "id": "ai-architect-spyrosoft-Remote",
+   "name": "Spyrosoft",
+   "location": {
+    "places": [
+     {
+      "city": "Remote",
+      "url": "ai-architect-spyrosoft-remote"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "city": "Wrocław",
+      "street": "plac Nowy Targ 28",
+      "postalCode": "50-141",
+      "geoLocation": {
+       "latitude": 51.1104135,
+       "longitude": 17.0385273
+      },
+      "url": "ai-architect-spyrosoft-wroclaw"
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "kuyavian-pomeranian",
+      "url": "ai-architect-spyrosoft-kuyavian-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lodz",
+      "url": "ai-architect-spyrosoft-lodz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lublin",
+      "url": "ai-architect-spyrosoft-lublin",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lubusz",
+      "url": "ai-architect-spyrosoft-lubusz",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "lesser-poland",
+      "url": "ai-architect-spyrosoft-lesser-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "masovian",
+      "url": "ai-architect-spyrosoft-masovian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "opole",
+      "url": "ai-architect-spyrosoft-opole",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "subcarpathian",
+      "url": "ai-architect-spyrosoft-subcarpathian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "podlaskie",
+      "url": "ai-architect-spyrosoft-podlaskie",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "pomeranian",
+      "url": "ai-architect-spyrosoft-pomeranian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "silesian",
+      "url": "ai-architect-spyrosoft-silesian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "holy-cross",
+      "url": "ai-architect-spyrosoft-holy-cross",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "warmian-masurian",
+      "url": "ai-architect-spyrosoft-warmian-masurian",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "greater-poland",
+      "url": "ai-architect-spyrosoft-greater-poland",
+      "provinceOnly": true
+     },
+     {
+      "country": {
+       "code": "POL",
+       "name": "Poland"
+      },
+      "province": "west-pomeranian",
+      "url": "ai-architect-spyrosoft-west-pomeranian",
+      "provinceOnly": true
+     }
+    ],
+    "fullyRemote": true,
+    "covidTimeRemotely": false,
+    "hybridDesc": "",
+    "type": "remote"
+   },
+   "posted": 1792412046434,
+   "renewed": 1793970846434,
+   "title": "AI Architect",
+   "technology": "Python",
+   "category": "architecture",
+   "seniority": [
+    "Senior"
+   ],
+   "url": "ai-architect-spyrosoft-remote",
+   "regions": [
+    "pl"
+   ],
+   "fullyRemote": false,
+   "salary": {
+    "from": 31920.0,
+    "to": 36960.0,
+    "type": "b2b",
+    "currency": "PLN",
+    "period": "Month",
+    "disclosedAt": "VISIBLE",
+    "flexibleUpperBound": false,
+    "containsSalary": "VISIBLE"
+   },
+   "flavors": [
+    "it"
+   ],
+   "topInSearch": false,
+   "highlighted": false,
+   "help4Ua": false,
+   "reference": "QMACV4ZL",
+   "searchBoost": true,
+   "onlineInterviewAvailable": true
+  }
+ ],
+ "totalCount": 1005,
+ "totalPages": 19,
+ "exactMatchesPages": 19,
+ "rawSearch": "city=remote",
+ "additionalSearch": [],
+ "salaryMatchBlock": {
+  "offers": [],
+  "totalCount": 0,
+  "divs": 0
+ },
+ "overridenSalaryFilter": {}
+}

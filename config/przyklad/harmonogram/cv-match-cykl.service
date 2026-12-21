@@ -1,0 +1,15 @@
+# Wzór usługi systemd (Linux): jeden cykl cv-match. Odpala ją cv-match-cykl.timer. NIE instalować bez zgody właściciela.
+# Instrukcja: docs/harmonogram.md. Kod 4 = inny cykl już trwał (blokada), to nie błąd.
+[Unit]
+Description=cv-match: jeden cykl (czujka, odsiew, wybór, potok CV, strona)
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/sciezka/do/cv-match
+ExecStart=/sciezka/do/python3 -m automat.cykl --config /sciezka/do/cv-match/config/automat.toml
+SuccessExitStatus=4
+# systemd ma krótki PATH; potok woła program `claude`, więc wpisz katalog, w którym leży (`command -v claude`).
+Environment=PATH=/sciezka/do/domu/.local/bin:/usr/local/bin:/usr/bin:/bin
+# Environment=CLAUDE_BIN=/sciezka/do/claude   (zamiast PATH, pełna ścieżka programu)
+Nice=10

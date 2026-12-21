@@ -1,0 +1,9 @@
+{
+  "name": "cv-match",
+  "description": "Agent dopasowujący CV do oferty pracy — ocena dopasowania (score ATS), research firmy, przepisanie CV i list motywacyjny na sprawdzonych promptach.",
+  "version": "0.1.16",
+  "author": {
+    "name": "Łukasz Hodorowicz"
+  },
+  "license": "MIT"
+}

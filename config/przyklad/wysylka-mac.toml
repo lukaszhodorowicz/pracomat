@@ -1,0 +1,50 @@
+# Wzór ustawień agenta wysyłki na Macu (faza 3). Kopia do config/wysylka-mac.toml poza gitem.
+# Uruchomienie: python3 -m automat.wysylka_mac --config <ten plik> --raz  (albo CV_MATCH_MAC_CONFIG)
+
+serwer = "http://127.0.0.1:8898/ZMIEN-NA-TOKEN-STRONY"   # adres strony przeglądu z tokenem w ścieżce
+api_token = "plik:~/.config/cv-match/api-token"          # token API wysyłki: "plik:<ścieżka>" (domyślnie), "env:<ZMIENNA>" albo "keychain:<nazwa>"
+kto = "mac"                                              # nazwa agenta w dzienniku zadań
+
+[sciezki]
+wyniki = "/sciezka/do/cv-match/wyniki"          # teczki (synchronizowane z serwerem)
+kandydat = "/sciezka/do/config/kandydat.toml"   # dane kandydata: jedyne źródło wartości poza teczką
+systemy = "/sciezka/do/config/systemy.toml"
+stan = "~/.local/state/cv-automat-mac"          # dziennik biegów i blokada, poza synchronizacją
+# repo = "/sciezka/do/cv-match"                 # domyślnie katalog nad automat/
+
+# Modele AI (wysylka, nowy_system, dostawca, wysiłek) ustawia się w modele.toml obok tego pliku
+# (wzór: config/przyklad/modele.toml). Sekcja [modele] jest już niepotrzebna.
+
+[limity]
+agent_s = 900                # limit jednego biegu agenta
+czekaj_na_potwierdzenie_s = 1800   # tryb ręczny: ile czekamy na ekran potwierdzenia
+
+[poczta]                     # kanał „mail” (SMTP z SSL); bez tej sekcji albo z wlaczona = false kanał jest wyłączony
+wlaczona = false             # true włącza wysyłkę maili przez SMTP
+host = "mail.example.com"
+port = 465
+nadawca = "kandydat@example.com"
+haslo = "plik:~/.config/cv-match/smtp-haslo"   # "plik:<ścieżka>" (domyślnie), "env:<ZMIENNA>" albo "keychain:<nazwa>"
+
+[sprawdzanie_poczty]         # przycisk „Sprawdź” na /wyslane: odświeżenie lokalnej migawki poczty i skan na Macu
+polecenie_migawki = ""       # polecenie odświeżające migawkę dump.jsonl (skrypt na Macu); puste = sprawdzanie z panelu nieustawione
+migawka = ""                 # ścieżka do pliku dump.jsonl (gdy puste, używa zmiennej CV_MATCH_MIGAWKA_POCZTY)
+limit_s = 120                # limit czasu wykonania polecenia odświeżającego migawkę (s)
+
+[pracuj]                     # konto pracuj.pl: przed formularzem kod ustawia CV z teczki jako domyślne na koncie
+usuwaj_najstarsze_cv = false # true: przy komplecie 6 CV kod usuwa najstarsze (nie domyślne, nie z Kreatora CV),
+#                            # kopia zostaje w teczce oferty; false: bieg staje z listą nazw, jedno CV usuwasz sam na koncie
+
+[przegladarka]               # którą przeglądarką wysyłamy; bez tej sekcji działa Safari (tylko macOS)
+rodzaj = "safari"            # "safari" (macOS) albo "chrome" (Linux, macOS, Windows); poniższe pola dotyczą tylko chrome
+# program = "/usr/bin/google-chrome"                    # ścieżka do Chrome albo Chromium
+# profil = "~/.local/state/cv-automat/chrome-profil"    # katalog z zalogowanymi sesjami; jeden Chrome naraz na ten katalog
+# ekran = ":98"              # DISPLAY ekranu wirtualnego na serwerze bez monitora; puste = ekran bieżący (komputer z monitorem)
+# proxy = ""                 # opcjonalnie, np. "socks5://127.0.0.1:1080"; puste = Chrome wychodzi adresem komputera
+# proxy_adres_oczekiwany = []   # opcjonalnie: adresy, jakie ma pokazać strona sprawdzenia; pusta lista = bez sprawdzania
+# adres_sprawdzenia_adresu = "https://ifconfig.me/ip"
+# min_wolna_pamiec_mb = 1500 # bezpiecznik przed startem Chrome (okno z jedną kartą zajmuje ok. 1,5 GB); 0 = wyłączony
+# limit_startu_s = 30        # ile sekund czekamy, aż Chrome poda port zdalnego sterowania
+# odczekanie_po_odmowie_min = 120   # po odmowie portalu (429, blokada, weryfikacja) bieg nie bierze zadań tego systemu przez tyle minut; 0 = bez odczekania
+# bez_piaskownicy = false    # RYZYKO: true dodaje --no-sandbox, bez którego Chrome nie wystartuje jako root w Linuksie.
+#                            # Strony ogłoszeń (obce) działają wtedy z uprawnieniami procesu; wolisz uruchomić automat jako zwykły użytkownik.

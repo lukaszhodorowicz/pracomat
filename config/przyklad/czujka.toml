@@ -1,0 +1,115 @@
+# Wzór konfiguracji czujki cv-match (bez danych). Kopia do config/czujka.toml poza gitem.
+# Uruchomienie: python3 -m czujka.uruchom --config <plik> [--na-sucho]   (albo zmienna CV_CZUJKA_CONFIG)
+# Czujka zbiera oferty z portali i dopisuje nowe do magazynu ofert automatu (ten sam plik SQLite co w automat.toml).
+
+[magazyn]
+typ = "sqlite"                                 # "sqlite" (domyślnie) albo "baserow" (wtedy dalej url i token)
+plik = "~/.local/state/cv-automat/oferty.db"   # ten sam plik co [sqlite] plik w automat.toml
+tabele = [625, 624]                            # 625: LinkedIn i agregatory, 624: pracuj.pl
+# url = "https://baserow.example.com"          # tylko przy typ = "baserow"
+# token_plik = "/sciezka/do/pliku-z-tokenem"
+# token_keychain = ""                          # zapasowo na Macu: nazwa wpisu w Keychain
+
+[stan]
+plik = "~/.local/state/cv-automat/czujka-stan.json"   # okna LinkedIna i licznik ciszy; przeżywa restart
+
+[http]
+odstep_s = 1.0                                 # najkrótsza przerwa między zapytaniami do jednego hosta
+
+# Filtry ofert wspólne dla źródeł (listy słów, progi i firmy blokowane); źródło bez własnego wpisu w [portale.<nazwa>.filtry]
+# bierze wartości stąd (domyślne dla wszystkich pól leżą w czujka/filtry_domyslne.toml).
+# Słowo bez gwiazdki dopasowuje całe słowo (np. "engineer"), z gwiazdką * na końcu początek słowa (np. "programist*"),
+# a z gwiazdkami po obu stronach fragment w dowolnym miejscu (np. "*gpt*").
+[filtry]
+firmy_blokowane = []
+# min_roczne = 30000
+# min_mies = 2500
+# max_wiek_dni = 7
+# tytul_zakazane = [...]
+# tytul_wyjatki = [...]
+# tytul_szum = []
+# wykluczone_systemy = [...]
+
+[powiadomienie]                                # raport zawsze idzie na ekran; poniżej opcjonalnie dalej
+plik = ""                                      # dopisuj raport i alarmy do tego pliku (puste = nie)
+webhook_url = ""                               # POST JSON {"text": "..."} na ten adres (puste = nie)
+max_ofert = 25                                 # ile nowych ofert wypisać w raporcie
+
+# Frazy wspólne dla agregatorów (Himalayas, Jobicy) i okno świeżości w godzinach (NoFluffJobs, justjoin.it,
+# rocketjobs.pl, WeWorkRemotely, Working Nomads, zlecenia n8n, EU Remote Jobs, Remote Rocketship).
+[agregatory]
+okno_h = 48
+frazy = []                                     # wypełnia rozmowa „Czego szukasz” w kreatorze albo Ustawienia › Szukanie
+
+# ---- Portale: każdy da się wyłączyć (wlaczony = false). Wszystkie są domyślnie włączone (D-2026-11-06-02). ----
+# Każdy portal ma też klucz `posrednik`: adres pośrednika sieciowego dla jego zapytań: lista i opisy w czujce oraz strony ofert
+# dociągane osobno przez odsiew i bramkę potoku (te wybierają pośrednika po domenie adresu strony), np.
+# posrednik = "socks5h://127.0.0.1:1080" albo "http://adres:port"; puste lub brak = połączenie bezpośrednie (SOCKS wymaga PySocks).
+# Dotyczy też LinkedIna: czujka, opisy z jego strony w odsiewie (odsiew/opisy_linkedin.py) i bin/linkedin-api.py.
+# Dociąganie opisów poza czujką szuka tego pliku w CV_CZUJKA_CONFIG albo jako czujka.toml obok odsiew.toml / automat.toml.
+
+[portale.linkedin]
+wlaczony = true
+# Grupy fraz przechodzone w jednym biegu (frazy od przejrzanej najdawniej, fraza bez wpisu w stanie pierwsza; kolejność grup
+# z tej listy rozstrzyga tylko remis); dopisanie stanowiska = jedna linia w grupie. Wzór nie ma żadnej grupy: grupy
+# układa rozmowa „Czego szukasz” w kreatorze (albo wpisujesz je w Ustawieniach › Szukanie). Bez nich czujka nie rusza.
+kolejnosc = []
+zapytan_naraz = 5                     # tyle zapytań do LinkedIna naraz (listy i opisy, 1-20); po udanym bez przerwy
+przerwa_po_odmowie_s = 3              # odmowa (403, 429, ściana logowania): to samo zapytanie wraca po tylu sekundach (0-600)
+odmow_pod_rzad = 20                   # tyle odmów pod rząd jednego zapytania przerywa bieg LinkedIna (1-1000)
+okno_margines_s = 3600                # okno świeżości frazy = czas od jej ostatniego przejrzenia + margines
+okno_podloga_s = 7200
+okno_sufit_s = 86400
+okno_zasiew_s = 7200                  # fraza bez wpisu w stanie (ani znacznika grupy): krótkie okno (zasiew), nie doba naraz
+max_stron_na_fraze = 100
+prog_pustych = 0.5                    # więcej pustych tytułów lub opisów = parser pękł, zapis wstrzymany
+min_probka = 5
+alarm_cisza_biegi = 30                # tyle biegów grup bez nowych ofert = alarm ciszy
+filtr_czasu = true                    # false: bez f_TPR (od 20.11.2026 LinkedIn odpowiada na niego błędem 500), tylko pierwsze strony frazy
+stron_bez_filtra = 3                  # przy filtr_czasu = false: tyle stron (po 10 ofert) na frazę
+dni_bez_filtra = 2                    # przy filtr_czasu = false: oferty z datą starszą niż tyle dni odpadają jako „za stare”
+
+[portale.linkedin.wspolne]            # parametry każdego zapytania; f_E = 4 poziom Mid-Senior
+location = "Poland"
+f_E = "4"
+
+[portale.linkedin.grupy]
+
+[portale.linkedin.filtry]
+firmy_blokowane = []
+
+[portale.pracuj]
+wlaczony = true
+dni = 1                               # tylko oferty z ostatniej doby (po `lastPublicated`)
+frazy = []                            # wypełnia rozmowa „Czego szukasz” w kreatorze albo Ustawienia › Szukanie
+
+[portale.himalayas]
+wlaczony = true
+[portale.jobicy]
+wlaczony = true
+[portale.remoteok]
+wlaczony = true
+[portale.nofluffjobs]
+wlaczony = true
+max_stron = 10
+[portale.justjoin]
+wlaczony = true
+max_stron = 20
+[portale.rocketjobs]
+wlaczony = true
+max_stron = 6
+[portale.weworkremotely]
+wlaczony = true
+[portale.workingnomads]
+wlaczony = true
+[portale.n8n_zlecenia]
+wlaczony = true
+[portale.euremotejobs]
+wlaczony = true
+odstep_s = 0.5
+
+[portale.remoterocketship]            # Cloudflare blokuje adresy serwerów; z domowego łącza działa (wpisz `posrednik` z takiego łącza)
+wlaczony = true
+# posrednik = ""                     # np. "socks5h://127.0.0.1:1080"; puste lub brak = bezpośrednio
+limit = 40                            # najwięcej stron ofert na bieg
+odstep_s = 2.0

@@ -1,0 +1,11 @@
+# Wzór timera systemd (Linux): bieg wysyłki co 5 minut. NIE instalować bez zgody właściciela.
+[Unit]
+Description=cv-match: bieg wysyłki co 5 minut
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=5min
+Unit=cv-match-wysylka.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,98 @@
+#!/usr/bin/env bash
+# Polecenie `cv-match` zainstalowanego programu: zaktualizuj, odinstaluj, uruchom, adres, wersja.
+# Leży w paczce wydania (bin/cv-match); instalator dowiązuje je w ~/.local/bin. Zgodne z bash 3.2 (macOS).
+# Całość działa w funkcjach wołanych z ostatniej linii, bo aktualizacja i odinstalowanie podmieniają ten plik.
+set -euo pipefail
+
+ja="$0"
+while [ -L "$ja" ]; do
+  cel=$(readlink "$ja")
+  case "$cel" in /*) ja="$cel" ;; *) ja="$(dirname "$ja")/$cel" ;; esac
+done
+MOJ_PROGRAM=$(cd "$(dirname "$ja")/.." && pwd -P)
+export CV_MATCH_KATALOG="${CV_MATCH_KATALOG:-$(dirname "$MOJ_PROGRAM")}"
+# Wspólne funkcje i nazwy (katalogi, usługi, adres wydań) pochodzą z instalatora tej samej wersji.
+CV_MATCH_TYLKO_FUNKCJE=1 . "$MOJ_PROGRAM/bin/instaluj.sh"
+
+pomoc() {
+  cat <<KONIEC
+cv-match zaktualizuj   pobiera i instaluje najnowsze wydanie; ustawienia i dane zostają
+cv-match odinstaluj    usuwa program i usługi; o ustawienia i dane pyta (--usun-dane, --zostaw-dane)
+cv-match uruchom       uruchamia panel (i usługę, jeśli da się ją zarejestrować)
+cv-match adres         pokazuje adres panelu
+cv-match wersja        pokazuje zainstalowaną wersję
+KONIEC
+}
+
+zaktualizuj() {
+  local tmp
+  tmp=$(mktemp -d "${TMPDIR:-/tmp}/cv-match.XXXXXX")
+  pobierz "$(adres_wydania)/instaluj.sh" "$tmp/instaluj.sh"
+  # Nowy instalator zastępuje ten proces: podmienia program (także ten plik) i sprząta po sobie katalog tymczasowy.
+  CV_MATCH_TMP="$tmp" exec bash "$tmp/instaluj.sh" --aktualizacja ${1+"$@"}
+}
+
+usun_usluge_modelu() {
+  if [ "$SYSTEM" = Darwin ]; then
+    launchctl bootout "gui/$(id -u)/$ETYKIETA_MODELU" >/dev/null 2>&1 || true
+    rm -f "$HOME/Library/LaunchAgents/$ETYKIETA_MODELU.plist"
+  else
+    if command -v systemctl >/dev/null 2>&1; then systemd_uzytkownika disable --now "$JEDNOSTKA_MODELU" >/dev/null 2>&1 || true; fi
+    rm -f "${XDG_CONFIG_HOME:-$HOME/.config}/systemd/user/$JEDNOSTKA_MODELU"
+  fi
+}
+
+odinstaluj() {
+  local dane=pytaj odp=""
+  while [ $# -gt 0 ]; do
+    case "$1" in
+      --usun-dane) dane=usun ;;
+      --zostaw-dane) dane=zostaw ;;
+      *) blad "Nieznana opcja: $1 (znane: --usun-dane, --zostaw-dane)" ;;
+    esac
+    shift
+  done
+  [ -n "$KAT" ] && [ "$KAT" != "/" ] && [ "$KAT" != "$HOME" ] && [ -f "$PROGRAM/automat/instaluj.py" ] || blad "Nie znalazłem instalacji cv-match w $KAT."
+  if [ "$dane" = pytaj ]; then
+    if [ -t 0 ]; then
+      printf 'Usunąć też ustawienia i dane (%s, %s, %s oraz %s)? [t/N] ' "$CONFIG" "$KAT/dane" "$KAT/wyniki" "$STAN"
+      read -r odp || odp=""
+    fi
+    case "$odp" in t | T | tak | TAK | Tak) dane=usun ;; *) dane=zostaw ;; esac
+  fi
+  zatrzymaj_panel
+  # pozostałe procesy programu z jego środowiska: instalacja modelu w tle, cykl
+  pkill -f "$PY -m automat" >/dev/null 2>&1 || true
+  if [ "$SYSTEM" != Darwin ] && command -v systemctl >/dev/null 2>&1; then systemd_uzytkownika disable "$JEDNOSTKA_PANELU" >/dev/null 2>&1 || true; fi
+  rm -f "$USLUGA"
+  usun_usluge_modelu
+  if [ "$SYSTEM" != Darwin ] && command -v systemctl >/dev/null 2>&1; then systemd_uzytkownika daemon-reload >/dev/null 2>&1 || true; fi
+  rm -rf "$PROGRAM" "$KAT/program.nowy" "$KAT/program.stary" "$KAT/venv" "$KAT/uv" "$KAT/python" "$KAT/model" "$KAT/panel.log" "$CONFIG/przyklad"
+  if [ -L "$POLECENIE" ]; then rm -f "$POLECENIE"; fi
+  info "Usunąłem program cv-match, model lokalny i usługi."
+  if [ "$dane" = usun ]; then
+    rm -rf "$CONFIG" "$KAT/dane" "$KAT/wyniki" "$STAN"
+    rmdir "$KAT" >/dev/null 2>&1 || true
+    info "Usunąłem też ustawienia i dane."
+  else
+    info "Ustawienia i dane zostały: $CONFIG, $KAT/dane, $KAT/wyniki, $STAN. Ponowna instalacja z nich skorzysta; możesz je też usunąć ręcznie."
+  fi
+}
+
+main() {
+  local polecenie="${1:-pomoc}"
+  if [ $# -gt 0 ]; then shift; fi
+  ustal_system
+  case "$polecenie" in
+    zaktualizuj) zaktualizuj ${1+"$@"} ;;
+    odinstaluj) odinstaluj ${1+"$@"} ;;
+    uruchom) zaloz_konfiguracje >/dev/null; uruchom_panel --bez-modelu; info "Panel: $ADRES" ;;
+    adres) zaloz_konfiguracje >/dev/null; info "${ADRES%/start}/" ;;
+    wersja) cat "$PROGRAM/WERSJA" ;;
+    pomoc | -h | --help) pomoc ;;
+    *) pomoc >&2; exit 2 ;;
+  esac
+}
+
+main ${1+"$@"}
+exit $?

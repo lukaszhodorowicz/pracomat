@@ -1,0 +1,46 @@
+{
+    "work_mode": [
+        "zdalna",
+        "hybrydowa",
+        "lokalna"
+    ],
+    "work_mode_quote": "verbatim-string",
+    "candidate_allowed_countries": [
+        "country"
+    ],
+    "contract_type": [
+        [
+            "umowa o pracę",
+            "B2B",
+            "umowa zlecenie",
+            "umowa o dzieło",
+            "staż / praktyki",
+            "inna"
+        ]
+    ],
+    "salary": [
+        {
+            "min": "number",
+            "max": "number",
+            "currency": "currency",
+            "period": [
+                "godzina",
+                "dzień",
+                "miesiąc",
+                "rok"
+            ],
+            "gross_net": [
+                "brutto",
+                "netto"
+            ],
+            "contract_type": [
+                "umowa o pracę",
+                "B2B",
+                "umowa zlecenie",
+                "umowa o dzieło",
+                "staż / praktyki",
+                "inna"
+            ]
+        }
+    ]
+}

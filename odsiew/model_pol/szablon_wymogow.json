@@ -1,0 +1,74 @@
+{
+  "szablon": {
+    "required_qualifications": [
+      "verbatim-string"
+    ],
+    "nice_to_have_qualifications": [
+      "verbatim-string"
+    ],
+    "work_mode": [
+      "zdalna",
+      "hybrydowa",
+      "lokalna"
+    ],
+    "work_mode_quote": "verbatim-string",
+    "office_cities": [
+      "string"
+    ],
+    "candidate_allowed_countries": [
+      "country"
+    ],
+    "contract_type": [
+      [
+        "umowa o pracę",
+        "B2B",
+        "umowa zlecenie",
+        "umowa o dzieło",
+        "staż / praktyki",
+        "inna"
+      ]
+    ],
+    "seniority": [
+      "praktykant/stażysta",
+      "junior",
+      "mid",
+      "senior",
+      "ekspert",
+      "kierownik",
+      "dyrektor"
+    ],
+    "seniority_quote": "verbatim-string",
+    "min_years_experience": "number",
+    "industry": "string",
+    "salary": [
+      {
+        "min": "number",
+        "max": "number",
+        "currency": "currency",
+        "period": [
+          "godzina",
+          "dzień",
+          "miesiąc",
+          "rok"
+        ],
+        "gross_net": [
+          "brutto",
+          "netto"
+        ],
+        "contract_type": [
+          "umowa o pracę",
+          "B2B",
+          "umowa zlecenie",
+          "umowa o dzieło",
+          "staż / praktyki",
+          "inna"
+        ]
+      }
+    ],
+    "publication_date": "date",
+    "offer_valid_until": "date",
+    "employer_homepage_url": "url",
+    "apply_form_url": "url",
+    "application_email": "email-address"
+  }
+}

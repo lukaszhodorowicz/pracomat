@@ -1,0 +1,50 @@
+/* Style ekranu faktów tematu (E08, E12, E13) na Tablerze 1.4.0: lista tematów, kropki rodzajów, poprawianie i usuwanie w miejscu bez JS. */
+.cv-fakty-uklad { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; }
+.cv-fakty-tematy { flex: 1 1 240px; max-width: 280px; }
+.cv-fakty-glowna { flex: 999 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+.cv-fakty-tytul { margin: 0; display: inline-flex; align-items: center; gap: 8px; }
+.cv-fakty-temat { display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 44px; text-align: left; }
+.cv-fakty-wroc { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 500; color: #49566c; text-decoration: none; }
+.cv-fakty-wroc:hover { color: #066fd1; text-decoration: none; }
+.cv-fakty-naglowek { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+.cv-fakty-h1 { font-size: 22px; margin: 0; }
+.cv-fakty-podpis { margin-top: 2px; font-size: 14px; }
+.cv-fakty-akcja { min-height: 40px; display: inline-flex; align-items: center; gap: 6px; }
+.cv-fakty-sekcja { letter-spacing: .04em; }
+.cv-fakty-item { padding: 14px 18px; scroll-margin-top: 84px; }
+.cv-fakty-item-edycja { background: #f8fbff; }
+.cv-fakty-item-usun { background: #fef2f2; border-left: 3px solid #d63939; }
+.cv-fakty-wiersz { display: flex; gap: 14px; align-items: flex-start; }
+.cv-fakty-kropka { width: 8px; height: 8px; margin-top: 8px; flex: none; border-radius: 999px; }
+.cv-fakty-kropka-sm { width: 8px; height: 8px; flex: none; border-radius: 999px; }
+.cv-kropka-zwykly { background: #066fd1; }
+.cv-kropka-granica { background: #f59f00; }
+.cv-kropka-zakaz { background: #d63939; }
+.cv-fakty-tresc-kol { flex: 1; min-width: 0; }
+.cv-fakty-tresc { font-size: 15px; line-height: 1.5; overflow-wrap: anywhere; }
+.cv-fakty-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; align-items: center; }
+.cv-fakty-zrodlo { font-size: 12px; }
+.cv-fakty-przyciski { display: flex; gap: 4px; flex: none; }
+.cv-fakty-edycja, .cv-fakty-usun { display: flex; flex-direction: column; gap: 10px; margin: 0; }
+.cv-fakty-edycja-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.cv-fakty-etykieta { font-size: 13px; }
+.cv-fakty-podpowiedz { font-size: 12px; }
+.cv-fakty-rodzaje { display: inline-flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.cv-fakty-wybor { position: relative; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; margin: 0; }
+.cv-fakty-wybor input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.cv-fakty-wybor:has(input:focus-visible) { outline: 2px solid #066fd1; outline-offset: 2px; }
+.cv-fakty-wybor:has(input:checked) { background: #066fd1; border-color: #066fd1; color: #ffffff; }
+.cv-fakty-wybor:has(input:checked) .cv-fakty-kropka-sm { box-shadow: 0 0 0 1.5px rgba(255, 255, 255, .85); }
+.cv-fakty-spacer { flex: 1; }
+.cv-fakty-sekcje-wybor { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.cv-fakty-usun-naglowek { display: flex; align-items: flex-start; gap: 10px; color: #d63939; }
+.cv-fakty-usun-naglowek strong { display: block; font-size: 15px; }
+.cv-fakty-usun-naglowek span { font-size: 13px; }
+.cv-fakty-usun-tresc { font-size: 15px; line-height: 1.5; padding: 10px 12px; background: #ffffff; border: 1px solid #f5c2c7; border-radius: 6px; }
+.cv-fakty-pusto { padding: 18px; font-size: 14px; }
+.cv-fakty-dodaj { scroll-margin-top: 84px; }
+@media (max-width: 720px) {
+  .cv-fakty-tematy { max-width: none; flex-basis: 100%; order: 1; }
+}
+/* Wpis, do którego prowadzi odnośnik z „Do rozstrzygnięcia” (adres z kotwicą #fakt-…): podświetlony, żeby było widać, o który chodzi. */
+.cv-fakty-item:target { background: #fff8db; border-left: 3px solid #f59f00; box-shadow: 0 0 0 2px rgba(245, 159, 0, .35) inset; }

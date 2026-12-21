@@ -1,0 +1,13 @@
+{
+  "name": "cv-match",
+  "description": "Plugin cv-match — dopasowanie CV do ofert pracy.",
+  "owner": { "name": "Łukasz Hodorowicz" },
+  "plugins": [
+    {
+      "name": "cv-match",
+      "source": "./",
+      "description": "Skill dopasuj-cv: ocena dopasowania, research firmy, przepisanie CV + list motywacyjny na sprawdzonych promptach.",
+      "version": "0.1.16"
+    }
+  ]
+}

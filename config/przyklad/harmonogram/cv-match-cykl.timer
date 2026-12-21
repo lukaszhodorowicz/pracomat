@@ -1,0 +1,10 @@
+# Wzór timera systemd (Linux): budzi cykl co 15 minut; czy szukać decyduje `[harmonogram]` w automat.toml. NIE instalować bez zgody właściciela.
+[Unit]
+Description=cv-match: budzenie cyklu co 15 minut
+
+[Timer]
+OnCalendar=*-*-* *:00/15:00
+Unit=cv-match-cykl.service
+
+[Install]
+WantedBy=timers.target

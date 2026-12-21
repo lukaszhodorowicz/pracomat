@@ -1,0 +1,112 @@
+{
+    "625/13413": {
+        "wejscie": "Stanowisko (portal): Lead for Applied AI\nFirma (portal): Pracownia Obiegu Sygnału\nData publikacji (portal): 2025-03-10\nBranża: doradztwo inżynieryjne i IT\nOpole\nRemote within Poland.\nUmowy: umowa o pracę, B2B, umowa zlecenie\nBuild and deploy AI agents for internal workflows.\nZgłoszenia do 2025-04-04.\nWymagania:\nPractical work on AI or process automation\nBuild agents in Copilot Studio and connect workflow tools\nUnderstand governance for generative models\nTake proposed automations from trial to adoption\nHost internal workshops and coordinate a practice group\nWork with security, architects and business teams\nEnglish at C1\nMile widziane:\nA cloud model platform such as Vertex AI\nOrganizational change and AI controls\nA low-code platform certificate",
+        "odpowiedz": {
+            "work_mode": "zdalna",
+            "work_mode_quote": "Remote within Poland.",
+            "candidate_allowed_countries": [
+                "PL"
+            ],
+            "contract_type": [
+                "umowa o pracę",
+                "B2B",
+                "umowa zlecenie"
+            ],
+            "salary": [],
+            "obszar_roli": "wdrażanie AI i agenci AI"
+        }
+    },
+    "625/13344": {
+        "wejscie": "Stanowisko (portal): Learning Program Designer\nFirma (portal): Studio Papierowy Księżyc\nData publikacji (portal): 2025-03-11\nBranża: gry komputerowe\nGdynia, Lutsk, Ternopil\nWork remotely in Poland or Ukraine, or use one of our offices.\nUmowy: umowa o pracę\nCreate general employee training for a game studio.\nWymagania:\nAt least two years planning staff development\nWork across countries and production teams\nDesign instruction for adults\nAssess training needs, deliver courses and measure results\nCoordinate several schedules and follow up on open tasks\nEnglish at B2 or above\nMile widziane:\nDelivered internal courses on AI or team leadership\nWorked in games or another creative field\nAdministered a learning platform",
+        "odpowiedz": {
+            "work_mode": "zdalna",
+            "work_mode_quote": "Work remotely in Poland or Ukraine, or use one of our offices.",
+            "candidate_allowed_countries": [
+                "PL",
+                "UA"
+            ],
+            "contract_type": [
+                "umowa o pracę"
+            ],
+            "salary": [],
+            "obszar_roli": "szkolenia z innej dziedziny niż AI i automatyzacja"
+        }
+    },
+    "624/206": {
+        "wejscie": "Stanowisko (portal): Kierownik kampanii B2B\nFirma (portal): Chmura z Papieru\nData publikacji (portal): 2025-03-12\nBranża: usługi chmurowe\nLublin, Opole\nPracujemy zdalnie przez cały tydzień.\nUmowy: B2B\nProwadź kampanie i rozwijaj komunikację produktową dla usług chmurowych.\nZgłoszenia do 2025-04-04.\nWymagania:\nPięć lat prowadzenia kampanii, najlepiej w B2B\nSamodzielna obsługa płatnych kanałów i pomiar konwersji\nTworzenie materiałów produktowych oraz pozyskiwanie i utrzymanie klientów\nKoordynowanie zespołu i wykonywanie bieżących zadań kampanii\nKorzystanie z CRM oraz usprawnianie rutynowej pracy za pomocą AI\nPolski i angielski na poziomie B2 lub C1\nMile widziane:\nMarketing usług informatycznych\nPraca w małym zespole produktowym",
+        "odpowiedz": {
+            "work_mode": "zdalna",
+            "work_mode_quote": "Pracujemy zdalnie przez cały tydzień.",
+            "candidate_allowed_countries": [],
+            "contract_type": [
+                "B2B"
+            ],
+            "salary": [],
+            "obszar_roli": "marketing bez automatyzacji"
+        }
+    },
+    "625/13368": {
+        "wejscie": "Stanowisko (portal): Starszy inżynier infrastruktury\nFirma (portal): Zakłady Sprężynowego Prądu\nData publikacji (portal): 2025-03-13\nBranża: energetyka\nGliwice, Tychy\nPracujemy częściowo w biurze, a częściowo z domu.\nUmowy: umowa o pracę\nKonfiguruj serwery pod usługi AI, automatyzuj wdrożenia i dyżuruj przy awariach.\nWynagrodzenie: 8900–13500 PLN brutto.\nWymagania:\nObsługa platform uruchamiających modele\nDoświadczenie z DevOps lub utrzymaniem systemów\nAutomatyzacja administracji za pomocą skryptów\nPraca z Git i infrastrukturą opisywaną kodem\nMonitorowanie wdrożeń AI oraz bezpieczna obsługa uprawnień\nDobra znajomość języka skryptowego i współpraca przy awariach\nMile widziane:\nObsługa klastrów i potoków CI/CD\nWdrażanie usług na serwerach GPU",
+        "odpowiedz": {
+            "work_mode": "hybrydowa",
+            "work_mode_quote": "Pracujemy częściowo w biurze, a częściowo z domu.",
+            "candidate_allowed_countries": [],
+            "contract_type": [
+                "umowa o pracę"
+            ],
+            "salary": [
+                {
+                    "min": 8900,
+                    "max": 13500,
+                    "currency": "PLN",
+                    "period": null,
+                    "gross_net": "brutto",
+                    "contract_type": "umowa o pracę"
+                }
+            ],
+            "obszar_roli": "administracja IT, infrastruktura, DevOps"
+        }
+    },
+    "625/13364": {
+        "wejscie": "Stanowisko (portal): Associate Implementation Consultant\nFirma (portal): Srebrny Suwak Kontroli\nData publikacji (portal): 2025-03-14\nBranża: testowanie, inspekcja i certyfikacja\nKielce\nHybrid schedule with an office in Kielce, Poland.\nSet up a certification portal and help customers import their data.\nWynagrodzenie: 105000–137000 PLN brutto rocznie.\nWymagania:\nTwo years working in a commercial setting\nEnglish and fluent German or French\nComfort with numbers and spreadsheets\nUse relational databases and write SQL queries\nPick up web tools quickly and guide customers through setup\nMile widziane:\nSoftware rollout or customer support experience\nA degree in a technical field\nFamiliarity with compliance, supply chains or workplace safety\nAbility to read JavaScript or XML",
+        "odpowiedz": {
+            "work_mode": "hybrydowa",
+            "work_mode_quote": "Hybrid schedule with an office in Kielce, Poland.",
+            "candidate_allowed_countries": [],
+            "contract_type": [],
+            "salary": [
+                {
+                    "min": 105000,
+                    "max": 137000,
+                    "currency": "PLN",
+                    "period": "rok",
+                    "gross_net": "brutto",
+                    "contract_type": null
+                }
+            ],
+            "obszar_roli": "inny obszar"
+        }
+    },
+    "625/13362": {
+        "wejscie": "Stanowisko (portal): Młodszy konsultant wsparcia IT\nFirma (portal): Gabinet Cyfrowa Fala\nData publikacji (portal): 2025-03-15\nBranża: oprogramowanie\nRzeszów\nDyżury hybrydowe między 8.00 a 19.00.\nDiagnozuj problemy użytkowników i przekazuj zgłoszenia do serwisu.\nWymagania:\nWykształcenie wyższe\nSwobodne rozmowy po angielsku\nHiszpański lub niemiecki na poziomie co najmniej B2\nDostępność na pełny etat\nObsługa poczty i pakietu biurowego\nJasne przekazywanie instrukcji przez telefon\nMile widziane:\nPraktyka w obsłudze zgłoszeń lub chęć nauki",
+        "odpowiedz": {
+            "work_mode": "hybrydowa",
+            "work_mode_quote": "Dyżury hybrydowe między 8.00 a 19.00.",
+            "candidate_allowed_countries": [],
+            "contract_type": [],
+            "salary": [],
+            "obszar_roli": "inny obszar"
+        }
+    },
+    "625/13402": {
+        "wejscie": "Stanowisko (portal): AI Delivery Manager\nFirma (portal): Latarnia Serwerowa Północy\nData publikacji (portal): 2025-03-16\nBranża: centra danych\nPlan internal rollouts of AI agents and take responsibility for adoption.\nWymagania:\nFive years delivering technology projects or equivalent experience with a relevant degree\nCoordinate live software or data products from planning to maintenance\nTurn goals into measurable requirements and report risks to leadership\nUnderstand language model deployment, running costs and responsible use\nUse project boards and agree on priorities with engineering and governance teams\nIdentify privacy, bias and unreliable outputs before deploying\nMile widziane:\nA project management qualification\nEnterprise AI deployment and security review\nProcess mapping and mentoring distributed teams",
+        "odpowiedz": {
+            "work_mode": null,
+            "work_mode_quote": null,
+            "candidate_allowed_countries": [],
+            "contract_type": [],
+            "salary": [],
+            "obszar_roli": "wdrażanie AI i agenci AI"
+        }
+    }
+}

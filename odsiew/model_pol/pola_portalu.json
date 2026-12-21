@@ -1,0 +1,22 @@
+{
+  "_opis": "Pola portalu w nagłówku tekstu dla modelu pól (kolejność jak w prototypie etap6_nuextract.POLA_PORTALU). Wynagrodzenie (z widełek, waluty i okresu) idzie zaraz po polu `wynagrodzenie_po`. Wartość z `pomijane_z` pole pomija (nofluffjobs: lista wyboru krajów ze strony, nie warunek ogłoszenia). Adresy wchodzą tylko, gdy ich źródło zaczyna się od podanego początku (dane portalu, nie link wyciągnięty z opisu).",
+  "dopisek": " (portal)",
+  "pola": [
+    ["tytul", "Stanowisko"],
+    ["firma", "Firma"],
+    ["tryb_z_portalu", "Tryb pracy"],
+    ["lokalizacja", "Lokalizacja"],
+    ["wymagana_lokalizacja_kandydata", "Wymagana lokalizacja kandydata"],
+    ["rodzaj_umowy", "Rodzaj umowy"],
+    ["poziom", "Poziom"],
+    ["branza", "Branża lub kategoria"],
+    ["data_publikacji", "Data publikacji"],
+    ["wazne_do", "Ważne do"]
+  ],
+  "wynagrodzenie": {"etykieta": "Wynagrodzenie", "po": "rodzaj_umowy", "od": "widelki_od", "do": "widelki_do", "dopiski": ["waluta", "okres_stawki"]},
+  "pomijane_z": {"wymagana_lokalizacja_kandydata": "---"},
+  "adresy": [
+    {"klucz": "strona_firmy", "etykieta": "Strona firmy", "zrodlo": "strona_firmy_zrodlo", "zrodlo_od": "blok danych ogłoszenia"},
+    {"klucz": "adres_aplikowania", "etykieta": "Adres aplikowania", "zrodlo": "adres_aplikowania_zrodlo", "zrodlo_od": "API"}
+  ]
+}

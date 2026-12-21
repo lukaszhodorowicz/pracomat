@@ -1,0 +1,13 @@
+# Wzór usługi systemd (Linux, serwer bez monitora): ekran wirtualny Xvfb dla Chrome wysyłki. NIE instalować bez zgody właściciela.
+# Numer ekranu (:98) ma być taki sam jak `[przegladarka] ekran` w wysylka-mac.toml i w cv-match-podglad.service.
+# Wybierz numer, którego nie używa nic innego na tym komputerze (`ls /tmp/.X11-unix/`).
+[Unit]
+Description=cv-match: ekran wirtualny dla Chrome wysyłki (Xvfb :98)
+
+[Service]
+ExecStart=/usr/bin/Xvfb :98 -screen 0 1440x900x24 -nolisten tcp
+Restart=on-failure
+Nice=10
+
+[Install]
+WantedBy=multi-user.target

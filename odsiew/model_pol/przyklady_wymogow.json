@@ -1,0 +1,258 @@
+{
+    "625/13413": {
+        "required_qualifications": [
+            "Practical work on AI or process automation",
+            "Build agents in Copilot Studio and connect workflow tools",
+            "Understand governance for generative models",
+            "Take proposed automations from trial to adoption",
+            "Host internal workshops and coordinate a practice group",
+            "Work with security, architects and business teams",
+            "English at C1"
+        ],
+        "nice_to_have_qualifications": [
+            "A cloud model platform such as Vertex AI",
+            "Organizational change and AI controls",
+            "A low-code platform certificate"
+        ],
+        "work_mode": "zdalna",
+        "work_mode_quote": "Remote within Poland.",
+        "office_cities": [
+            "Opole"
+        ],
+        "candidate_allowed_countries": [
+            "PL"
+        ],
+        "contract_type": [
+            "umowa o pracę",
+            "B2B",
+            "umowa zlecenie"
+        ],
+        "seniority": "kierownik",
+        "seniority_quote": "Lead for Applied AI",
+        "min_years_experience": null,
+        "industry": "doradztwo inżynieryjne i IT",
+        "salary": [],
+        "publication_date": "2025-03-10",
+        "offer_valid_until": "2025-04-04",
+        "employer_homepage_url": null,
+        "apply_form_url": null,
+        "application_email": null
+    },
+    "625/13344": {
+        "required_qualifications": [
+            "At least two years planning staff development",
+            "Work across countries and production teams",
+            "Design instruction for adults",
+            "Assess training needs, deliver courses and measure results",
+            "Coordinate several schedules and follow up on open tasks",
+            "English at B2 or above"
+        ],
+        "nice_to_have_qualifications": [
+            "Delivered internal courses on AI or team leadership",
+            "Worked in games or another creative field",
+            "Administered a learning platform"
+        ],
+        "work_mode": "zdalna",
+        "work_mode_quote": "Work remotely in Poland or Ukraine, or use one of our offices.",
+        "office_cities": [
+            "Gdynia",
+            "Lutsk",
+            "Ternopil"
+        ],
+        "candidate_allowed_countries": [
+            "PL",
+            "UA"
+        ],
+        "contract_type": [
+            "umowa o pracę"
+        ],
+        "seniority": null,
+        "seniority_quote": null,
+        "min_years_experience": 2,
+        "industry": "gry komputerowe",
+        "salary": [],
+        "publication_date": "2025-03-11",
+        "offer_valid_until": null,
+        "employer_homepage_url": null,
+        "apply_form_url": null,
+        "application_email": null
+    },
+    "624/206": {
+        "required_qualifications": [
+            "Pięć lat prowadzenia kampanii, najlepiej w B2B",
+            "Samodzielna obsługa płatnych kanałów i pomiar konwersji",
+            "Tworzenie materiałów produktowych oraz pozyskiwanie i utrzymanie klientów",
+            "Koordynowanie zespołu i wykonywanie bieżących zadań kampanii",
+            "Korzystanie z CRM oraz usprawnianie rutynowej pracy za pomocą AI",
+            "Polski i angielski na poziomie B2 lub C1"
+        ],
+        "nice_to_have_qualifications": [
+            "Marketing usług informatycznych",
+            "Praca w małym zespole produktowym"
+        ],
+        "work_mode": "zdalna",
+        "work_mode_quote": "Pracujemy zdalnie przez cały tydzień.",
+        "office_cities": [
+            "Lublin",
+            "Opole"
+        ],
+        "candidate_allowed_countries": [],
+        "contract_type": [
+            "B2B"
+        ],
+        "seniority": "kierownik",
+        "seniority_quote": "Kierownik kampanii B2B",
+        "min_years_experience": 5,
+        "industry": "usługi chmurowe",
+        "salary": [],
+        "publication_date": "2025-03-12",
+        "offer_valid_until": "2025-04-04",
+        "employer_homepage_url": null,
+        "apply_form_url": null,
+        "application_email": null
+    },
+    "625/13368": {
+        "required_qualifications": [
+            "Obsługa platform uruchamiających modele",
+            "Doświadczenie z DevOps lub utrzymaniem systemów",
+            "Automatyzacja administracji za pomocą skryptów",
+            "Praca z Git i infrastrukturą opisywaną kodem",
+            "Monitorowanie wdrożeń AI oraz bezpieczna obsługa uprawnień",
+            "Dobra znajomość języka skryptowego i współpraca przy awariach"
+        ],
+        "nice_to_have_qualifications": [
+            "Obsługa klastrów i potoków CI/CD",
+            "Wdrażanie usług na serwerach GPU"
+        ],
+        "work_mode": "hybrydowa",
+        "work_mode_quote": "Pracujemy częściowo w biurze, a częściowo z domu.",
+        "office_cities": [
+            "Gliwice",
+            "Tychy"
+        ],
+        "candidate_allowed_countries": [],
+        "contract_type": [
+            "umowa o pracę"
+        ],
+        "seniority": "senior",
+        "seniority_quote": "Starszy inżynier infrastruktury",
+        "min_years_experience": null,
+        "industry": "energetyka",
+        "salary": [
+            {
+                "min": 8900,
+                "max": 13500,
+                "currency": "PLN",
+                "period": null,
+                "gross_net": "brutto",
+                "contract_type": "umowa o pracę"
+            }
+        ],
+        "publication_date": "2025-03-13",
+        "offer_valid_until": null,
+        "employer_homepage_url": null,
+        "apply_form_url": null,
+        "application_email": null
+    },
+    "625/13364": {
+        "required_qualifications": [
+            "Two years working in a commercial setting",
+            "English and fluent German or French",
+            "Comfort with numbers and spreadsheets",
+            "Use relational databases and write SQL queries",
+            "Pick up web tools quickly and guide customers through setup"
+        ],
+        "nice_to_have_qualifications": [
+            "Software rollout or customer support experience",
+            "A degree in a technical field",
+            "Familiarity with compliance, supply chains or workplace safety",
+            "Ability to read JavaScript or XML"
+        ],
+        "work_mode": "hybrydowa",
+        "work_mode_quote": "Hybrid schedule with an office in Kielce, Poland.",
+        "office_cities": [
+            "Kielce"
+        ],
+        "candidate_allowed_countries": [],
+        "contract_type": [],
+        "seniority": "junior",
+        "seniority_quote": "Associate Implementation Consultant",
+        "min_years_experience": 2,
+        "industry": "testowanie, inspekcja i certyfikacja",
+        "salary": [
+            {
+                "min": 105000,
+                "max": 137000,
+                "currency": "PLN",
+                "period": "rok",
+                "gross_net": "brutto",
+                "contract_type": null
+            }
+        ],
+        "publication_date": "2025-03-14",
+        "offer_valid_until": null,
+        "employer_homepage_url": null,
+        "apply_form_url": null,
+        "application_email": null
+    },
+    "625/13362": {
+        "required_qualifications": [
+            "Wykształcenie wyższe",
+            "Swobodne rozmowy po angielsku",
+            "Hiszpański lub niemiecki na poziomie co najmniej B2",
+            "Dostępność na pełny etat",
+            "Obsługa poczty i pakietu biurowego",
+            "Jasne przekazywanie instrukcji przez telefon"
+        ],
+        "nice_to_have_qualifications": [
+            "Praktyka w obsłudze zgłoszeń lub chęć nauki"
+        ],
+        "work_mode": "hybrydowa",
+        "work_mode_quote": "Dyżury hybrydowe między 8.00 a 19.00.",
+        "office_cities": [
+            "Rzeszów"
+        ],
+        "candidate_allowed_countries": [],
+        "contract_type": [],
+        "seniority": "junior",
+        "seniority_quote": "Młodszy konsultant wsparcia IT",
+        "min_years_experience": null,
+        "industry": "oprogramowanie",
+        "salary": [],
+        "publication_date": "2025-03-15",
+        "offer_valid_until": null,
+        "employer_homepage_url": null,
+        "apply_form_url": null,
+        "application_email": null
+    },
+    "625/13402": {
+        "required_qualifications": [
+            "Five years delivering technology projects or equivalent experience with a relevant degree",
+            "Coordinate live software or data products from planning to maintenance",
+            "Turn goals into measurable requirements and report risks to leadership",
+            "Understand language model deployment, running costs and responsible use",
+            "Use project boards and agree on priorities with engineering and governance teams",
+            "Identify privacy, bias and unreliable outputs before deploying"
+        ],
+        "nice_to_have_qualifications": [
+            "A project management qualification",
+            "Enterprise AI deployment and security review",
+            "Process mapping and mentoring distributed teams"
+        ],
+        "work_mode": null,
+        "work_mode_quote": null,
+        "office_cities": [],
+        "candidate_allowed_countries": [],
+        "contract_type": [],
+        "seniority": "kierownik",
+        "seniority_quote": "AI Delivery Manager",
+        "min_years_experience": 5,
+        "industry": "centra danych",
+        "salary": [],
+        "publication_date": "2025-03-16",
+        "offer_valid_until": null,
+        "employer_homepage_url": null,
+        "apply_form_url": null,
+        "application_email": null
+    }
+}

@@ -1,0 +1,42 @@
+name: testy
+
+# Testy projektu na maszynach GitHuba, w sześciu częściach (podział według czasów: .github/podziel-testy.py).
+# Sprawdzenie wymagane do scalenia: „wynik”.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: testy-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  testy:
+    name: testy (${{ matrix.czesc }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        czesc: [czesc-1, czesc-2, czesc-3, czesc-4, czesc-5, czesc-6]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - run: pip install -r requirements-dev.txt
+      - run: bash .github/testy.sh ${{ matrix.czesc }}
+
+  wynik:
+    if: always()
+    needs: testy
+    runs-on: ubuntu-latest
+    steps:
+      - run: test "${{ needs.testy.result }}" = "success"

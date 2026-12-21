@@ -1,0 +1,14 @@
+[
+  {
+    "nazwa": "Doświadczenie zawodowe",
+    "opis": "Pracodawcy i własne firmy z rolą i okresem pracy (firma · lata), zakres obowiązków, skala i klienci w każdym miejscu pracy; do wymogów o latach doświadczenia i o doświadczeniu na podobnym stanowisku."
+  },
+  {
+    "nazwa": "Osiągnięcia",
+    "opis": "Efekty i wyniki pracy kandydata: liczby, wyniki kampanii, skala, nagrody i rzeczy, które zbudował albo wydał (książka, kanały, aplikacje, produkty)."
+  },
+  {
+    "nazwa": "Wykształcenie",
+    "opis": "Studia, kierunek i tytuł zawodowy, szkoła średnia i oceny, certyfikaty."
+  }
+]

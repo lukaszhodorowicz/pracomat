@@ -1,0 +1,766 @@
+/* Panel Asystenta wysuwany z prawej (wzór: docs/wyglad-2026-12/asystent.html). */
+.cv-asystent-btn.active {
+  border-color: var(--mint-dark, #008f54);
+  background: var(--mint-soft, #e8fbf2);
+  color: #052e1e;
+}
+
+.cv-agent {
+  position: fixed;
+  inset: 0 0 0 auto;
+  margin: 0;
+  width: min(468px, calc(100vw - 24px));
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  background: var(--bg-shell, #ffffff);
+  color: var(--ink-1, #111827);
+  font-family: var(--font-sans, 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif);
+  box-shadow: var(--shadow-drawer, -14px 0 40px rgba(15, 23, 42, 0.16), -1px 0 0 rgba(15, 23, 42, 0.06));
+  overflow: hidden;
+}
+
+.cv-agent[open] {
+  display: flex;
+  flex-direction: column;
+  animation: cv-agent-wsun 200ms cubic-bezier(0.2, 0.85, 0.25, 1);
+}
+
+@keyframes cv-agent-wsun {
+  from { transform: translateX(100%); }
+  to { transform: none; }
+}
+
+.cv-agent::backdrop {
+  background: transparent;
+}
+
+.cv-agent-shell {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--bg-shell, #ffffff);
+}
+
+.cv-agent .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.cv-agent button:focus-visible,
+.cv-agent textarea:not(.cv-agent-textarea):focus-visible,
+.cv-agent a:focus-visible,
+.cv-agent [tabindex]:focus-visible {
+  outline: 2px solid var(--mint-dark, #008f54);
+  outline-offset: 2px;
+}
+
+/* 1. Nagłówek: ikona dymka + tytuł + plakietka „Tylko do odczytu” + „Zamknij” */
+.cv-agent-head {
+  padding: 13px 18px 11px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid var(--row-divider, #eef2f6);
+  flex-shrink: 0;
+}
+
+.cv-agent-identity {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+
+.cv-agent-icon-badge {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: var(--mint-soft, #e8fbf2);
+  border: 1px solid var(--mint-soft-border, #b7efd4);
+  color: var(--mint-dark, #008f54);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cv-agent-title-wrap {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.cv-agent-title {
+  margin: 0;
+  font-family: var(--font-display, 'Plus Jakarta Sans', 'Inter', sans-serif);
+  font-size: 16.5px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ink-1, #111827);
+  line-height: 1.2;
+}
+
+.cv-agent-readonly {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3.5px 8.5px;
+  border-radius: 999px;
+  background: var(--bg-muted, #f8fafc);
+  border: 1px solid var(--border, #e6ebf1);
+  color: var(--ink-3, #525c6b);
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: help;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.cv-agent-readonly svg {
+  flex-shrink: 0;
+  color: var(--ink-3, #525c6b);
+}
+
+.cv-agent-readonly:hover,
+.cv-agent-readonly:focus-visible {
+  background: #eef2f6;
+  border-color: var(--border-strong, #cfd8e3);
+  color: var(--ink-1, #111827);
+}
+
+.cv-agent-readonly:hover svg,
+.cv-agent-readonly:focus-visible svg {
+  color: var(--ink-1, #111827);
+}
+
+.cv-agent-close {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 11px;
+  border-radius: var(--radius-btn, 9px);
+  border: 1px solid var(--border-strong, #cfd8e3);
+  background: #ffffff;
+  color: var(--ink-2, #374151);
+  font-size: 12.5px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.cv-agent-close:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+  color: var(--ink-1, #111827);
+}
+
+/* 2. Przełącznik zakresu rozmowy („Ta oferta” / „Wszystkie oferty i automat”) */
+.cv-agent-scope {
+  padding: 10px 18px 8px;
+  background: var(--bg-shell, #ffffff);
+  flex-shrink: 0;
+}
+
+.cv-agent-segmented {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  padding: 4px;
+  background: var(--bg-canvas, #f3f5f8);
+  border: 1px solid var(--border, #e6ebf1);
+  border-radius: 12px;
+}
+
+.cv-agent-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border-radius: 9px;
+  font-size: 12.5px;
+  font-weight: 600;
+  font-family: inherit;
+  color: var(--ink-3, #525c6b);
+  background: transparent;
+  border: 1.5px solid transparent;
+  text-align: center;
+  line-height: 1.25;
+  cursor: pointer;
+  transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.cv-agent-tab:hover:not([aria-disabled="true"]):not([aria-selected="true"]) {
+  color: var(--ink-1, #111827);
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.cv-agent-tab[aria-selected="true"] {
+  background: var(--mint-soft, #e8fbf2);
+  border-color: var(--mint-dark, #008f54);
+  color: #052e1e;
+  font-weight: 700;
+  box-shadow: 0 1px 2px rgba(0, 143, 84, 0.1);
+}
+
+.cv-agent-tab[aria-disabled="true"] {
+  opacity: 0.52;
+  cursor: default;
+}
+
+.cv-agent-tab-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.45;
+  flex-shrink: 0;
+}
+
+.cv-agent-tab[aria-selected="true"] .cv-agent-tab-dot {
+  background: var(--mint-dark, #008f54);
+  opacity: 1;
+}
+
+/* 3. Pasek wątku: licznik wiadomości + „Nowa rozmowa” */
+.cv-agent-thread-bar {
+  padding: 4px 18px 8px;
+  border-bottom: 1px solid var(--row-divider, #eef2f6);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.cv-agent-thread-status {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--ink-4, #64748b);
+}
+
+.cv-agent-new-chat {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border, #e6ebf1);
+  background: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: inherit;
+  color: var(--ink-2, #374151);
+  cursor: pointer;
+  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.cv-agent-new-chat:hover:not([aria-disabled="true"]) {
+  background: #f8fafc;
+  border-color: var(--border-strong, #cfd8e3);
+  color: var(--ink-1, #111827);
+}
+
+.cv-agent-new-chat[aria-disabled="true"] {
+  opacity: 0.48;
+  cursor: default;
+}
+
+/* 4. Historia rozmowy z dymkami i awatarami (AI i człowiek) */
+.cv-agent-log {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 12px 14px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  background: var(--bg-shell, #ffffff);
+}
+
+.cv-agent-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  width: 100%;
+}
+
+.cv-agent-row.is-user {
+  justify-content: flex-end;
+}
+
+.cv-agent-row.is-assistant {
+  justify-content: flex-start;
+}
+
+.cv-agent-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.cv-agent-avatar.is-assistant {
+  background: linear-gradient(145deg, #e8fbf2 0%, #cdf6e3 100%);
+  border: 1.5px solid #8be3ba;
+  box-shadow: 0 1px 3px rgba(0, 143, 84, 0.14);
+}
+
+.cv-agent-avatar.is-user {
+  background: #f1f5f9;
+  border: 1.5px solid #cbd5e1;
+  color: #334155;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+}
+
+.cv-agent-dymek {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 13px;
+  line-height: 1.5;
+  border-radius: 16px;
+  border-top-left-radius: 5px;
+  padding: 10px 13px;
+  min-width: 0;
+  max-width: calc(100% - 40px);
+  background: #f4f6f9;
+  border: 1px solid #eaedf2;
+  color: var(--ink-1, #111827);
+  overflow-wrap: anywhere;
+}
+
+.cv-agent-ty {
+  max-width: calc(100% - 62px);
+  background: #dafae9;
+  border: 1px solid #bbeed3;
+  color: #052e1e;
+  font-weight: 500;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 5px;
+}
+
+.cv-agent-dymek p {
+  margin: 0;
+}
+
+.cv-agent-dymek ul {
+  margin: 2px 0 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.cv-agent-dymek li {
+  color: var(--ink-2, #374151);
+}
+
+.cv-agent-retry {
+  align-self: flex-start;
+  margin-top: 2px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong, #cfd8e3);
+  background: #ffffff;
+  color: var(--ink-1, #111827);
+  font-size: 12px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.cv-agent-retry:hover {
+  background: #f8fafc;
+  border-color: #94a3b8;
+}
+
+/* Karty znalezionych ofert w odpowiedziach z katalogu */
+.cv-agent-offer-refs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.cv-agent-offer-card {
+  width: 100%;
+  text-align: left;
+  text-decoration: none;
+  background: #ffffff;
+  border: 1px solid var(--border-strong, #cfd8e3);
+  border-radius: 11px;
+  padding: 8.5px 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  color: inherit;
+  transition: border-color 0.14s ease, background 0.14s ease, box-shadow 0.14s ease;
+}
+
+.cv-agent-offer-card:hover {
+  border-color: var(--mint-dark, #008f54);
+  background: var(--mint-soft, #e8fbf2);
+  box-shadow: 0 2px 8px rgba(0, 143, 84, 0.1);
+  text-decoration: none;
+  color: inherit;
+}
+
+.cv-agent-offer-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.cv-agent-offer-company {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-2, #374151);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.cv-agent-offer-id {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-3, #525c6b);
+  background: var(--bg-muted, #f8fafc);
+  border: 1px solid var(--border, #e6ebf1);
+  padding: 1px 6px;
+  border-radius: 6px;
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+.cv-agent-offer-card:hover .cv-agent-offer-id {
+  background: #ffffff;
+}
+
+.cv-agent-offer-score {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--sem-green-ink, #065f46);
+  background: var(--sem-green-bg, #e8fbf2);
+  border: 1px solid var(--sem-green-border, #a7e8c9);
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.cv-agent-offer-title {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink-1, #111827);
+  line-height: 1.3;
+}
+
+.cv-agent-offer-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--ink-3, #525c6b);
+  margin-top: 2px;
+}
+
+.cv-agent-offer-open {
+  font-weight: 700;
+  color: var(--mint-dark, #008f54);
+  white-space: nowrap;
+}
+
+/* Wskaźnik oczekiwania na odpowiedź */
+.cv-agent-typing {
+  flex: 1;
+  min-width: 0;
+  max-width: calc(100% - 40px);
+  background: #f4f6f9;
+  border: 1px solid #eaedf2;
+  border-radius: 16px;
+  border-top-left-radius: 5px;
+  padding: 13px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cv-agent-typing-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-3, #525c6b);
+}
+
+.cv-agent-typing-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.cv-agent-typing-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--mint-dark, #008f54);
+  animation: cv-agent-pulse 1.2s infinite ease-in-out;
+}
+
+.cv-agent-typing-dot:nth-child(2) {
+  animation-delay: 0.18s;
+}
+
+.cv-agent-typing-dot:nth-child(3) {
+  animation-delay: 0.36s;
+}
+
+@keyframes cv-agent-pulse {
+  0%, 80%, 100% { opacity: 0.28; transform: scale(0.88); }
+  40% { opacity: 1; transform: scale(1.08); }
+}
+
+.cv-agent-skeleton {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.cv-agent-skeleton-line {
+  height: 10px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #e5eaf0 25%, #eef2f6 50%, #e5eaf0 75%);
+  background-size: 200% 100%;
+  animation: cv-agent-shimmer 1.5s infinite linear;
+}
+
+.cv-agent-skeleton-line.w-92 { width: 92%; }
+.cv-agent-skeleton-line.w-74 { width: 74%; }
+.cv-agent-skeleton-line.w-54 { width: 54%; }
+
+@keyframes cv-agent-shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Pusty wątek */
+.cv-agent-empty {
+  margin: 4px 0 auto;
+  padding: 18px 16px;
+  border-radius: 14px;
+  background: var(--bg-muted, #f8fafc);
+  border: 1px solid var(--border, #e6ebf1);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cv-agent-empty-title {
+  margin: 0;
+  font-family: var(--font-display, 'Plus Jakarta Sans', 'Inter', sans-serif);
+  font-size: 14.5px;
+  font-weight: 800;
+  color: var(--ink-1, #111827);
+}
+
+.cv-agent-empty-desc {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ink-3, #525c6b);
+}
+
+.cv-agent-empty-list {
+  margin: 2px 0 0;
+  padding-left: 17px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12.5px;
+  color: var(--ink-2, #374151);
+  line-height: 1.45;
+}
+
+/* 5. Przypięta stopka: szybkie pytania + pole pytania z „Wyślij” */
+.cv-agent-footer {
+  border-top: 1px solid var(--border, #e6ebf1);
+  background: var(--bg-shell, #ffffff);
+  padding: 10px 18px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.cv-agent-propozycje-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cv-agent-prompts-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-4, #64748b);
+}
+
+.cv-agent-propozycje:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.cv-agent-chip {
+  flex: 0 1 auto;
+  max-width: calc(50% - 3px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 500;
+  font-family: inherit;
+  line-height: 1.3;
+  padding: 6px 10px;
+  border-radius: var(--radius-chip, 8px);
+  background: #ffffff;
+  border: 1px solid var(--border-strong, #cfd8e3);
+  color: var(--ink-2, #374151);
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.cv-agent-chip:hover:not(:disabled) {
+  background: var(--bg-muted, #f8fafc);
+  border-color: #94a3b8;
+  color: var(--ink-1, #111827);
+}
+
+.cv-agent-chip:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.cv-agent-composer {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  margin: 0;
+  border: 1.5px solid var(--border-strong, #cfd8e3);
+  border-radius: 13px;
+  padding: 6px 6px 6px 12px;
+  background: #ffffff;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.cv-agent-composer:focus-within {
+  border-color: var(--mint-dark, #008f54);
+  box-shadow: 0 0 0 3px rgba(0, 224, 135, 0.16);
+}
+
+.cv-agent-textarea {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  resize: none;
+  font-family: inherit;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--ink-1, #111827);
+  min-height: 36px;
+  max-height: 112px;
+  padding: 7px 0;
+  background: transparent;
+}
+
+.cv-agent-textarea::placeholder {
+  color: var(--ink-3, #525c6b);
+  opacity: 0.9;
+}
+
+.cv-agent .cv-agent-textarea:focus,
+.cv-agent .cv-agent-textarea:focus-visible {
+  outline: none;
+}
+
+.cv-agent-send {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8.5px 14px;
+  border-radius: var(--radius-btn, 9px);
+  background: var(--mint, #00e087);
+  border: 1px solid #00c474;
+  color: #042a1b;
+  font-size: 13px;
+  font-weight: 700;
+  font-family: inherit;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(0, 143, 84, 0.16);
+  transition: background 0.14s ease, box-shadow 0.14s ease;
+}
+
+.cv-agent-send:hover:not(:disabled) {
+  background: var(--mint-hover, #00ca79);
+  box-shadow: 0 3px 10px rgba(0, 224, 135, 0.25);
+}
+
+.cv-agent-send:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+@media (max-width: 720px) {
+  .cv-agent { width: 100%; }
+  .cv-agent-segmented { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cv-agent[open] { animation: none; }
+  .cv-agent-typing-dot,
+  .cv-agent-skeleton-line { animation: none; }
+  .cv-agent-readonly,
+  .cv-agent-close,
+  .cv-agent-tab,
+  .cv-agent-new-chat,
+  .cv-agent-offer-card,
+  .cv-agent-chip,
+  .cv-agent-send { transition: none; }
+}

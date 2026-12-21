@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Formularz próbny sterownika przeglądarki</title>
+<style>body { font-family: sans-serif; max-width: 40em; margin: 2em auto; } label { display: block; margin: .8em 0; }</style>
+</head>
+<body>
+<h1>Formularz próbny (nikt go nie odbiera)</h1>
+<p>Sześć pól i przycisk. Używa go <code>bin/proba-chrome.py</code>; przycisk niczego nie wysyła.</p>
+<form id="formularz" onsubmit="return false">
+  <label>Imię i nazwisko <input type="text" name="imie" required></label>
+  <label>Wiadomość (do 200 znaków) <textarea name="wiadomosc" maxlength="200" rows="4"></textarea></label>
+  <label>Kraj
+    <select name="kraj">
+      <option value="">— wybierz —</option>
+      <option value="pl">Polska</option>
+      <option value="de">Niemcy</option>
+    </select>
+  </label>
+  <label><input type="checkbox" name="regulamin"> Przeczytałem regulamin</label>
+  <label><input type="radio" name="kontakt" value="mail"> Kontakt mailem</label>
+  <label>CV (PDF) <input type="file" name="cv" accept="application/pdf"></label>
+  <button type="submit" id="wyslij">Wyślij</button>
+</form>
+</body>
+</html>

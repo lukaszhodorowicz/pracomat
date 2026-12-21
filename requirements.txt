@@ -1,0 +1,22 @@
+# Zależności Pythona spoza biblioteki standardowej.
+# claude-agent-sdk: potrzebny tylko dla dostawcy `api` (modele.toml, dostawca = "api") i tylko dla
+# agenta z narzędziami (uruchom_agenta); pytania bez narzędzi idą przez bibliotekę standardową.
+claude-agent-sdk
+# websocket-client: potrzebny tylko dla wysyłki w Chrome (`[przegladarka] rodzaj = "chrome"`, automat/chrome.py);
+# czysty Python, bez przeglądarki w pakiecie.
+websocket-client
+# tomlkit: zapis ekranu ustawień (automat/ustawienia_zapis.py) do plików TOML bez gubienia komentarzy i układu;
+# czysty Python. Czytniki konfiguracji dalej używają tomllib z biblioteki standardowej.
+tomlkit
+# PySocks: potrzebny tylko dla pośrednika SOCKS portalu czujki (`[portale.<nazwa>] posrednik = "socks5h://host:port"`,
+# czujka/http.py); ładowany dopiero przy pierwszym użyciu, czysty Python.
+PySocks
+# Baza stref IANA dla harmonogramu w czasie Europe/Warsaw na systemach bez własnej bazy.
+tzdata
+# Opcjonalny eksport śladów. SDK importowane dopiero po włączeniu [langfuse].
+langfuse==5.3.0
+# OpenTelemetry obsługuje protobuf 6, wspólny także z zainstalowanym systemowo Streamlit.
+protobuf>=6.33.5,<7
+# pypdf: tekst z wgranego CV w PDF (kreator, krok 5, automat/cv_plik.py); czysty Python, licencja BSD-3-Clause,
+# ładowany dopiero przy pierwszym pliku. DOCX czyta biblioteka standardowa (zipfile + xml), bez python-docx.
+pypdf>=4,<8

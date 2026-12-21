@@ -1,0 +1,50 @@
+[
+  {
+    "id": "linkedin-en-bullets-caps",
+    "portal": "LinkedIn",
+    "zrodlo": "zanonimizowana próbka opisu z LinkedIn (nagłówki wielkimi literami, punktory • i emoji)",
+    "opis": "ABOUT US NordicTech is a global technology consultancy building modern data platforms and AI products for enterprise clients across Europe. Our teams partner closely with engineering leaders to modernize legacy workflows, deploy automation pipelines, and accelerate delivery. We operate fully remotely with flexible working hours and a culture built on ownership, transparency, and continuous learning.\n🟦 PROJECT DESCRIPTION: We are looking for an experienced AI Solutions Analyst to lead discovery and delivery across enterprise automation programs. You will work at the intersection of business stakeholders, architects, and software engineers to turn complex processes into reliable agent workflows.\n🟦 RESPONSIBILITIES: • Co-develop and maintain a clear product vision, strategy, and roadmap for automation initiatives • Collaborate with operations leaders to identify manual processes ready for transformation • Write clear API specifications, acceptance criteria, and workflow documentation • Guide delivery teams from prototype through production rollout\nREQUIREMENTS: • Minimum 3 years of experience as a Business or Systems Analyst in tech • Hands-on familiarity with REST APIs, SQL, and workflow automation platforms • Strong written and verbal English communication skills (C1)\nBENEFITS: • 100% remote work across Europe • Annual training and certification budget • Private medical care and sports card",
+    "oczekiwane_naglowki": ["ABOUT US", "PROJECT DESCRIPTION", "RESPONSIBILITIES", "REQUIREMENTS", "BENEFITS"],
+    "min_punktow": 10
+  },
+  {
+    "id": "linkedin-en-glued",
+    "portal": "LinkedIn",
+    "zrodlo": "zanonimizowana próbka opisu z LinkedIn (zdania sklejone bez spacji po kropce jak teams.You)",
+    "opis": "About The Role As an Operations Automation Specialist, you will streamline internal workflows and support cross-functional teams.You will design reliable automations across ticketing and CRM systems.Coordinate with engineering and operations teams to resolve bottlenecks.Document processes and maintain clear runbooks for every workflow. Key Responsibilities: Monitor daily automation queues and resolve exceptions quickly.Collaborate with cross-functional teams.You will build webhooks and API integrations in Python.Maintain accurate metrics and weekly operational dashboards. Requirements: Minimum 2 years of experience in process automation or operations support.Proven experience working with REST APIs and relational databases.Strong analytical thinking and clear English communication skills.",
+    "oczekiwane_naglowki": ["About The Role", "Key Responsibilities", "Requirements"],
+    "min_punktow": 6
+  },
+  {
+    "id": "linkedin-pl-emoji-bullets",
+    "portal": "LinkedIn",
+    "zrodlo": "zanonimizowana próbka polskiego opisu z LinkedIn (emoji, metadane, sklejone zdanie i punktory • bez spacji oraz -)",
+    "opis": "Konsultant Automatyzacji Procesów 📍 Lokalizacja: Zdalnie 💼 Rodzaj umowy: B2B 💰 Wynagrodzenie: 18 000 zł netto / mies.Szukamy doświadczonego konsultanta, który pomoże naszym klientom projektować i wdrażać nowoczesne procesy oparte o AI. Jeśli lubisz łączyć analizę biznesową z technologią i pracować blisko zespołów produktowych, zapraszamy do kontaktu. Środowisko systemowe: •n8n i Python •PostgreSQL i REST API •Narzędzia chmurowe AWS i GCP Zakres obowiązków: - analiza procesów biznesowych i mapowanie wymagań - projektowanie i wdrażanie przepływów automatyzacji - współpraca z zespołami developerskimi i biznesem - dokumentowanie wdrożeń i szkolenie użytkowników Nasze wymagania: * minimum 3 lata doświadczenia w analizie lub automatyzacji * znajomość SQL oraz integracji API * komunikatywna znajomość języka angielskiego Oferujemy: - 100% praca zdalna - elastyczne godziny pracy - budżet szkoleniowy",
+    "oczekiwane_naglowki": ["Zakres obowiązków", "Nasze wymagania", "Oferujemy"],
+    "min_punktow": 10
+  },
+  {
+    "id": "justjoin-en-inline",
+    "portal": "Just Join IT",
+    "zrodlo": "zanonimizowana próbka z Just Join IT (jedna linia z nagłówkami bez kropek przed nimi i długim opisem)",
+    "opis": "Technical Consultant - Cloud Solutions (Remote) - Veltrix Full-time Permanent Mid Remote Job description The Role Implementing a cloud platform is only the beginning. As our customers' businesses evolve, their workflows need to evolve with them. In this strategic, advisory-led role, you will act as a trusted partner to enterprise organizations across Europe. Focusing on operational automation, you will lead the continuous evolution of our customers' systems. Instead of just responding to tickets, you will design scalable system enhancements, proactively challenge requirements, and guide customers on adopting new unified platform capabilities. You’ll join our expanding hub of 60+ consultants working remotely across Poland and Central Europe, supported by a global network of specialists. Here you will collaborate directly with top-tier product managers, solution architects, and domain experts who provide the deep industry and technical backing you need to succeed and grow your career. What You'll Do • Engage directly with client stakeholders to align business processes with platform capabilities • Act as a strategic advisor translating client needs into practical, scalable solution designs • Perform hands-on configuration to deliver system enhancements and guide releases • Lead clear client communication and partner with internal product teams Requirements 4+ years of professional experience with enterprise SaaS cloud solutions across implementation, configuration, or consulting. Strong problem-solving agility to analyze complex business needs and deliver results with fluent English communication skills. Bachelor's degree in IT, Business Management, or equivalent practical experience. We offer • Remote-first culture and flexible working hours • Dedicated training and certification budget • Transparent career path and mentoring",
+    "oczekiwane_naglowki": ["Job description", "The Role", "What You'll Do", "Requirements", "We offer"],
+    "min_punktow": 7
+  },
+  {
+    "id": "pracuj-en-kropki",
+    "portal": "Pracuj.pl",
+    "zrodlo": "zanonimizowana angielskojęzyczna próbka z Pracuj.pl (polskie nagłówki z dwukropkiem i punktory ·)",
+    "opis": "AI Transformation Consultant Pracodawca: KrakFlow Systems Miejsce pracy: Kraków Tryb pracy: praca zdalna Praca w pełni zdalna: tak Poziom stanowiska: specjalista (Mid / Regular) Rodzaj umowy: kontrakt B2B O projekcie: Supporting a global transformation initiative focused on redesigning existing operational processes and implementing AI agents to improve efficiency and business value. Key areas include billing, invoicing, and reporting. Twój zakres obowiązków: Analyze existing processes and identify automation opportunities. · Define and prioritize AI-agent use cases. · Translate business requirements into technical specifications. · Coordinate delivery with engineering teams. Nasze wymagania: 3+ years in business analysis or automation consulting · Practical experience with API integrations and SQL · Fluent English (C1) To oferujemy: Fully remote B2B cooperation · Flexible working hours · Training budget",
+    "oczekiwane_naglowki": ["O projekcie", "Twój zakres obowiązków", "Nasze wymagania", "To oferujemy"],
+    "min_punktow": 10
+  },
+  {
+    "id": "n8n-forum-numbered",
+    "portal": "forum n8n",
+    "zrodlo": "zanonimizowana próbka z forum n8n (sekcje z dwukropkiem, nagłówki i lista numerowana 1. 2. 3.)",
+    "opis": "Role: Founding n8n Automation Builder (freelance, remote) Company: FlowBridge (https://flowbridge.example.com), a platform connecting small businesses with workflow builders. The work: Building and maintaining reliable automations for small business clients, including lead follow-up, appointment booking, and CRM synchronization. Core requirements: 1. Database-level protection using Postgres constraints to prevent double bookings 2. State continuity across multi-step Telegram and webhook interactions 3. Clean CRM sync without duplicate contact records 4. Clear documentation and error alerting for every production workflow Good to know: We handle client outreach and scoping, while you focus on architecture and delivery. How to apply: Send a short note with two workflow examples to jobs@example.com.",
+    "oczekiwane_naglowki": ["The work", "Core requirements", "Good to know", "How to apply"],
+    "min_punktow": 4
+  }
+]

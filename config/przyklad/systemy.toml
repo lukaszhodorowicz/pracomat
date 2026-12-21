@@ -1,0 +1,82 @@
+# Wzór rejestru systemów rekrutacyjnych: po jednej sekcji na system.
+# domeny: host adresu formularza pasuje do domeny albo jej subdomeny.
+# zaliczony: poziom 3 wysyła tylko do systemów zaliczonych (po pierwszej udanej wysyłce z właścicielem).
+# wymaga_logowania: poziomy 2 i 3 pomijają system (poziom 1 pokazuje ofertę z etykietą).
+
+[lever]
+domeny = ["jobs.lever.co", "jobs.eu.lever.co"]
+zaliczony = false
+wymaga_logowania = false
+
+[ashby]
+domeny = ["jobs.ashbyhq.com"]
+zaliczony = false
+wymaga_logowania = false
+przycisk_wysylki = ["Submit Application"]
+wzorzec_potwierdzenia = ["Thanks for applying"]
+
+[workable]
+domeny = ["apply.workable.com", "workable.com"]
+zaliczony = false
+wymaga_logowania = false
+
+[greenhouse]
+domeny = ["boards.greenhouse.io", "job-boards.greenhouse.io", "greenhouse.io"]
+zaliczony = false
+wymaga_logowania = false
+tryb_wysylki = "reczna"            # reCAPTCHA blokowała automatyczny Submit (pamięć projektu)
+
+[sii]
+domeny = ["sii.pl"]
+zaliczony = false
+wymaga_logowania = true
+
+# ---- Faza 3: agent wysyłki na Macu ----
+# tryb_wysylki = "reczna": wysyłkę zawsze klika człowiek (agent wypełnia i czeka na potwierdzenie).
+# przycisk_wysylki: napisy przycisku wysyłki (agent nie może go kliknąć; kod klika go w trybie wysyłki).
+# wzorzec_potwierdzenia: fragment adresu albo tekstu strony po udanej wysyłce.
+# kolejnosc_plikow: kolejność wgrywania; pliki_w_probie = false: próba niczego nie wgrywa.
+# Zaliczenie systemu po pierwszej wysyłce trzyma stan.db (tabela systemy_stan); `zaliczony` tutaj
+# to tylko wartość początkowa.
+# adres_logowania: strona, którą otwiera `python3 -m automat.chrome_logowanie --system <nazwa>` (Chrome).
+# adres_sprawdzenia_sesji: bieg otwiera ją przed ogłoszeniem; ekran logowania albo odmowa portalu = zatrzymanie
+# z powodem na stronie przeglądu. Puste = bez sprawdzenia sesji przed ogłoszeniem.
+# cv_z_konta = true: formularz podpina CV domyślne z konta, więc kod przed formularzem wgrywa CV z teczki
+# na stronę adres_konta_cv i ustawia je jako domyślne; agent CV nie wgrywa (tylko list).
+# captcha = true: formularz ma captcha, której program wysyłki nie obchodzi; panel pokazuje wtedy „Wyślę sam”.
+
+[pracuj]
+domeny = ["pracuj.pl"]
+zaliczony = false
+wymaga_logowania = false   # agent działa w zalogowanej sesji Safari (D-2026-11-04-02)
+przycisk_wysylki = ["Wyślij formularz"]   # „Aplikuj” na stronie ogłoszenia otwiera formularz
+# dziekujemy.pracuj.pl z `ex=1` to tylko przejście do formularza pracodawcy: kod nie uznaje go za potwierdzenie
+wzorzec_potwierdzenia = ["kwestionariusz.pracuj.pl", "dziekujemy.pracuj.pl"]
+kolejnosc_plikow = ["list", "cv"]
+pliki_w_probie = false
+adres_logowania = "https://www.pracuj.pl/logowanie"
+adres_sprawdzenia_sesji = ""   # niezmierzone: pracuj.pl pokazuje Chrome sterowanemu przez CDP stronę Cloudflare
+cv_z_konta = true
+adres_konta_cv = "https://www.pracuj.pl/konto/dokumenty"   # strona Dokumenty: sekcja CV, limit 6 plików
+
+[linkedin]
+domeny = ["linkedin.com"]
+zaliczony = false
+wymaga_logowania = false   # agent działa w zalogowanej sesji Safari (D-2026-11-04-02)
+tryb_wysylki = "reczna"
+przycisk_wysylki = ["Wyślij aplikację", "Submit application"]
+wzorzec_potwierdzenia = ["Aplikacja została wysłana", "Your application was sent"]
+adres_logowania = "https://www.linkedin.com/login"
+adres_sprawdzenia_sesji = "https://www.linkedin.com/feed/"   # zalogowany: zostaje /feed/; niezalogowany: przekierowanie na /login
+
+# formularz pracodawcy z ogłoszeń Pracuj.pl (16.12.2026): captcha DataDome
+[smartrecruiters]
+domeny = ["jobs.smartrecruiters.com", "careers.smartrecruiters.com"]
+zaliczony = false
+wymaga_logowania = false
+captcha = true
+
+[mail]
+domeny = ["mailto"]
+zaliczony = false
+wymaga_logowania = false

@@ -1,0 +1,42 @@
+# Wartości początkowe pól panelu „Odsiew skryptem: tryb pracy” (zakładka „Wzorce odsiewu”, klucze odsiew_skrypt.tryb.*).
+# Sito słów z początkiem słowa jak w prototypie ofert (D-2026-12-13-08) i mapa pola trybu z portalu
+# z wartościami wszystkich źródeł z czujka/zrodla (D-2026-12-16-09).
+# Składnia słów jak w innych listach panelu: * na końcu = dowolna końcówka, bez wielkości liter.
+[tryb]
+slowa_zdalna = ["remote*", "zdaln*"]
+slowa_hybrydowa = ["hybrid*", "hybryd*"]
+slowa_stacjonarna = ["stacjonarn*", "on-site*", "on site*", "onsite*"]
+# Zasada dowodu decyzji modelu (odsiew/model_dowod.py): cytat trybu z tymi słowami nie odrzuca oferty przez tryb,
+# a przy Profilu z pracą zdalną potwierdza „przechodzi”. Wartość z prototypu ofert (odsiew-prototypu.toml, [tryb]).
+slowa_zdalnosci = ["*remote*", "zdaln*", "*home*", "z domu", "*anywhere*", "wfh", "*virtual*"]
+# Wpis „wartość pola=tryb”: wartość pola trybu z portalu (bez wielkości liter; portal może podać kilka po przecinku
+# albo w osobnych wierszach). * na końcu wartości = dowolna końcówka. Własna lista z panelu uzupełnia te wpisy
+# i ma przed nimi pierwszeństwo; wpis „wartość=” bez trybu wyłącza wartość.
+wartosci_pola_portalu = [
+  "zdalna (telecommute)=zdalna",
+  "praca zdalna=zdalna",
+  "praca hybrydowa*=hybrydowa",  # Pracuj.pl dopisuje np. „(3 dni w tyg. stacjonarnie)”
+  "praca stacjonarna=stacjonarna",
+  "praca mobilna=stacjonarna",
+  # Just Join IT, RocketJobs, No Fluff Jobs (pole z listy ofert) i LinkedIn
+  "remote=zdalna",
+  "hybrid=hybrydowa",
+  "office=stacjonarna",
+  "mobile=stacjonarna",
+  "on-site=stacjonarna",
+  # LinkedIn po polsku
+  "zdalna=zdalna",
+  "hybrydowa=hybrydowa",
+  "stacjonarna=stacjonarna",
+  # Systemy rekrutacyjne pracodawców (Workday, Workable, Ashby, Lever, Greenhouse, SmartRecruiters, schema.org)
+  "telecommute=zdalna",
+  "fully remote=zdalna",
+  "full remote=zdalna",
+  "partially remote=hybrydowa",
+  "onsite=stacjonarna",
+  "on_site=stacjonarna",
+  "on site=stacjonarna",
+  "in-office=stacjonarna",
+  "in office=stacjonarna",
+  "office-based=stacjonarna",
+]

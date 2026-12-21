@@ -1,0 +1,428 @@
+{
+ "adres": "https://www.pracuj.pl/konto/dokumenty",
+ "tytul": "Dokumenty | Konto | Pracuj.pl",
+ "pola": [
+  {
+   "sel": "[data-cvm=\"p1\"]",
+   "typ": "file",
+   "nazwa": "_R_4tfav5niv5tb_",
+   "etykieta": "Dodaj plik",
+   "widoczne": true,
+   "wymagane": false,
+   "readOnly": false,
+   "pliki": [],
+   "dropzone": false
+  }
+ ],
+ "przyciski": [
+  {
+   "sel": "[data-cvm=\"p2\"]",
+   "tekst": "Oferty pracy",
+   "typ": ""
+  },
+  {
+   "sel": "[data-cvm=\"p3\"]",
+   "tekst": "Pracodawcy",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p4\"]",
+   "tekst": "Porady i narzędzia",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p5\"]",
+   "tekst": "Radar Kariery beta",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p6\"]",
+   "tekst": "Powiadomienia",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p7\"]",
+   "tekst": "Zapisane oferty",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p8\"]",
+   "tekst": "Jan K.",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p9\"]",
+   "tekst": "DLA FIRM Dodaj ogłoszenie",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p10\"]",
+   "tekst": "Twój pulpit",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p11\"]",
+   "tekst": "Oferty dopasowane do Ciebie",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p12\"]",
+   "tekst": "Moje aplikacje",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p13\"]",
+   "tekst": "Zapisane",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p14\"]",
+   "tekst": "Dokumenty",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p15\"]",
+   "tekst": "Kreator CV",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p16\"]",
+   "tekst": "Powiadomienia",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p17\"]",
+   "tekst": "Ustawienia konta",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p18\"]",
+   "tekst": "Ukryj informacje o korzyściach CV w Kreatorze",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p19\"]",
+   "tekst": "Więcej",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p20\"]",
+   "tekst": "Zobacz",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p21\"]",
+   "tekst": "Więcej",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p22\"]",
+   "tekst": "Zobacz",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p23\"]",
+   "tekst": "Domyślne do aplikowania",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p24\"]",
+   "tekst": "Więcej",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p25\"]",
+   "tekst": "Zobacz",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p26\"]",
+   "tekst": "Więcej",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p27\"]",
+   "tekst": "Zobacz",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p28\"]",
+   "tekst": "Więcej",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p29\"]",
+   "tekst": "Zobacz",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p30\"]",
+   "tekst": "Więcej",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p31\"]",
+   "tekst": "Zobacz",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p32\"]",
+   "tekst": "Dodaj CV Masz maks. liczbę CV",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p33\"]",
+   "tekst": "Pobierz",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p34\"]",
+   "tekst": "Usuń",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p35\"]",
+   "tekst": "Pobierz",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p36\"]",
+   "tekst": "Usuń",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p37\"]",
+   "tekst": "Pobierz",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p38\"]",
+   "tekst": "Usuń",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p39\"]",
+   "tekst": "Pobierz",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p40\"]",
+   "tekst": "Usuń",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p41\"]",
+   "tekst": "Dla kandydatów",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p42\"]",
+   "tekst": "Pomoc",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p43\"]",
+   "tekst": "Pracuj w Grupie Pracuj",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p44\"]",
+   "tekst": "Festiwal Pracy",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p45\"]",
+   "tekst": "Porady zawodowe",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p46\"]",
+   "tekst": "Zarobki",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p47\"]",
+   "tekst": "Blog IT",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p48\"]",
+   "tekst": "Słownik pojęć IT",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p49\"]",
+   "tekst": "Narzędzia",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p50\"]",
+   "tekst": "Kreator CV",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p51\"]",
+   "tekst": "Kalkulator wynagrodzeń",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p52\"]",
+   "tekst": "Kalkulator godzinowy",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p53\"]",
+   "tekst": "Kalkulator VAT",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p54\"]",
+   "tekst": "Kalkulator urlopu macierzyńskiego",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p55\"]",
+   "tekst": "Kalkulator podróży służbowej",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p56\"]",
+   "tekst": "Kalkulator ekwiwalentu za urlop",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p57\"]",
+   "tekst": "Dla firm",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p58\"]",
+   "tekst": "Dodaj ogłoszenie",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p59\"]",
+   "tekst": "Konto pracodawcy",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p60\"]",
+   "tekst": "Pomoc dla firm",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p61\"]",
+   "tekst": "Porady dla firm",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p62\"]",
+   "tekst": "Porady rekrutacyjne",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p63\"]",
+   "tekst": "Słownik biznesowy HR",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p64\"]",
+   "tekst": "Kalkulator kosztów pracodawcy",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p65\"]",
+   "tekst": "Blog Wyzwania HR",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p66\"]",
+   "tekst": "Grupa Pracuj",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p67\"]",
+   "tekst": "O nas",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p68\"]",
+   "tekst": "Centrum Prasowe",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p69\"]",
+   "tekst": "Reklama",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p70\"]",
+   "tekst": "Partnerzy",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p71\"]",
+   "tekst": "Nasze produkty",
+   "typ": "button"
+  },
+  {
+   "sel": "[data-cvm=\"p72\"]",
+   "tekst": "appStore",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p73\"]",
+   "tekst": "googlePlay",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p74\"]",
+   "tekst": "Regulamin",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p75\"]",
+   "tekst": "Polityka Prywatności",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p76\"]",
+   "tekst": "Polityka plików cookies",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p77\"]",
+   "tekst": "Akt o usługach cyfrowych",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p78\"]",
+   "tekst": "© Grupa Pracuj S.A.",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p79\"]",
+   "tekst": "facebook",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p80\"]",
+   "tekst": "instagram",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p81\"]",
+   "tekst": "tiktok",
+   "typ": "link"
+  },
+  {
+   "sel": "[data-cvm=\"p82\"]",
+   "tekst": "youtube",
+   "typ": "link"
+  }
+ ],
+ "captcha": [],
+ "bledy": [],
+ "wybrane_pliki": [],
+ "haslo": false
+}

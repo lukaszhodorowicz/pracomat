@@ -1,0 +1,30 @@
+# Wzór danych kandydata (fikcyjny). Czyta je agent wysyłki, potok CV (nazwy plików) i stopka listu
+# motywacyjnego (bin/list-md2html.py). Kopia do config/kandydat.toml poza gitem; ścieżka: [sciezki] kandydat
+# w automat.toml. Stopka listu składa się z imienia, e-maila, telefonu, kraju i linkedina; własny HTML stopki
+# wpisujesz w sekcji [stopka] poniżej (bez pliku kandydata list nie ma stopki).
+
+imie = "Anna"
+nazwisko = "Przykładowa"
+email = "anna.przykladowa@example.com"
+telefon = "+48 000 000 000"
+linkedin = "https://www.linkedin.com/in/przyklad"
+kraj = "Polska"
+
+# [stopka]
+# pl = "<p><strong>Anna Przykładowa</strong><br>anna.przykladowa@example.com · +48 000 000 000<br>Polska</p>"
+# en = "<p><strong>Anna Przykładowa</strong><br>anna.przykladowa@example.com · +48 000 000 000<br>Poland</p>"
+
+[stale_odpowiedzi]
+prawo_do_pracy = "tak"
+sponsoring_wizy = "nie"
+zrodlo_ogloszenia = "strona pracodawcy"
+pensja = "nie podawaj"
+
+[preferencje]
+tryb_pracy = ["zdalna"] # można dodać "hybrydowa" i/lub "stacjonarna"
+# miasto_pracy = "Kraków"
+# maks_dojazd_km = 20
+prog_stawki = 0
+# Stanowiska, na które szukasz pracy: niepusta lista włącza w ocenie kryterium „Stanowisko z Twojej listy”.
+# Kreator zostawia ją pustą; pytania o doświadczenie biorą wtedy stanowiska z grup LinkedIna w czujka.toml.
+stanowiska = []

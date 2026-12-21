@@ -1,0 +1,56 @@
+[skladnia]
+# Znaki rozdzielające zdania w opisie.
+koniec_zdania = ".;•\n"
+# Wpis zwrotów w tytule zaczynający się tym znakiem jest przyrostkiem po nazwie języka.
+znak_przyrostka = "-"
+
+[polityka]
+dopuszczone = ["angielski", "polski"]
+blokuj_wymagany_poza_lista = true
+
+[jezyk]
+# Odległości mierzone w znakach.
+znakow_poziom_przed = 40
+znakow_poziom_po = 30
+znakow_otoczenia = 80
+znakow_naglowka = 1500
+katalog = [
+  "niemiecki: german, deutsch, niemieck*",
+  "francuski: french, francusk*",
+  "niderlandzki: dutch, niderlandzk*, holendersk*",
+  "hiszpański: spanish, hiszpańsk*",
+  "włoski: italian, włosk*",
+  "portugalski: portuguese, portugalsk*",
+  "czeski: czech, czesk*",
+  "słowacki: slovak, słowack*",
+  "węgierski: hungarian, węgiersk*",
+  "szwedzki: swedish, szwedzk*",
+  "norweski: norwegian, norwesk*",
+  "duński: danish, duńsk*",
+  "fiński: finnish, fińsk*",
+  "rosyjski: russian, rosyjsk*",
+  "ukraiński: ukrainian, ukraińsk*",
+  "japoński: japanese, japońsk*",
+  "chiński: chinese, mandarin, chińsk*",
+  "polski: polish, polsk*",
+  "angielski: english, angielsk*",
+]
+poziomy = [
+  "fluent", "fluency", "native", "proficien*", "business level", "business-level",
+  "biegł*", "bardzo dobr*", "komunikatywn*", "znajomoś*",
+  "B1+", "B1", "B2+", "B2", "C1+", "C1", "C2+", "C2",
+]
+nieobowiazkowe = [
+  "nice to have", "is a plus", "an advantage", "advantageous", "preferred",
+  "mile widzian*", "dodatkow* atut*", "będzie atutem", "będzie plusem", "duży plus", "a big plus",
+]
+naglowki_mile = [
+  "dodatkow* atut*", "mile widzian*", "nice to have", "nice-to-have", "nice to-have", "nice-to have", "bonus points",
+  "preferred qualifications", "będzie plusem", "plusem będzie",
+]
+naglowki_wymogi = [
+  "wymagani*", "oczekujemy", "oczekiwani*", "kogo szukamy", "requirements", "required",
+  "must have", "must-have", "qualifications", "what we expect", "you have", "you bring",
+  "obowiązk*", "responsibilities",
+]
+zwroty_w_tytule = ["z", "with", "z językiem", "z j.", "-speak*"]

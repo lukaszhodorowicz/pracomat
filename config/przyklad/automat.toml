@@ -1,0 +1,87 @@
+# Wzór konfiguracji automatu cv-match (bez danych). Kopia do config/automat.toml poza gitem.
+# Ścieżka do pliku: uruchom.py --config <plik> albo zmienna CV_MATCH_CONFIG.
+
+poziom = 1                      # 1 szuka i pokazuje, 2 szuka i pisze CV, 3 szuka, pisze, wysyła
+zgoda_poziom_3 = ""             # cytat zgody właściciela i data; puste = poziom 3 zablokowany
+magazyn = "sqlite"              # "sqlite" (domyślnie, plik poniżej) albo "baserow" (wtedy wymagana sekcja [baserow])
+okno_dni = 7                    # oferty nie starsze niż tyle dni (po dacie publikacji)
+progi_kolejki = [85, 75]        # próg górny i dolny oceny wstępnej; poniżej dolnego nigdy do kolejki
+limit_cv_dziennie = 3           # ile ofert trafia do kolejki dnia
+prog_masowy = 20                # firma z większą liczbą ofert w oknie: jedna oferta dziennie, reszta zwinięta
+przelom_dnia = "18:00"          # od tej godziny kolejka jest układana na następny dzień
+dni_aktualizacji_cv = 30        # po tylu dniach CV do tej samej oferty jest „do aktualizacji” (wcześniej: „CV już napisane”)
+limit_ponowien_triazu = 0       # ponawianie wyłączone decyzją D-2026-11-17-01; N > 0 = cykl oddaje do ponownego triażu najwyżej N ofert nieocenionych z okna okno_dni
+auto_odrzut_powody = ["rola wygasła"]   # jedyne powody, za które automat sam może odrzucić ofertę
+# powody_odrzutu = ["..."]      # opcjonalnie: własna lista powodów w liście przycisku „odrzuć” na stronie
+
+[sqlite]                                 # magazyn domyślny; przeniesienie z Baserow: bin/import-z-baserow.py
+plik = "~/.local/state/cv-automat/oferty.db"   # plik z ofertami, POZA katalogami synchronizowanymi
+tabele = [625, 624]                      # numery „tabel”: 625 LinkedIn i agregatory, 624 pracuj.pl
+
+# Sekcja [baserow] jest OPCJONALNA: potrzebna tylko przy magazyn = "baserow" (przełącznik dla starego układu).
+[baserow]
+url = "https://baserow.example.com"     # adres instancji Baserow
+tabele = [625, 624]                      # numery tabel z ofertami
+token = "plik:~/.config/cv-match/baserow-token"   # skąd wziąć token API: "plik:<ścieżka>" (domyślnie), "env:<ZMIENNA>" albo "keychain:<nazwa>" (Mac)
+
+[sciezki]
+wyniki = "/sciezka/do/wyniki"            # katalogi z teczkami ofert (do wykrywania dubli)
+stan_db = "/sciezka/do/stan.db"          # SQLite automatu, POZA katalogami synchronizowanymi
+# systemy = "/sciezka/do/systemy.toml"   # domyślnie systemy.toml obok tego pliku
+# repo = "/sciezka/do/cv-match"          # domyślnie katalog nad automat/
+# kandydat = "/sciezka/do/kandydat.toml" # opcjonalny; brak = pola deklaracji idą do pytania.md, a list nie ma stopki
+# agenci = "/sciezka/do/agenci"          # pliki agentów-filtrów; domyślnie automat/agenci/ z repozytorium
+dane = "dane/przyklad"                   # baza faktów kandydata (podkatalog baza-nowa/); bez niej potok odmawia startu; względna liczy się od repozytorium
+
+[strona]
+bind = "127.0.0.1"                       # na serwerze: adres sieci prywatnej (VPN)
+port = 8898
+token = "ZMIEN-NA-LOSOWY-CIAG"           # pierwszy segment adresu; min. 20 znaków [A-Za-z0-9_-], ten wzór jest odrzucany; zły token to 404
+co_postep_s = 2                          # co ile sekund odświeża się postęp pisania CV na stronie (1–60)
+
+# ---- Faza 2: potok CV bez człowieka (poziom 2) ----
+# Modele AI (cv, filtry, research, dostawca, wysiłek) ustawia się w modele.toml obok tego pliku
+# (wzór: config/przyklad/modele.toml). Sekcja [modele] jest już niepotrzebna; zostaje tylko jako zapas,
+# gdy pliku modele.toml nie ma.
+
+[potok]
+min_wolna_pamiec_mb = 3000        # bezpiecznik: poniżej oferta czeka
+max_obciazenie = 24               # bezpiecznik: obciążenie z 1 min powyżej = oferta czeka (1,5 × liczba rdzeni)
+filtry_rownolegle = 1             # ile filtrów naraz
+rundy_poprawek = 2                # po każdej poprawce filtry wracają (zawsze z filtrem faktów)
+max_stron_cv = 3
+auto_odrzut_zapis = true          # false w próbach: „rola wygasła” = ZATRZYMANA bez zapisu w Baserow
+min_dlugosc_opisu = 1500          # tabela 624: krótszy opis jest dociągany z linku
+prog_oceny = 40                   # najniższy procent dopasowania do wymogów (0–100), przy którym automat pisze CV; niższy albo brak procentu zatrzymuje ofertę do decyzji
+
+# Opcjonalnie: Crawl4AI do czytania stron z JS przez agentów (research). Pusty adres = zwykłe pobranie HTTP.
+# [opisy]
+# crawl4ai_url = "http://127.0.0.1:11235/crawl"
+# crawl4ai_klucz = "plik:~/.config/cv-match/crawl4ai-token"   # albo "env:<ZMIENNA>" / "keychain:<nazwa>"
+
+# ---- Faza 3: agent wysyłki na Macu ----
+[wysylka]
+api_token = ""                  # min. 24 znaki [A-Za-z0-9_-] albo wskazanie "plik:<ścieżka>" / "env:<ZMIENNA>" / "keychain:<nazwa>"; puste = API wysyłki wyłączone (404)
+z_panelu = false               # true = przyciski wysyłki w panelu na każdym poziomie; poziom steruje tylko wyborem ofert i pisaniem CV
+milczenie_min = 60              # po tylu minutach bez wyniku strona pokazuje „agent milczy” (więcej niż bieg Maca: 15 + 30 min)
+
+# ---- Faza 4: jedno polecenie cyklu i harmonogram ----
+# Cały cykl: python3 -m automat.cykl --config config/automat.toml [--na-sucho]. czujka.toml i odsiew.toml
+# leżą domyślnie obok tego pliku (inaczej [sciezki] czujka = "…", odsiew = "…"). Wzory harmonogramu: config/przyklad/harmonogram/.
+[harmonogram]
+tryb = "co"                     # "co" (co X minut/godzin) albo "godziny" (o wybranych godzinach czasu polskiego)
+co = 60                         # przy tryb = "co": liczba minut (15–1440) albo godzin (1–24)
+jednostka = "minut"             # "minut" albo "godzin"
+godziny = ["12:00"]             # przy tryb = "godziny": jedna lub kilka godzin GG:MM (Europe/Warsaw)
+
+# ---- Zewnętrzny agent (API agenta) ----
+[agent]
+tryb = "tylko_proponuje"        # "tylko_proponuje" (domyślnie: podpowiedź w panelu do kliknięcia) albo "decyduje_sam" (decyzje działają od razu)
+cykle_dziennie = 3              # wspólny limit pełnych cykli i partii ponownej oceny uruchamianych przez API agenta (0 = wyłączone)
+
+[langfuse]
+# Uzupełnij wszystkie trzy pola, aby wysyłać ślady czujki, odsiewu i pytań o tryb pracy.
+adres = ""
+klucz_publiczny = ""
+# Wskazanie sekretu: plik:/ścieżka, env:ZMIENNA albo keychain:nazwa.
+klucz_tajny = ""

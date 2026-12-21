@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Formularz próbny z shadow DOM</title>
+</head>
+<body>
+<h1>Formularz próbny z cieniem (nikt go nie odbiera)</h1>
+<p>Jedno zwykłe pole, cztery pola w cieniu i jedno w cieniu zagnieżdżonym. Używa go <code>test_cien_chrome.py</code>.</p>
+<label>Zwykłe pole <input type="text" name="zwykle"></label>
+<div id="gospodarz"></div>
+<script>
+// Cień otwarty (mode: 'open'), jak w komponentach SmartRecruiters; wewnątrz drugi cień z polem tekstowym.
+const cien = document.getElementById('gospodarz').attachShadow({mode: 'open'});
+cien.innerHTML = `
+  <label for="imie">Imię i nazwisko *</label> <input type="text" id="imie" name="imie" required>
+  <label>Kraj <select name="kraj"><option value="">— wybierz —</option><option value="pl">Polska</option><option value="de">Niemcy</option></select></label>
+  <label><input type="checkbox" name="zgoda"> Zgoda na przetwarzanie</label>
+  <label>CV (PDF) <input type="file" name="cv" accept="application/pdf"></label>
+  <button type="button" id="dalej">Dalej</button>
+  <div id="wnetrze"></div>`;
+const glebszy = cien.getElementById('wnetrze').attachShadow({mode: 'open'});
+glebszy.innerHTML = '<label>Wiadomość <textarea name="wiadomosc" rows="3"></textarea></label>';
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+# Wartości początkowe pól grupy „Odsiew skryptem: pensja”.
+# Słowa: spacja = odstęp, ␠ = jedna zwykła spacja, ~ = odstęp opcjonalny, * = końcówka słowa, \b = granica słowa.
+[pensja]
+bez_widelek = "przechodzi"
+slowa_nie_o_placy = [
+    'revenue',
+    'przychod',
+    'obrot',
+    'billion',
+    'million',
+    '\bmld\b',
+    '\bmln\b',
+    'bonus',
+    'referral',
+    '\bsales\b',
+    'kapitał',
+    'funding',
+    'valuation',
+]

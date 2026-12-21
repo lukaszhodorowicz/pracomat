@@ -1,0 +1,99 @@
+.cv-oferty-tabela > table {
+  min-width: 980px;
+}
+.cv-oferty-data {
+  white-space: nowrap;
+}
+
+@media (max-width: 767px) {
+  .cv-main {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .cv-main .btn {
+    max-width: 100%;
+    white-space: normal;
+  }
+  .cv-main .btn-group {
+    flex-wrap: wrap;
+  }
+  .cv-main .table-responsive {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+  .cv-oferty-tabela > table,
+  .cv-oferty-tabela tbody {
+    display: block;
+    min-width: 0;
+  }
+  .cv-oferty-tabela thead {
+    display: block;
+    background: var(--bg-muted, #f8fafc);
+  }
+  .cv-oferty-tabela thead tr {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 6px 12px;
+  }
+  .cv-oferty-tabela thead th {
+    padding: 6px;
+    border: 0;
+    background: none;
+  }
+  .cv-oferty-tabela .wiersz-oferty {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 6px 12px;
+    padding: 14px 16px;
+    border-top: 1px solid var(--border, #e6ebf1);
+  }
+  .cv-oferty-tabela .wiersz-oferty > td {
+    display: block;
+    padding: 0;
+    border: 0;
+    white-space: normal;
+  }
+  .cv-oferty-tabela .wiersz-oferty > :nth-child(2) {
+    order: -1;
+    grid-column: 1 / -1;
+  }
+  .cv-oferty-tabela .wiersz-oferty > :last-child {
+    grid-column: 1 / -1;
+  }
+  .cv-oferty-tabela .cv-acts {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+  .cv-prog-wrap,
+  .cv-okres-wrap,
+  .cv-search-wrap {
+    min-width: 0;
+  }
+  .cv-steps {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    min-width: 0;
+  }
+  .cv-tabs-head .nav-tabs {
+    flex-wrap: wrap;
+  }
+  .wyslane-akcje > div {
+    align-items: flex-start;
+  }
+  .wyslane-korespondencja[open] {
+    flex-basis: 100%;
+  }
+  .wyslane-korespondencja[open] .card {
+    width: 100%;
+  }
+  .cv-baza .nav-tabs .nav-link {
+    border-radius: 6px 6px 0 0;
+  }
+  .cv-baza section[id] {
+    scroll-margin-top: 85px;
+  }
+  .kr-footer {
+    flex-wrap: wrap;
+  }
+}

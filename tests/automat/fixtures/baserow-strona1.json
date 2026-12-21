@@ -1,0 +1,60 @@
+{
+  "count": 3,
+  "next": "https://baserow.example.test/api/database/rows/table/625/?user_field_names=true&size=200&page=2",
+  "results": [
+    {
+      "id": "101",
+      "Company": "Testowa Spółka Alfa",
+      "Job Title": "Marketing Automation Specialist",
+      "Job URL": "https://oferty.example.test/101",
+      "Job ID": "przyklad_101",
+      "Kanał": "Lever",
+      "Kanał URL": "https://jobs.lever.co/alfa/101",
+      "Triaż": "KANDYDAT",
+      "Ocena wstępna": "92% (mediana z 3, wstępna)",
+      "Posted": "2026-11-03",
+      "Pobrano": "2026-11-03T08:10:00.000000Z",
+      "Location": "Remote",
+      "Salary": "",
+      "Powód odsiewu": "Pasuje do profilu.",
+      "Status aplikacji": "",
+      "Job Description": "Opis testowy. Kontakt: [dane osobowe usunięte]."
+    },
+    {
+      "id": "102",
+      "Company": "Beta Studio",
+      "Job Title": "Content Lead",
+      "Job URL": "https://oferty.example.test/102",
+      "Job ID": "przyklad_102",
+      "Kanał": "Ashby",
+      "Kanał URL": "https://jobs.ashbyhq.com/beta/102",
+      "Triaż": "SZKOLENIE_AI",
+      "Ocena wstępna": "60% (mediana z 3, wstępna)",
+      "Posted": "2026-11-02",
+      "Pobrano": "2026-11-02T09:00:00.000000Z",
+      "Location": "Remote",
+      "Salary": "",
+      "Powód odsiewu": "Rola szkoleniowa.",
+      "Status aplikacji": "",
+      "Job Description": "Opis testowy bez danych osobowych."
+    },
+    {
+      "id": "103",
+      "Company": "Gamma Group",
+      "Job Title": "Growth Marketer",
+      "Job URL": "https://oferty.example.test/103",
+      "Job ID": "przyklad_103",
+      "Kanał": "zwiad padł",
+      "Kanał URL": "",
+      "Triaż": "DO_POTWIERDZENIA_TRYB",
+      "Ocena wstępna": "80% (mediana z 3, wstępna)",
+      "Posted": "16 hours ago",
+      "Pobrano": "2026-11-04T05:00:00.000000Z",
+      "Location": "Hybrid",
+      "Salary": "",
+      "Powód odsiewu": "Tryb pracy do potwierdzenia.",
+      "Status aplikacji": "",
+      "Job Description": "Opis testowy."
+    }
+  ]
+}

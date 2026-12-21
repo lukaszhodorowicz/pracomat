@@ -1,0 +1,269 @@
+{
+ "comments": "Search results come 20 to a page. Pass ?page=2, ?page=3 and so on for more; there is no cursor on search. Cursor pagination (nextCursor) is only on /jobs/api, the browse feed. 13/03/2026: The API has been updated to include the companySlug field in the response.",
+ "updatedAt": 1793537851,
+ "offset": 0,
+ "limit": 20,
+ "totalCount": 5000,
+ "jobs": [
+  {
+   "title": "AI Automation Expert & AI Automation Engineer | Jobs in AI & Automation",
+   "excerpt": "AI Automation Expert & AI Automation Engineer (Remote) | Jobs in AI & AutomationLocation: Remote (Work from Any Country) Employment Type: Full-Time / Part-Time / Contract Experience Level: Junior, Mid-Level, and Senior Positions Available Job Description:We are looking for AI Automation Experts & AI Automation Engineers to work remotely on innovative AI-driven automation projects.",
+   "companyName": "Talent Bridge HR Consultancy Dubai",
+   "companySlug": "talent-bridge-hr-consultancy-dubai",
+   "companyLogo": "https://cdn-images.himalayas.app/jt5xin6hwi7scfaigae92qki8q0b",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Senior"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "United Arab Emirates"
+   ],
+   "timezoneRestrictions": [
+    4
+   ],
+   "categories": [
+    "AI-Automation-Engineer",
+    "AI-Automation-Specialist",
+    "AI-Workflow-Engineer",
+    "Chatbot-Developer",
+    "AI-Integration-Engineer",
+    "AI-Automations-Engineer",
+    "AI-Automation-Developer",
+    "AI-Workflow-Automation-Engineer",
+    "AI-Automation-Architect",
+    "AI-and-Automation-Lead",
+    "AI-And-Automation-Engineering"
+   ],
+   "parentCategories": [
+    "Developer"
+   ],
+   "description": "<h3><strong>AI Automation Expert &amp; AI Automation Engineer (Remote) | Jobs in AI &amp; Automation</strong></h3><p><strong>Location:</strong> Remote (Work from Any Country)<br><strong>Employment Type:</strong> Full-Time / Part-Time / Contract<br><strong>Experience Level:</strong> Junior, Mid-Level, and Senior Positions Available</p><h3><strong>Job Description:</strong></h3><p>We are looking for <strong>AI Automation Experts &amp; AI Automation Engineers</strong> to work <strong>remotely</strong> on innovative <strong>AI-driven automation projects</strong>. If you have experience with <strong>N8n, Make.com, Zapier, or other automation platforms</strong>, and a passion for leveraging <strong>AI tools to build chatbots, AI assistants, and AI agents</strong>, this role is for you.</p><p>This is an opportunity to work on <strong>real-world automation solutions</strong>, integrating AI tools to create <strong>efficient workflows, intelligent bots, and automation agents</strong> that drive business success.</p><h3><strong>Key Responsibilities:</strong></h3><h4><strong>AI Automation &amp; Workflow Development:</strong></h4><ul>\n<li>Design and implement <strong>end-to-end automation workflows</strong> using platforms like <strong>N8n, Make.com, Zapier, and similar tools</strong>.</li>\n<li>Develop and deploy <strong>AI-driven automation solutions</strong> for businesses and real-world applications.</li>\n<li>Integrate <strong>APIs, AI tools, and automation scripts</strong> to optimize business operations.</li>\n<li>Automate <strong>data processing, communication flows, and task management</strong> with AI-powered solutions.</li>\n</ul><h4><strong>AI-Powered Chatbots &amp; AI Assistants:</strong></h4><ul>\n<li>Build and fine-tune <strong>chatbots and AI assistants</strong> using <strong>LLMs (GPT-4, Claude, Bard, etc.) and automation platforms</strong>.</li>\n<li>Train and customize <strong>AI-driven virtual agents</strong> for customer support, lead generation, and workflow automation.</li>\n<li>Implement <strong>NLP (Natural Language Processing)</strong> to enhance chatbot interactions.</li>\n</ul><h4><strong>AI Integration &amp; Real-World Use Cases:</strong></h4><ul>\n<li>Create <strong>custom AI workflows</strong> for industries such as <strong>e-commerce, finance, HR, customer service, and SaaS businesses</strong>.</li>\n<li>Implement AI-powered solutions that <strong>reduce manual work, enhance user experience, and increase efficiency</strong>.</li>\n<li>Work with <strong>AI-powered tools (LangChain, Auto-GPT, OpenAI API, etc.)</strong> to create <strong>intelligent automation systems</strong>.</li>\n</ul><h4><strong>Testing, Optimization &amp; Deployment:</strong></h4><ul>\n<li>Continuously <strong>monitor, test, and refine automation processes</strong> to ensure efficiency and scalability.</li>\n<li>Troubleshoot and optimize <strong>AI-powered workflows</strong> to improve performance.</li>\n<li>Stay updated with <strong>emerging AI automation trends and best practices</strong>.</li>\n</ul><h3><strong>Candidate Requirements:</strong></h3><h4><strong>Technical Skills &amp; Experience:</strong></h4><ul>\n<li>Experience with <strong>N8n, Make.com, Zapier, Power Automate, or similar automation tools</strong>.</li>\n<li>Strong understanding of <strong>APIs, webhooks, and integrations</strong> for automation processes.</li>\n<li>Experience working with <strong>AI models, LLMs, and chatbot frameworks</strong> (OpenAI, Claude, Bard, etc.).</li>\n<li>Basic programming knowledge (<strong>JavaScript, Python, or relevant scripting languages</strong>) is a plus.</li>\n<li>Experience working with <strong>cloud-based AI automation and SaaS tools</strong>.</li>\n</ul><h4><strong>Soft Skills &amp; Work Ethic:</strong></h4><ul>\n<li>Ability to <strong>work independently in a remote environment</strong> while delivering results.</li>\n<li>Strong <strong>problem-solving skills</strong> to design efficient automation solutions.</li>\n<li>Effective <strong>communication and collaboration skills</strong> to work with teams across different industries.</li>\n<li>Willingness to <strong>learn and adapt</strong> to evolving AI automation trends.</li>\n</ul><h3><strong>Why Join Us?</strong></h3><p><strong>Work Remotely</strong>  No location restrictions.<br><strong>Flexible Work Schedule</strong>  Work full-time, part-time, or on a contract basis.<br><strong>Exciting AI Projects</strong>  Build real-world AI-powered automation solutions.<br><strong>Career Growth</strong>  Advance your skills in AI automation and workflow optimization.<br><strong>Collaborate with AI Experts</strong>  Work alongside professionals in AI, automation, and software development.</p><h3><strong>Similar Job Titles:</strong></h3><ul>\n<li>AI Automation Specialist</li>\n<li>AI Workflow Engineer</li>\n<li>AI Chatbot Developer</li>\n<li>AI Integration Engineer</li>\n<li>AI &amp; Automation Consultant</li>\n</ul><h3><strong>To Apply:</strong></h3><p>Please fill in all the fields and submit your CV to this job post.</p><h3><strong>About Us:</strong></h3><p>Talent Bridge HR Consultancy is a <strong>Headhunting Company in Dubai, specializing in Executive Search in Dubai</strong>.<br>Your <strong>trusted Recruitment Agency in Dubai</strong> for hiring the best Talent in Dubai.<br><strong>International Recruitment Consultancy in Dubai</strong>.</p><p><strong>76+ Job Vacancies advertised on our Job Portal here:</strong><br><strong></strong></p><h3><strong>Hashtags:</strong></h3><p>#jobsindubai #careersindubai #recruitmentindubai #executivesearchindubai #headhuntingindubai #headhuntersindubai #tbhrc #talentbridgedubai #talentbridgehrconsultancy #AIJobs #AutomationJobs #RemoteWork #AIIntegration #ChatbotDevelopment</p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1791081985,
+   "expiryDate": 1796265984,
+   "applicationLink": "https://himalayas.app/companies/talent-bridge-hr-consultancy-dubai/jobs/ai-automation-expert-ai-automation-engineer-jobs-in-ai-automation?utm_source=api",
+   "guid": "https://himalayas.app/companies/talent-bridge-hr-consultancy-dubai/jobs/ai-automation-expert-ai-automation-engineer-jobs-in-ai-automation"
+  },
+  {
+   "title": "Automation Engineer - Workflow & Process Automation",
+   "excerpt": "About HuzzleAt Huzzle, we connect high-performing professionals with global companies across the UK, US, Canada, Europe, and Australia.",
+   "companyName": "Huzzle",
+   "companySlug": "huzzle",
+   "companyLogo": "https://cdn-images.himalayas.app/9lc6nafazoy08dhh3b539jxnxt0y",
+   "employmentType": "Contractor",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Senior"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "South Africa"
+   ],
+   "timezoneRestrictions": [
+    2
+   ],
+   "categories": [
+    "Automation-Engineer",
+    "Workflow-Automation",
+    "Process-Automation",
+    "Systems-Integrations",
+    "No-Code-Development",
+    "Workflow-Automation-Engineer",
+    "AI-Workflow-Automation-Engineer",
+    "Workflow-Automation-Engineering",
+    "Process-Automation-Engineer",
+    "IT-Automation-Engineer",
+    "Automation-Workflow-Specialist",
+    "Business-Process-Automation-Engineer",
+    "Automation-Workflow-Lead"
+   ],
+   "parentCategories": [
+    "Developer"
+   ],
+   "description": "<h3>About <a href=\"https://himalayas.app/companies/huzzle\">Huzzle</a>\n</h3><p>At <a href=\"https://himalayas.app/companies/huzzle\">Huzzle</a>, we connect high-performing professionals with global companies across the UK, US, Canada, Europe, and Australia. Our clients include startups, digital agencies, and tech platforms in industries like SaaS, MarTech, FinTech, and EdTech. We match top talent to full-time remote roles where they’re hired directly into client teams and provided ongoing support by <a href=\"https://himalayas.app/companies/huzzle\">Huzzle</a>.</p><h3>Role Type: Full-time</h3><h3>Engagement: Independent Contractor </h3><h3>Job Summary</h3><p>We’re hiring a skilled Automation Engineer to help design, build, and optimize scalable workflows that improve business efficiency and eliminate repetitive tasks. This is a great opportunity for someone passionate about process improvement, systems integration, and building automation solutions that create real business impact.</p><p>You’ll work with modern tools and platforms to connect systems, streamline operations, and support cross-functional teams. Experience with workflow automation platforms such as n8n is highly valued, though candidates with broader automation experience are also encouraged to apply.</p><h3>Key Responsibilities</h3><ul>\n<li>Design, build, and maintain automated workflows across internal and client-facing systems. </li>\n<li>Integrate platforms and tools using APIs, webhooks, and automation frameworks. </li>\n<li>Create scalable solutions that reduce manual work and improve operational efficiency. </li>\n<li>Develop and optimize workflow logic using tools such as n8n, Zapier, Make, or similar automation platforms. </li>\n<li>Collaborate with operations, sales, support, and product teams to understand workflow requirements. </li>\n<li>Monitor automation performance, troubleshoot issues, and continuously improve processes. </li>\n<li>Document systems, workflows, and implementation processes clearly. </li>\n<li>Support data synchronization and process automation across CRMs, communication tools, and business applications.</li>\n</ul><h3>Requirements</h3><ul>\n<li>Proven experience in workflow automation, systems integration, or automation engineering roles. </li>\n<li>Strong understanding of APIs, webhooks, JSON, and third-party system integrations. </li>\n<li>Experience with automation platforms such as <strong>n8n</strong>, Zapier, Make, Workato, or similar tools. </li>\n<li>Ability to troubleshoot complex workflows and identify process improvements. </li>\n<li>Familiarity with CRM systems and business productivity tools. </li>\n<li>Basic scripting knowledge (JavaScript, Python, or similar) is a strong advantage. </li>\n<li>Strong analytical thinking and problem-solving abilities. </li>\n<li>Excellent communication skills and ability to work independently in a remote environment. </li>\n<li>Experience working with AI tools, automation agents, or no-code/low-code systems is a plus.</li>\n</ul><h3>Benefits</h3><p>💻 Fully Remote: Work from anywhere with international teams</p><p>🧭 Ongoing Support: Receive guidance from <a href=\"https://himalayas.app/companies/huzzle\">Huzzle</a> before and after placement</p><p>💰 Tailored Compensation: Salaries vary by client and candidate preference — we’ll match you with options that fit your goals</p><p>🚀 Work with innovative companies adopting cutting-edge technology.</p><p>📈 Long-term career progression and growth opportunities.</p><p>🧠 Exposure to automation platforms, AI tools, and emerging technologies.</p><p>🤝 Collaborative international team environment.</p><p>🎯 Opportunity to build high-impact systems used across multiple departments.</p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792169703,
+   "expiryDate": 1797353703,
+   "applicationLink": "https://himalayas.app/companies/huzzle/jobs/automation-engineer-workflow-process-automation?utm_source=api",
+   "guid": "https://himalayas.app/companies/huzzle/jobs/automation-engineer-workflow-process-automation"
+  },
+  {
+   "title": "Application Automation Engineer (RPA) – Automation Anywhere/UiPath/BluePrism",
+   "excerpt": "Role OverviewWe are seeking an experienced Application Automation Engineer specializing in Robotic Process Automation (RPA) to design, develop, and enhance automation solutions that improve business efficiency and operational performance.",
+   "companyName": "PM Consulting",
+   "companySlug": "pm-consulting",
+   "companyLogo": "https://cdn-images.himalayas.app/6io4yu7wi9a1hwenoib07rhhromu",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "Philippines"
+   ],
+   "timezoneRestrictions": [
+    8
+   ],
+   "categories": [
+    "RPA-Developer",
+    "Automation-Engineer",
+    "RPA-Engineer",
+    "Process-Automation-Engineer",
+    "Application-Automation-Engineer",
+    "UiPath-Automation-Engineer",
+    "RPA-Automation-Engineer",
+    "Robotic-Process-Automation-Engineer"
+   ],
+   "parentCategories": [
+    "Developer"
+   ],
+   "description": "<h3><strong>Role Overview</strong></h3><p>We are seeking an experienced <strong>Application Automation Engineer</strong> specializing in Robotic Process Automation (RPA) to design, develop, and enhance automation solutions that improve business efficiency and operational performance.</p><p>This role involves working closely with cross-functional stakeholders to understand business requirements and deliver scalable automation workflows using leading RPA platforms such as Automation Anywhere, UiPath, and Blue Prism. The successful candidate will contribute to continuous improvement initiatives, ensuring automation solutions are efficient, reliable, and aligned with business needs.</p><h3><strong>Key Responsibilities</strong></h3><p>The Application Automation Engineer will design, develop, and optimize automation solutions that address specific business requirements and improve operational processes. The role involves collaborating with multiple stakeholders and teams to ensure smooth delivery and integration of automation components across enterprise systems.</p><p>The position requires active participation in solution design discussions and contribution to technical and functional decision-making within and across teams. The engineer will provide solutions to complex automation challenges and ensure alignment with overall project goals and standards.</p><p>The role includes mentoring team members, sharing best practices, and supporting their professional development. The successful candidate will also facilitate clear communication within the team to ensure alignment on objectives, priorities, and deliverables.</p><p>In addition, the Application Automation Engineer will coordinate with cross-functional teams to integrate automation solutions seamlessly into existing systems. The role also involves driving continuous improvement initiatives to enhance productivity, efficiency, and software quality across automation workflows.</p><h3><strong>Qualifications &amp; Experience</strong></h3><p>The ideal candidate has at least <strong>3 years of experience</strong> in Robotic Process Automation (RPA) development or implementation, with hands-on expertise in one or more leading RPA platforms such as <strong>Automation Anywhere, UiPath, or Blue Prism</strong>.</p><p>Strong understanding of RPA concepts, automation frameworks, workflow orchestration, and process optimization techniques is required. Candidates should have experience designing and implementing scalable automation solutions and integrating RPA tools with enterprise systems.</p><p>Proficiency in scripting or programming languages is preferred, along with the ability to troubleshoot and resolve complex automation issues effectively. Familiarity with software development lifecycle (SDLC) and Agile methodologies is also required.</p><p>Candidates should demonstrate strong analytical thinking, problem-solving ability, and excellent communication skills. Experience working in collaborative, cross-functional environments is essential.</p><h3><strong>Impact of the Role</strong></h3><p>This role plays a key part in improving operational efficiency through automation. By developing scalable and reliable RPA solutions, the Application Automation Engineer contributes to reduced manual effort, improved process accuracy, and enhanced overall business productivity.</p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792195688,
+   "expiryDate": 1797379687,
+   "applicationLink": "https://himalayas.app/companies/pm-consulting/jobs/application-automation-engineer-rpa-automation-anywhere-uipath-blueprism-9825005200?utm_source=api",
+   "guid": "https://himalayas.app/companies/pm-consulting/jobs/application-automation-engineer-rpa-automation-anywhere-uipath-blueprism-9825005200"
+  },
+  {
+   "title": "AI Automation Specialist",
+   "excerpt": "Full-time, long-term position | Flexible hours aligned with US working hours | Work from home in South Africa | Independent contractor We are looking for a smart, organized, and reliable AI Automation Specialist to help automate and streamline day-to-day work, including emails, workflows, and other administrative processes.",
+   "companyName": "Exclusively Remote",
+   "companySlug": "exclusively-remote",
+   "companyLogo": "https://cdn-images.himalayas.app/8cxa3j8ea8eyuxfjfs4z48qkb1u6",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "South Africa"
+   ],
+   "timezoneRestrictions": [
+    2
+   ],
+   "categories": [
+    "AI-Automation-Specialist",
+    "Automation-Engineer",
+    "Business-Process-Automation",
+    "AI-Specialist",
+    "Workflow-Automation",
+    "AI-And-Automation-Specialist",
+    "Automation-Specialist",
+    "AI-Automation-Developer",
+    "Intelligent-Automation-Specialist",
+    "AI-Automation-Engineer",
+    "AI-Automation-Architect",
+    "AI-Automations-Engineer"
+   ],
+   "parentCategories": [
+    "Developer"
+   ],
+   "description": "<p>Full-time, long-term position | Flexible hours aligned with US working hours | Work from home in South Africa | Independent contractor</p><p>We are looking for a <strong>smart, organized, and reliable AI Automation Specialist</strong> to help automate and streamline day-to-day work, including emails, workflows, and other administrative processes.</p><p>The ideal candidate is tech-savvy, proactive, and excited about finding ways to use <strong>AI and automation tools to make work more efficient</strong>. They should be comfortable working independently, learning new tools quickly, and taking ownership of projects from start to finish.</p><h3>Requirements:</h3><ul>\n<li>Hands-on experience with AI tools and automation</li>\n<li>Strong organizational and problem-solving skills</li>\n<li>Tech-savvy and a quick learner</li>\n<li>Highly reliable with excellent follow-through</li>\n<li>Able to work independently</li>\n<li>Strong English communication skills</li>\n<li>Experience with email automation, AI workflows, or business process automation is a plus</li>\n</ul><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1793537851,
+   "expiryDate": 1794767452,
+   "applicationLink": "https://himalayas.app/companies/exclusively-remote/jobs/ai-automation-specialist?utm_source=api",
+   "guid": "https://himalayas.app/companies/exclusively-remote/jobs/ai-automation-specialist"
+  },
+  {
+   "title": "AI Automation Specialist",
+   "excerpt": "AI Automation Specialist (AI Workflows + Zapier + Make + OpenAI + Process Automation)Full-Time Remote | U.",
+   "companyName": "Pavago",
+   "companySlug": "pavago",
+   "companyLogo": "https://cdn-images.himalayas.app/q1g70vrjd2dhofu56e7xj9wodx8e",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "United States"
+   ],
+   "timezoneRestrictions": [
+    -10,
+    -9,
+    -8,
+    -7,
+    -6,
+    -5,
+    14
+   ],
+   "categories": [
+    "AI-Automation-Specialist",
+    "Automation-Engineering",
+    "Process-Automation",
+    "Workflow-Automation",
+    "AI-Integration-Specialist",
+    "AI-And-Automation-Specialist",
+    "Automation-Specialist",
+    "AI-Automation-Developer",
+    "Intelligent-Automation-Specialist",
+    "AI-Automation-Engineer",
+    "AI-Automation-Architect",
+    "AI-Automations-Engineer"
+   ],
+   "parentCategories": [
+    "Developer"
+   ],
+   "description": "<h3><strong>AI Automation Specialist (AI Workflows + Zapier + Make + OpenAI + Process Automation)</strong></h3><h3>Full-Time Remote | U.S. Business Hours</h3><h3><strong>About the Role</strong></h3><p>We’re hiring a highly analytical and execution-focused AI Automation Specialist to design, build, and maintain AI-powered automation systems that eliminate manual work and improve operational efficiency across the business.</p><h3>This is not a theoretical AI role.</h3><p> This is a hands-on implementation role for someone who understands:</p><ul>\n<li>Automation workflows</li>\n<li>AI integrations</li>\n<li>APIs</li>\n<li>Operational systems</li>\n<li>Scalable process design</li>\n</ul><p>You’ll work across multiple business functions including:</p><ul>\n<li>Operations</li>\n<li>Customer support</li>\n<li>Marketing</li>\n<li>Reporting</li>\n<li>CRM workflows</li>\n<li>Onboarding</li>\n<li>Internal systems</li>\n</ul><p>Your goal will be to automate repetitive work and improve business efficiency using AI and automation tools.</p><p>If you enjoy building systems that save hours of manual work every week, this role is a strong fit.</p><h3><strong>What You’ll Own</strong></h3><h3><strong>Process Analysis &amp; Automation Design</strong></h3><ul>\n<li>Analyze existing workflows and identify automation opportunities</li>\n<li>Replace repetitive manual tasks with scalable automation systems</li>\n<li>Design AI-powered workflows that improve:</li>\n<ul>\n<li>Efficiency</li>\n<li>Accuracy</li>\n<li>Scalability</li>\n<li>Operational speed</li>\n</ul>\n<li>Translate business needs into practical automation solutions</li>\n</ul><h3><strong>AI Workflow Development</strong></h3><ul>\n<li>Build and maintain workflows using:</li>\n<ul>\n<li>Zapier</li>\n<li>Make</li>\n<li>n8n</li>\n<li>Power Automate</li>\n</ul>\n<li>Integrate AI models including:</li>\n<ul>\n<li>ChatGPT</li>\n<li>Claude</li>\n<li>Gemini</li>\n<li>OpenAI APIs</li>\n<li>Anthropic APIs</li>\n</ul>\n<li>Automate workflows across:</li>\n<ul>\n<li>Customer support</li>\n<li>Reporting</li>\n<li>Operations</li>\n<li>HR</li>\n<li>Marketing</li>\n<li>Lead management</li>\n<li>Data entry</li>\n</ul>\n</ul><h3><strong>Systems Integration &amp; API Automation</strong></h3><ul>\n<li>Connect platforms using:</li>\n<ul>\n<li>APIs</li>\n<li>Webhooks</li>\n<li>Third-party integrations</li>\n</ul>\n<li>Ensure reliable data flow across systems and platforms</li>\n<li>Troubleshoot automation failures and workflow errors</li>\n<li>Maintain scalable and reliable automation architecture</li>\n</ul><h3><strong>Workflow Optimization &amp; Monitoring</strong></h3><ul>\n<li>Monitor automation reliability and performance</li>\n<li>Improve workflows for:</li>\n<ul>\n<li>Speed</li>\n<li>Uptime</li>\n<li>Scalability</li>\n<li>Maintainability</li>\n</ul>\n<li>Continuously optimize automation logic based on:</li>\n<ul>\n<li>Business feedback</li>\n<li>Operational needs</li>\n<li>Workflow performance</li>\n</ul>\n</ul><h3><strong>Documentation &amp; Operational Visibility</strong></h3><ul>\n<li>Maintain organized documentation for:</li>\n<ul>\n<li>Workflows</li>\n<li>Automations</li>\n<li>APIs</li>\n<li>Integrations</li>\n<li>Logic maps</li>\n</ul>\n<li>Create SOPs and operational references for automation systems</li>\n<li>Ensure stakeholders understand automation outcomes and processes</li>\n</ul><h3><strong>Required Experience &amp; Skills</strong></h3><ul>\n<li>Proven experience in:</li>\n<ul>\n<li>Workflow automation</li>\n<li>Operations automation</li>\n<li>AI integrations</li>\n<li>Process optimization</li>\n</ul>\n<li>Hands-on experience with:</li>\n<ul>\n<li>Zapier</li>\n<li>Make</li>\n<li>n8n</li>\n<li>Power Automate</li>\n</ul>\n<li>Experience integrating:</li>\n<ul>\n<li>OpenAI</li>\n<li>Claude</li>\n<li>Gemini</li>\n<li>AI APIs</li>\n</ul>\n<li>Strong understanding of:</li>\n<ul>\n<li>APIs</li>\n<li>Webhooks</li>\n<li>Automation logic</li>\n<li>Data structures</li>\n</ul>\n<li>Strong analytical and troubleshooting skills</li>\n<li>Excellent communication and documentation abilities</li>\n<li>Ability to work independently in fast-paced remote environments</li>\n</ul><h3><strong>Nice-to-Have Experience</strong></h3><ul>\n<li>Experience with:</li>\n<ul>\n<li>Python</li>\n<li>JavaScript</li>\n<li>Scripting</li>\n<li>Backend logic</li>\n</ul>\n<li>Familiarity with:</li>\n<ul>\n<li>Airtable</li>\n<li>Notion</li>\n<li>Google Sheets</li>\n<li>Databases</li>\n</ul>\n<li>Experience integrating:</li>\n<ul>\n<li>HubSpot</li>\n<li>Salesforce</li>\n<li>ClickUp</li>\n<li>Monday.com</li>\n<li>CRMs</li>\n</ul>\n<li>Knowledge of:</li>\n<ul>\n<li>Prompt engineering</li>\n<li>AI optimization</li>\n<li>RPA tools</li>\n<li>UiPath</li>\n<li>Automation Anywhere</li>\n</ul>\n</ul><h3><strong>What Makes You a Strong Fit</strong></h3><ul>\n<li>You naturally think in systems and workflows</li>\n<li>You enjoy replacing repetitive work with automation</li>\n<li>You are highly organized and process-driven</li>\n<li>You can balance technical implementation with business practicality</li>\n<li>You proactively identify inefficiencies and solve them</li>\n<li>You are curious about emerging AI and automation technologies</li>\n<li>You care about reliability, scalability, and operational clarity</li>\n</ul><h3><strong>What a Typical Day Looks Like</strong></h3><ul>\n<li>Review existing workflows and identify automation opportunities</li>\n<li>Build and test AI-powered automation systems</li>\n<li>Connect tools and APIs across multiple platforms</li>\n<li>Troubleshoot broken workflows and automation issues</li>\n<li>Optimize automation speed, reliability, and scalability</li>\n<li>Document automation logic and operational workflows</li>\n<li>Collaborate with stakeholders to improve business efficiency</li>\n</ul><p><strong>In short:</strong><br> You are responsible for transforming manual operational work into scalable AI-powered systems.</p><h3><strong>Key Metrics for Success (KPIs)</strong></h3><ul>\n<li>Number of manual workflows successfully automated</li>\n<li>Automation uptime and reliability</li>\n<li>Reduction in operational manual work</li>\n<li>Workflow accuracy and scalability</li>\n<li>Quality and organization of automation documentation</li>\n<li>Overall operational efficiency improvements</li>\n</ul><h3><strong>Why This Role Stands Out</strong></h3><ul>\n<li>High ownership and autonomy</li>\n<li>Work with modern AI and automation tools daily</li>\n<li>Opportunity to build real operational impact</li>\n<li>Blend of:</li>\n<ul>\n<li>AI</li>\n<li>Operations</li>\n<li>Automation</li>\n<li>Systems design</li>\n<li>Workflow optimization</li>\n</ul>\n<li>Fast-moving environment with strong growth opportunities</li>\n<li>Exposure to real-world AI implementation across business operations</li>\n</ul><h3><strong>Tools You’ll Work With</strong></h3><ul>\n<li>Zapier</li>\n<li>Make</li>\n<li>n8n</li>\n<li>Power Automate</li>\n<li>ChatGPT / OpenAI APIs</li>\n<li>Claude / Anthropic APIs</li>\n<li>Google Workspace</li>\n<li>Slack</li>\n<li>ClickUp / Asana</li>\n<li>Airtable / Notion / CRMs</li>\n</ul><h3><strong>Interview Process</strong></h3><ul>\n<li>Initial Phone Screen</li>\n<li>Video Interview with <a href=\"https://himalayas.app/companies/pavago\">Pavago</a> Recruiter</li>\n<li>Practical Automation Assessment</li>\n<li>Client Interview</li>\n<li>Offer &amp; Onboarding</li>\n</ul><h3><strong>Apply Now</strong></h3><h3>If you:</h3><ul>\n<li>Love automation and operational efficiency</li>\n<li>Enjoy integrating AI into real workflows</li>\n<li>Think in systems and process optimization</li>\n<li>Thrive building scalable automation solutions</li>\n</ul><h3>This role is a strong fit for you.</h3><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1793379019,
+   "expiryDate": 1798563019,
+   "applicationLink": "https://himalayas.app/companies/pavago/jobs/ai-automation-specialist-1745933487?utm_source=api",
+   "guid": "https://himalayas.app/companies/pavago/jobs/ai-automation-specialist-1745933487"
+  },
+  {
+   "title": "Senior QA Automation Engineer with Automation DevOps",
+   "excerpt": "As a Senior QA Automation Engineer (Automation DevOps), you will play a critical role in ensuring the quality, reliability, and performance of LegalMatch's products by embedding quality throughout the software development lifecycle.",
+   "companyName": "LegalMatch.com",
+   "companySlug": "legalmatch-com",
+   "companyLogo": "https://cdn-images.himalayas.app/a78t6s4azmcang2nn3ss5ucrk3yr",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Senior"
+   ],
+   "currency": "USD",
+   "locationRestrictions": [
+    "Philippines"
+   ],
+   "timezoneRestrictions": [
+    8
+   ],
+   "categories": [
+    "Senior-QA-Automation-Engineer",
+    "QA-Automation-Engineer",
+    "Automation-Testing",
+    "DevOps-Test-Engineer",
+    "Quality-Engineering",
+    "Senior-Automation-QA-Engineer",
+    "Senior-QA-Automation-Tester",
+    "Senior-Automation-QA",
+    "Senior-QA-Automation",
+    "Senior-Automation-Test-Engineer",
+    "Senior-DevOps-QA-Engineer",
+    "Senior-Quality-Assurance-Automation-Specialist"
+   ],
+   "parentCategories": [
+    "Developer"
+   ],
+   "description": "<div>As a Senior QA Automation Engineer (Automation DevOps), you will play a critical role in ensuring the quality, reliability, and performance of LegalMatch's products by embedding quality throughout the software development lifecycle. Working closely with Engineering, DevOps, Product, and Business teams, you will design and maintain scalable automation frameworks, integrate quality into CI/CD pipelines, and leverage AI-powered tools to accelerate testing, improve developer feedback, and optimize release efficiency. You will also help drive continuous improvements in quality engineering practices, enabling faster and more reliable software delivery. </div><h3>Your responsibilities include:</h3><div><ul>\n<li>Design, develop, maintain, and optimize automated test frameworks and regression suites using , Cypress, Playwright, and related automation technologies.  </li>\n<li>Create test strategies, plans, manual and automated test cases, and test data to validate software functionality, performance, and reliability.  </li>\n<li>Collaborate with Engineering and DevOps teams to integrate automated testing into CI/CD pipelines, automate test environments, and accelerate release readiness.  </li>\n<li>Leverage AI tools such as Claude, OpenAI Codex, and OpenAI APIs to develop, maintain, and improve automated test scripts, reusable assets, and QA workflows.  </li>\n<li>Use AI and data-driven analysis to identify flaky tests, diagnose CI/CD failures, automate root cause analysis, and optimize pipeline performance.  </li>\n<li>Monitor automated builds, regression suites, and deployment pipelines to identify risks and resolve quality issues proactively.  </li>\n<li>Partner with Product, Engineering, and Business teams to understand requirements, assess risks, and ensure software quality throughout development.  </li>\n<li>Review automation code, mentor QA engineers, and improve testing frameworks, tools, and Quality Engineering practices.  </li>\n<li>Drive continuous improvement by leveraging automation, AI, and quality metrics to enhance engineering efficiency and software quality.  </li>\n<li>Evaluate and implement new automation technologies, AI capabilities, and engineering tools to improve testing effectiveness and delivery speed.</li>\n</ul></div><h3>Requirements: </h3><div><ul>\n<li>Strong expertise in architecting and building scalable, reusable QA automation frameworks using Cypress, and Playwright, supporting both web and mobile applications. </li>\n<li>Proven experience with DevOps, CI/CD pipelines, automated build processes, and test environment management in Agile development environments. </li>\n<li>Hands-on experience using AI tools (e.g., Claude, OpenAI Codex, OpenAI APIs) to enhance test automation, engineering productivity, and software quality. </li>\n<li>Solid expertise in automation strategy, regression testing, integration testing, test data management, and scalable quality engineering practices. </li>\n<li>Strong analytical and problem-solving skills with the ability to identify risks, improve engineering processes, and validate solutions using quality and performance metrics. </li>\n<li>Experience collaborating with cross-functional teams, reviewing automation code, driving continuous improvement, and effectively communicating with technical and business stakeholders.</li>\n</ul></div><h3>We're looking for someone who is: </h3><div>\n<ul>\n<li>Proactive and outcome-oriented </li>\n<li>A problem-solver </li>\n<li>Has the ability to work effectively under pressure and resolve issues efficiently </li>\n<li>Passionate about continuous improvement, consistently seeking opportunities to enhance processes and systems </li>\n<li>Skilled in collaboration and communication, working effectively with diverse teams and stakeholders </li>\n</ul>\n<div>At LegalMatch Philippines, we offer a dynamic and innovative environment where you can grow and make a real impact in legal tech. Join our team, collaborate with passionate individuals, and take the next step in your career. Apply today. </div>\n</div><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1792950705,
+   "expiryDate": 1798134704,
+   "applicationLink": "https://himalayas.app/companies/legalmatch-com/jobs/senior-qa-automation-engineer-with-automation-devops?utm_source=api",
+   "guid": "https://himalayas.app/companies/legalmatch-com/jobs/senior-qa-automation-engineer-with-automation-devops"
+  }
+ ]
+}

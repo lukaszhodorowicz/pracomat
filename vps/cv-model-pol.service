@@ -1,0 +1,16 @@
+[Unit]
+Description=cv-match lokalny model odczytu pól ofert
+
+[Service]
+Type=notify
+NotifyAccess=all
+EnvironmentFile=/etc/cv-match/model-pol.env
+ExecStart=/opt/cv-match/vps/model-pol-start.sh
+OOMScoreAdjust=1000
+TimeoutStartSec=310
+TimeoutStopSec=15
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

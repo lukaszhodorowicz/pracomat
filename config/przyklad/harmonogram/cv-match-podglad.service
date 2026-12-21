@@ -1,0 +1,18 @@
+# Wzór usługi systemd (Linux, serwer bez monitora): podgląd ekranu wirtualnego przez VNC. NIE instalować bez zgody właściciela.
+# Nasłuch TYLKO na 127.0.0.1 (-localhost): do podglądu wchodzisz tunelem SSH, nigdy przez otwarty port.
+#   Hasło:   x11vnc -storepasswd /sciezka/do/domu/.vnc/passwd
+#   Tunel:   ssh -L 5998:127.0.0.1:5998 <uzytkownik>@<serwer>
+#   Na Macu: Finder -> Połącz z serwerem -> vnc://127.0.0.1:5998
+# Numer ekranu (:98) ma być taki sam jak w cv-match-ekran.service i w `[przegladarka] ekran`.
+[Unit]
+Description=cv-match: podgląd ekranu wirtualnego (x11vnc, tylko 127.0.0.1)
+After=cv-match-ekran.service
+Requires=cv-match-ekran.service
+
+[Service]
+ExecStart=/usr/bin/x11vnc -display :98 -rfbauth /sciezka/do/domu/.vnc/passwd -localhost -rfbport 5998 -forever -shared
+Restart=on-failure
+Nice=10
+
+[Install]
+WantedBy=multi-user.target

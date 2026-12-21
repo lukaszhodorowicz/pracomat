@@ -1,0 +1,306 @@
+{
+ "topic_list": {
+  "per_page": 30,
+  "topics": [
+   {
+    "id": 941,
+    "title": "Jobs Category Guidelines: Posting and Applying",
+    "slug": "jobs-category-guidelines-posting-and-applying",
+    "created_at": "2020-03-05T20:02:09.654Z",
+    "last_posted_at": "2026-11-25T14:34:35.226Z",
+    "bumped_at": "2026-10-26T08:07:19.127Z",
+    "pinned": true,
+    "closed": false,
+    "tags": []
+   },
+   {
+    "id": 332530,
+    "title": "Looking for an automation engineer: n8n booking bot & stateful CRM sync workflow",
+    "slug": "looking-for-an-automation-engineer-n8n-booking-bot-stateful-crm-sync-workflow",
+    "created_at": "2026-12-01T01:05:01.438Z",
+    "last_posted_at": "2026-12-01T05:00:09.697Z",
+    "bumped_at": "2026-12-01T03:00:13.973Z",
+    "pinned": false,
+    "closed": true,
+    "tags": []
+   },
+   {
+    "id": 330606,
+    "title": "Looking for Small n8n Automation Projects | AI Agents, WhatsApp, Telegram, Gmail & Google Sheets",
+    "slug": "looking-for-small-n8n-automation-projects-ai-agents-whatsapp-telegram-gmail-google-sheets",
+    "created_at": "2026-11-24T13:22:25.964Z",
+    "last_posted_at": "2026-11-24T13:22:26.061Z",
+    "bumped_at": "2026-11-24T13:22:26.061Z",
+    "pinned": false,
+    "closed": true,
+    "tags": [
+     {
+      "id": 410,
+      "name": "automation",
+      "slug": "automation"
+     },
+     {
+      "id": 417,
+      "name": "n8n",
+      "slug": "n8n"
+     },
+     {
+      "id": 9,
+      "name": "workflow-building",
+      "slug": "workflow-building"
+     }
+    ]
+   },
+   {
+    "id": 330154,
+    "title": "[HIRING] AI Automation Engineer (n8n + AI agents) for small-business client projects | Remote, $20-55/hr",
+    "slug": "hiring-ai-automation-engineer-n8n-ai-agents-for-small-business-client-projects-remote-20-55-hr",
+    "created_at": "2026-11-23T07:01:19.573Z",
+    "last_posted_at": "2026-11-23T07:01:19.620Z",
+    "bumped_at": "2026-11-23T07:01:19.620Z",
+    "pinned": false,
+    "closed": true,
+    "tags": []
+   },
+   {
+    "id": 329465,
+    "title": "[HIRING] Founding GTM Engineer @ Solari (Remote, US)",
+    "slug": "hiring-founding-gtm-engineer-solari-remote-us",
+    "created_at": "2026-11-18T17:56:24.641Z",
+    "last_posted_at": "2026-11-18T17:56:24.701Z",
+    "bumped_at": "2026-11-18T17:56:24.701Z",
+    "pinned": false,
+    "closed": true,
+    "tags": []
+   },
+   {
+    "id": 329316,
+    "title": "[Hiring] Commission-based BD / AI implementation consultants + unpaid portfolio AI engineers (water utilities, pre-revenue, remote)",
+    "slug": "hiring-commission-based-bd-ai-implementation-consultants-unpaid-portfolio-ai-engineers-water-utilities-pre-revenue-remote",
+    "created_at": "2026-11-18T03:15:30.208Z",
+    "last_posted_at": "2026-11-18T03:15:30.265Z",
+    "bumped_at": "2026-11-18T03:15:30.265Z",
+    "pinned": false,
+    "closed": true,
+    "tags": []
+   },
+   {
+    "id": 329131,
+    "title": "[HIRING] Freelancer for Airtable Workflow | Remote",
+    "slug": "hiring-freelancer-for-airtable-workflow-remote",
+    "created_at": "2026-11-17T02:14:36.669Z",
+    "last_posted_at": "2026-11-17T02:14:36.730Z",
+    "bumped_at": "2026-11-17T02:14:36.730Z",
+    "pinned": false,
+    "closed": true,
+    "tags": []
+   },
+   {
+    "id": 328131,
+    "title": "[HIRING] Founding n8n Builders for US Small-Business Client Work | Freelance, Remote",
+    "slug": "hiring-founding-n8n-builders-for-us-small-business-client-work-freelance-remote",
+    "created_at": "2026-11-11T14:47:23.734Z",
+    "last_posted_at": "2026-11-11T14:47:23.786Z",
+    "bumped_at": "2026-11-11T14:47:23.786Z",
+    "pinned": false,
+    "closed": true,
+    "tags": []
+   },
+   {
+    "id": 328000,
+    "title": "[HIRING] Freelancer for Custom AI-Powered Marketing Attribution & Lead Automation Pipeline Project",
+    "slug": "hiring-freelancer-for-custom-ai-powered-marketing-attribution-lead-automation-pipeline-project",
+    "created_at": "2026-11-11T04:42:00.290Z",
+    "last_posted_at": "2026-11-11T04:42:00.367Z",
+    "bumped_at": "2026-11-11T04:42:00.367Z",
+    "pinned": false,
+    "closed": true,
+    "tags": [
+     {
+      "id": 49,
+      "name": "google-bigquery",
+      "slug": "google-bigquery"
+     },
+     {
+      "id": 417,
+      "name": "n8n",
+      "slug": "n8n"
+     },
+     {
+      "id": 316,
+      "name": "n8n-form-trigger",
+      "slug": "n8n-form-trigger"
+     },
+     {
+      "id": 251,
+      "name": "n8n-node",
+      "slug": "n8n-node"
+     },
+     {
+      "id": 73,
+      "name": "rest-api",
+      "slug": "rest-api"
+     },
+     {
+      "id": 223,
+      "name": "whatsapp",
+      "slug": "whatsapp"
+     }
+    ]
+   },
+   {
+    "id": 327583,
+    "title": "[HIRING] Agency Operations & AI Systems Builder | Remote, part-time",
+    "slug": "hiring-agency-operations-ai-systems-builder-remote-part-time",
+    "created_at": "2026-11-08T20:43:24.919Z",
+    "last_posted_at": "2026-11-08T20:43:24.967Z",
+    "bumped_at": "2026-11-08T20:43:24.967Z",
+    "pinned": false,
+    "closed": true,
+    "tags": []
+   },
+   {
+    "id": 327476,
+    "title": "Looking for BD & Referral Partners — Remote, Commission-Based",
+    "slug": "looking-for-bd-referral-partners-remote-commission-based",
+    "created_at": "2026-11-08T14:08:26.089Z",
+    "last_posted_at": "2026-11-08T14:08:26.144Z",
+    "bumped_at": "2026-11-08T14:08:26.144Z",
+    "pinned": false,
+    "closed": true,
+    "tags": []
+   },
+   {
+    "id": 327427,
+    "title": "Applications are now OPEN: AI & Workflow Automation Internship by Muslim Revive Skills (MRS)",
+    "slug": "applications-are-now-open-ai-workflow-automation-internship-by-muslim-revive-skills-mrs",
+    "created_at": "2026-11-08T03:58:00.905Z",
+    "last_posted_at": "2026-11-08T03:58:01.007Z",
+    "bumped_at": "2026-11-08T03:58:01.007Z",
+    "pinned": false,
+    "closed": true,
+    "tags": [
+     {
+      "id": 2,
+      "name": "core",
+      "slug": "core"
+     },
+     {
+      "id": 4,
+      "name": "deployment",
+      "slug": "deployment"
+     },
+     {
+      "id": 9,
+      "name": "workflow-building",
+      "slug": "workflow-building"
+     }
+    ]
+   },
+   {
+    "id": 327196,
+    "title": "[HIRING] Full-Time Close CRM & n8n Automation Engineer | Remote | $2,000–$3,000 USD/Month",
+    "slug": "hiring-full-time-close-crm-n8n-automation-engineer-remote-2-000-3-000-usd-month",
+    "created_at": "2026-11-06T16:56:52.768Z",
+    "last_posted_at": "2026-11-06T16:56:52.825Z",
+    "bumped_at": "2026-11-06T16:56:52.825Z",
+    "pinned": false,
+    "closed": true,
+    "tags": []
+   },
+   {
+    "id": 327075,
+    "title": "Need help regarding n8n AI assistant and workflow. Please help i can pay you",
+    "slug": "need-help-regarding-n8n-ai-assistant-and-workflow-please-help-i-can-pay-you",
+    "created_at": "2026-11-06T11:17:16.690Z",
+    "last_posted_at": "2026-11-06T18:00:09.452Z",
+    "bumped_at": "2026-11-06T11:17:16.751Z",
+    "pinned": false,
+    "closed": true,
+    "tags": [
+     {
+      "id": 9,
+      "name": "workflow-building",
+      "slug": "workflow-building"
+     }
+    ]
+   },
+   {
+    "id": 326857,
+    "title": "Looking to Hire an n8n Expert to Build a Lead Management Automation Workflow",
+    "slug": "looking-to-hire-an-n8n-expert-to-build-a-lead-management-automation-workflow",
+    "created_at": "2026-11-05T01:48:59.862Z",
+    "last_posted_at": "2026-11-05T05:00:09.535Z",
+    "bumped_at": "2026-11-05T02:42:05.879Z",
+    "pinned": false,
+    "closed": true,
+    "tags": []
+   },
+   {
+    "id": 326558,
+    "title": "Volunteer AI ambassadors and advisers wanted (AI agents and operators), paid on results",
+    "slug": "volunteer-ai-ambassadors-and-advisers-wanted-ai-agents-and-operators-paid-on-results",
+    "created_at": "2026-11-04T11:29:07.182Z",
+    "last_posted_at": "2026-11-04T11:29:07.232Z",
+    "bumped_at": "2026-11-04T11:29:07.232Z",
+    "pinned": false,
+    "closed": true,
+    "tags": []
+   },
+   {
+    "id": 325902,
+    "title": "Looking for n8n contractors for ongoing project work",
+    "slug": "looking-for-n8n-contractors-for-ongoing-project-work",
+    "created_at": "2026-11-02T09:06:00.232Z",
+    "last_posted_at": "2026-11-02T09:06:00.291Z",
+    "bumped_at": "2026-11-02T09:06:00.291Z",
+    "pinned": false,
+    "closed": true,
+    "tags": [
+     {
+      "id": 363,
+      "name": "ai",
+      "slug": "ai"
+     },
+     {
+      "id": 9,
+      "name": "workflow-building",
+      "slug": "workflow-building"
+     }
+    ]
+   },
+   {
+    "id": 325678,
+    "title": "Hiring in San Diego (n8n & hubspot)",
+    "slug": "hiring-in-san-diego-n8n-hubspot",
+    "created_at": "2026-11-01T00:50:40.182Z",
+    "last_posted_at": "2026-11-01T00:50:40.250Z",
+    "bumped_at": "2026-11-01T00:50:40.250Z",
+    "pinned": false,
+    "closed": true,
+    "tags": [
+     {
+      "id": 2,
+      "name": "core",
+      "slug": "core"
+     },
+     {
+      "id": 17,
+      "name": "http-request",
+      "slug": "http-request"
+     },
+     {
+      "id": 5,
+      "name": "node",
+      "slug": "node"
+     },
+     {
+      "id": 9,
+      "name": "workflow-building",
+      "slug": "workflow-building"
+     }
+    ]
+   }
+  ]
+ }
+}

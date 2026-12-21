@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and discussion
+    url: https://github.com/lukaszhodorowicz/pracomat/discussions
+    about: Ask how to set something up or share how you use Pracomat.
+  - name: Security problem
+    url: https://github.com/lukaszhodorowicz/pracomat/security/advisories/new
+    about: Report vulnerabilities privately, not in public issues.

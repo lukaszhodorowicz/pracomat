@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wzór zadania launchd agenta wysyłki (faza 3): bieg co 5 minut. NIE instalować bez zgody właściciela.
+     Instalacja: skopiuj do ~/Library/LaunchAgents/, uzupełnij ścieżki, launchctl load. -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>pl.cv-match.wysylka</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/sciezka/do/python3</string>
+    <string>-m</string><string>automat.wysylka_mac</string>
+    <string>--config</string><string>/sciezka/do/config/wysylka-mac.toml</string>
+    <string>--raz</string>
+  </array>
+  <key>WorkingDirectory</key><string>/sciezka/do/cv-match</string>
+  <key>StartInterval</key><integer>300</integer>
+  <key>StandardOutPath</key><string>/sciezka/do/logi/cv-wysylka.log</string>
+  <key>StandardErrorPath</key><string>/sciezka/do/logi/cv-wysylka.log</string>
+</dict>
+</plist>

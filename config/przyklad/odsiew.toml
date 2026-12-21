@@ -1,0 +1,77 @@
+# Wzór konfiguracji nocnego odsiewu cv-match (bez danych). Kopia do config/odsiew.toml poza gitem.
+# Uruchomienie: python3 -m odsiew.uruchom --config config/odsiew.toml [--na-sucho] [--limit N]
+# (albo zmienna CV_MATCH_ODSIEW ze ścieżką do pliku). Model AI wybiera modele.toml obok tego pliku
+# (wzór: config/przyklad/modele.toml, etapy odsiew_prosty i odsiew_agent) albo CV_MATCH_MODELE.
+# Rozdział (zasada 1.12.2026): fakty o kandydacie w bazie faktów, decyzje, progi i wzorce odsiewu tutaj (widoczne w panelu).
+# Domyślne wartości dla niewpisanych tu list i progów leżą w odsiew/wzorce_domyslne.toml.
+
+magazyn = "sqlite"              # "sqlite" (domyślnie) albo "baserow" (wtedy wymagana sekcja [baserow])
+
+# Narzędzia, których brak u kandydata NIE jest powodem odrzutu w bramce przy przeliczaniu starszych ofert.
+# Pusta lista = odsiew nie startuje.
+narzedzia_bez_odrzutu = [
+  "arkusz kalkulacyjny",
+  "edytor grafiki",
+  "system do ankiet",
+]
+
+[sqlite]
+plik = "~/.local/state/cv-automat/oferty.db"   # ten sam plik co w automat.toml
+tabele = [625, 624]                            # 625 LinkedIn i agregatory, 624 pracuj.pl
+
+# Sekcja [baserow] jest OPCJONALNA: tylko przy magazyn = "baserow".
+[baserow]
+url = "https://baserow.example.com"
+tabele = [625, 624]
+token = "plik:~/.config/cv-match/baserow-token"   # "plik:<ścieżka>" (domyślnie), "env:<ZMIENNA>" albo "keychain:<nazwa>" (Mac)
+
+[sciezki]
+dane = "dane/przyklad"                        # katalog danych z bazą faktów dla samodzielnego odsiewu
+katalog = "~/.local/state/cv-automat/odsiew"   # koszty.jsonl, worek.jsonl, raporty/, na-sucho/, alarmy.log
+# kandydat = "/sciezka/do/kandydat.toml"               # domyślnie kandydat.toml obok tego pliku (preferencje kryteriów)
+
+
+[progi]
+prog_opisu_znakow = 400         # krótszy opis nie idzie do modelu (DO_POTWIERDZENIA „brak opisu”)
+okno_nowych_h = 24              # tylko w cyklu (--tylko-id): oferta bez triażu pobrana w tylu ostatnich godzinach idzie do triażu, starsze nigdy
+dni_wygaszenia = 21             # wiersz w worku DO_POTWIERDZENIA starszy niż tyle dni = odrzut
+# okno_alternatywy_znakow = 80  # promień (znaków) szukania sporadycznej obecności wokół frazy wykluczającej zdalność
+
+# Wzorce trybu pracy, bramek i wykrywania duplikatów (zwykłe słowa/frazy z *, #, .., ...; domyślne w odsiew/wzorce_domyslne.toml).
+[wzorce]
+# firmy_blokowane = [] # lokalna lista blokad, domyślnie pusta
+# zdalna_nie = [...]
+# zdalna_tak = [...]
+# formula_pracuj_nie = [...]
+# obecnosc_symboliczna = [...]
+# zdalna_gdziekolwiek = [...]
+# zdalna_gdziekolwiek_wyjatki = [...]
+# tryb_pracy = [...]
+# geo = [...]
+# blokada_3b = [...]
+# koncowki_firm = [...]
+# Adresy w ofercie (strona_firmy, adres_aplikowania); panel: Wzorce odsiewu → Adresy w ofercie.
+# adresy_portale = [...]          # fragmenty domen portali i usług technicznych
+# adresy_poczta = [...]           # dostawcy poczty ogólnej
+# adresy_ats = [...]              # systemy rekrutacyjne i ścieżki aplikowania w linku
+# adresy_link_aplikowania = [...] # słowa opisujące link jako adres aplikowania
+# adresy_aplikuj = [...]          # prośba o zgłoszenie obok e-maila
+# adresy_mail_rekrutacja = [...]  # nazwy skrzynek rekrutacyjnych
+# adresy_szum_firmy = [...]       # szum w nazwie firmy przy porównaniu z domeną
+
+# Alarm o ofertach z AI (osobne powiadomienie po biegu; domyślne w odsiew/wzorce_domyslne.toml).
+[alarm_ai]
+prog_tresc = 5                  # tyle wzmianek z `tresc` w opisie uruchamia alarm (0 = wyłączone zliczanie w treści)
+# tytul = [...]
+# tresc = [...]
+
+[model]
+limit_agentow_3b = 5            # ile niejasnych trybów pracy sprawdza agent na cały bieg
+
+[opisy]                         # opcjonalnie: pobieranie stron z JS i zza Cloudflare
+crawl4ai_url = ""               # adres POST /crawl Crawl4AI; pusty = zwykłe pobranie HTTP, agent bez Crawl4AI
+crawl4ai_klucz = ""             # token Crawl4AI: "keychain:<nazwa>", "plik:<ścieżka>" albo "env:<ZMIENNA>"
+flaresolverr_url = ""           # adres FlareSolverr (/v1) dla pracuj.pl; pusty = bez FlareSolverr
+
+[powiadomienie]
+polecenie = ""                  # program, który dostaje alarm na wejściu standardowym; pusty = tylko alarmy.log

@@ -1,0 +1,82 @@
+.cv-kanal-card {
+  border-color: #f5d5a7;
+  background: #fff9f0;
+}
+.cv-kanal-body, .cv-kanal-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.cv-kanal-box {
+  padding: 14px 16px;
+  border-radius: 8px;
+  border: 1px solid #f5d5a7;
+  background: #fff9f0;
+}
+.cv-kanal-head {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #7a3e00;
+}
+.cv-kanal-what, .cv-kanal-todo {
+  margin: 0;
+  font-size: 14px;
+}
+.cv-kanal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+.cv-kanal-col {
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: #ffffff;
+  border: 1px solid #e6e7e9;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+.cv-kanal-lbl {
+  font-size: 12px;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+.cv-kanal-title {
+  font-weight: 600;
+  font-size: 14px;
+}
+.cv-kanal-firm {
+  font-size: 13px;
+}
+.cv-kanal-url {
+  font-size: 13px;
+  word-break: break-all;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.cv-kanal-acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: flex-start;
+}
+.cv-kanal-act-form {
+  margin: 0;
+}
+.cv-kanal-link-form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.cv-kanal-link-lbl {
+  margin: 0;
+  font-size: 13px;
+}

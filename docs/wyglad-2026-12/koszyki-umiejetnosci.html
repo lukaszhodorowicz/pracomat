@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>cv-match — Koszyki umiejętności</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+  <style>
+    :root {
+      --ink: #111827;
+      --muted: #525c6b;
+      --line: #e6ebf1;
+      --canvas: #f3f5f8;
+      --mint: #00e087;
+      --mint-dark: #008f54;
+      --mint-soft: #e8fbf2;
+      --display: "Plus Jakarta Sans", Inter, system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    body { margin: 0; color: var(--ink); font: 14px/1.5 Inter, system-ui, sans-serif; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2, h3 { font-family: var(--display); line-height: 1.3; }
+    h1 { font-size: 21px; font-weight: 800; }
+    h2 { font-size: 20px; font-weight: 800; }
+    h3 { font-size: 15px; font-weight: 800; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; cursor: pointer; }
+    :focus-visible { outline: 2px solid var(--mint-dark); outline-offset: 3px; }
+    .icon {
+      width: 19px; height: 19px; flex: none;
+      fill: none; stroke: currentColor; stroke-width: 1.8;
+      stroke-linecap: round; stroke-linejoin: round;
+    }
+    .proto-bar {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+      padding: 8px 16px; background: #0f172a; color: #f8fafc; font-size: 12px;
+    }
+    .proto-bar strong { margin-right: 6px; }
+    .proto-bar button {
+      background: #1e293b; color: #e2e8f0; border: 0;
+      border-radius: 7px; padding: 4px 10px;
+    }
+    .proto-bar button:hover { background: #334155; }
+    .proto-bar button[aria-pressed="true"] { background: var(--mint); color: #052e1e; font-weight: 700; }
+    .shell { display: grid; grid-template-columns: 86px minmax(0, 1fr); min-height: calc(100vh - 42px); }
+    .rail { display: flex; flex-direction: column; gap: 6px; padding: 16px 10px; border-right: 1px solid #f1f4f8; }
+    .rail a {
+      display: flex; flex-direction: column; align-items: center; gap: 5px;
+      padding: 10px 4px; border-radius: 14px; color: var(--muted);
+      font-size: 11px; font-weight: 600; text-align: center;
+    }
+    .rail a:hover { background: #f5f7fa; }
+    .rail .brand { align-self: center; width: 44px; margin-bottom: 15px; background: var(--mint); color: #052e1e; }
+    .rail .brand:hover { background: #00ca79; }
+    .brand .icon { width: 24px; height: 24px; }
+    .rail .current { background: var(--mint-soft); color: #065f46; }
+    .rail .bottom { margin-top: auto; }
+    main { min-width: 0; padding: 0 18px 24px; display: flex; flex-direction: column; }
+    .page-header { display: flex; align-items: center; min-height: 70px; padding: 12px 4px; }
+    .canvas { background: var(--canvas); border-radius: 22px; padding: 20px 22px 26px; flex: 1; }
+    .card { background: white; border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 4px 14px #0f172a08; }
+    .tabs {
+      display: flex; gap: 4px; padding: 0 16px; overflow-x: auto;
+      border-bottom: 1px solid var(--line); border-radius: 18px 18px 0 0;
+    }
+    .tabs a, .tabs span { display: flex; align-items: center; gap: 8px; padding: 13px 14px; white-space: nowrap; color: var(--muted); }
+    .tabs a:hover { background: #f8fafc; }
+    .tabs [aria-current] { border-bottom: 3px solid var(--mint-dark); background: #f4fcf8; color: #065f46; font-weight: 700; }
+    .content { padding: clamp(14px, 2.4vw, 26px); }
+    .section-header { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+    .section-header h2, .status h3, .list-title, .button { display: flex; align-items: center; gap: 8px; }
+    .section-header h2 .icon { width: 23px; height: 23px; color: var(--mint-dark); }
+    .button {
+      display: inline-flex; justify-content: center; min-height: 38px; padding: 8px 14px;
+      border: 1px solid #cfd8e3; border-radius: 9px; background: white;
+      color: var(--ink); font-size: 13px; font-weight: 600; box-shadow: 0 1px 2px #0f172a0b;
+    }
+    .button:hover { background: #f1f5f9; }
+    .primary { background: var(--mint); border-color: #00c474; color: #042a1b; font-weight: 700; }
+    .primary:hover { background: #00ca79; }
+    .status { margin-top: 18px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 13px; background: #f8fafc; }
+    .status p { margin-top: 4px; color: var(--muted); }
+    .working { background: #eff6ff; border-color: #bfdbfe; color: #1e40af; }
+    .pending, .stopped { background: #fff8eb; border-color: #f5ce85; color: #78350f; }
+    .ready { background: var(--mint-soft); border-color: #a7e8c9; color: #065f46; }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 14px; }
+    .approve { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; }
+    .count { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+    progress {
+      display: block; width: min(100%, 520px); height: 8px; margin-top: 13px;
+      border: 0; border-radius: 8px; overflow: hidden; background: #dbeafe; color: #2563eb;
+    }
+    progress::-webkit-progress-bar { background: #dbeafe; }
+    progress::-webkit-progress-value { background: #2563eb; }
+    progress::-moz-progress-bar { background: #2563eb; }
+    .list-title { margin: 20px 0 8px; }
+    .catalogue, .results { border: 1px solid var(--line); border-radius: 12px; }
+    .catalogue { margin: 0; padding: 0; list-style: none; }
+    .catalogue li { padding: 10px 14px; }
+    .catalogue li + li, details + details { border-top: 1px solid var(--line); }
+    .catalogue p { color: var(--muted); font-size: 13px; }
+    summary {
+      display: flex; align-items: center; gap: 10px; padding: 11px 14px;
+      cursor: pointer; font-weight: 600; list-style: none;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary:hover { background: #f8fafc; }
+    summary .count { margin-left: auto; flex: none; font-weight: 500; }
+    .chevron { width: 15px; height: 15px; color: var(--muted); }
+    details[open] .chevron { transform: rotate(180deg); }
+    details ul { margin: 0; padding: 0 20px 12px 41px; }
+    details li + li { margin-top: 5px; }
+    .source { display: block; color: var(--muted); font-size: 12px; font-weight: 600; }
+    #bez-koszyka { margin-top: 12px; }
+    @media (max-width: 620px) {
+      .shell { grid-template-columns: 68px minmax(0, 1fr); }
+      .rail { padding-inline: 5px; }
+      main { padding-inline: 8px; }
+      .canvas { padding: 8px; }
+      .tabs { padding: 0 6px; }
+      .tabs a, .tabs span { padding-inline: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 1-5 5 1 7-6-3.5-6 3.5 1-7-5-5 7-1z"/></symbol>
+    <symbol id="checklist" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m8 12 2.5 2.5L16 9"/></symbol>
+    <symbol id="briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2.5"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></symbol>
+    <symbol id="send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4zM22 2 11 13"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8m-8 4h5"/></symbol>
+    <symbol id="pulse" viewBox="0 0 24 24"><path d="M2 12h4l3-9 6 18 3-9h4"/></symbol>
+    <symbol id="sliders" viewBox="0 0 24 24"><path d="M4 3v8m0 4v6m8-18v3m0 4v11m8-18v11m0 4v3M2 11h4m-4 4h4m4-9h4m-4 4h4m4 4h4m-4 4h4"/></symbol>
+    <symbol id="basket" viewBox="0 0 24 24"><path d="m3 10 2 10h14l2-10zM7 10l5-7 5 7M9 14v2m6-2v2"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 9v6m4-6v6"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="m8 5 12 7-12 7z"/></symbol>
+    <symbol id="repeat" viewBox="0 0 24 24"><path d="M20 5v5h-5m5 0A8 8 0 1 0 20 15"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 3c-1 .5-1 1-1 2m0 3h.01"/></symbol>
+  </svg>
+
+  <div class="proto-bar" role="group" aria-label="Podgląd stanów">
+    <strong>Podgląd stanów</strong>
+    <button type="button" data-podglad="brak" aria-pressed="false">Jeszcze nie ułożone</button>
+    <button type="button" data-podglad="katalog" aria-pressed="false">Układam katalog</button>
+    <button type="button" data-podglad="zatwierdzenie" aria-pressed="false">Do zatwierdzenia</button>
+    <button type="button" data-podglad="ukladanie" aria-pressed="false">Układam koszyki</button>
+    <button type="button" data-podglad="dopisywanie" aria-pressed="false">Dopisuję fakty</button>
+    <button type="button" data-podglad="gotowe" aria-pressed="true">Gotowe</button>
+    <button type="button" data-podglad="zatrzymane" aria-pressed="false">Zatrzymane</button>
+  </div>
+
+  <div class="shell">
+    <nav class="rail" aria-label="Nawigacja główna">
+      <a class="brand" href="do-zrobienia.html" aria-label="cv-match — Do zrobienia" title="Do zrobienia"><svg class="icon" aria-hidden="true"><use href="#star"/></svg></a>
+      <a href="do-zrobienia.html"><svg class="icon" aria-hidden="true"><use href="#checklist"/></svg>Do zrobienia</a>
+      <a href="oferty.html"><svg class="icon" aria-hidden="true"><use href="#briefcase"/></svg>Oferty</a>
+      <a href="wyslane.html"><svg class="icon" aria-hidden="true"><use href="#send"/></svg>Wysłane</a>
+      <a class="current" href="moje-cv.html" aria-current="true"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>Moje CV</a>
+      <a class="bottom" href="automat.html"><svg class="icon" aria-hidden="true"><use href="#pulse"/></svg>Automat</a>
+      <a href="ustawienia.html"><svg class="icon" aria-hidden="true"><use href="#sliders"/></svg>Ustawienia</a>
+    </nav>
+
+    <main>
+      <header class="page-header"><h1>Moje CV</h1></header>
+      <div class="canvas">
+        <article class="card">
+          <nav class="tabs" aria-label="Zakładki Moje CV">
+            <a href="moje-cv.html"><svg class="icon" aria-hidden="true"><use href="#checklist"/></svg>Baza faktów</a>
+            <a href="zbiorcze-uzupelnianie.html"><svg class="icon" aria-hidden="true"><use href="#question"/></svg>Pytania z ofert</a>
+            <span aria-current="page"><svg class="icon" aria-hidden="true"><use href="#basket"/></svg>Koszyki umiejętności</span>
+          </nav>
+          <div class="content">
+            <header class="section-header">
+              <h2><svg class="icon" aria-hidden="true"><use href="#basket"/></svg>Koszyki umiejętności</h2>
+              <a class="button" href="ustawienia.html?preset=ai" data-adres-panelu="/ustawienia/modele"
+                 title="Wybierz model używany do układania koszyków umiejętności.">
+                <svg class="icon" aria-hidden="true"><use href="#sliders"/></svg>Ustawienia → Agent AI
+              </a>
+            </header>
+            <p id="komunikat" class="sr-only" role="status"></p>
+
+            <section data-stan="brak" hidden>
+              <div class="status">
+                <h3><svg class="icon" aria-hidden="true"><use href="#basket"/></svg>Jeszcze nie ułożone</h3>
+                <p>Ułóż koszyki ze zdań z Twojego CV.</p>
+              </div>
+              <div class="actions">
+                <button class="button primary" type="button" data-akcja="start" data-w-stanie="brak"
+                        title="Zacznij od przygotowania katalogu.">
+                  <svg class="icon" aria-hidden="true"><use href="#play"/></svg>Ułóż koszyki
+                </button>
+              </div>
+            </section>
+
+            <section data-stan="katalog" hidden>
+              <div class="status working">
+                <h3><svg class="icon" aria-hidden="true"><use href="#clock"/></svg>Układam katalog</h3>
+                <p>Gdy katalog będzie gotowy, pojawi się tutaj do przejrzenia.</p>
+              </div>
+            </section>
+
+            <section data-stan="zatwierdzenie" hidden>
+              <div class="status pending">
+                <h3><svg class="icon" aria-hidden="true"><use href="#clock"/></svg>Czeka na Twoje zatwierdzenie katalogu</h3>
+              </div>
+              <h3 class="list-title"><svg class="icon" aria-hidden="true"><use href="#checklist"/></svg>Katalog koszyków</h3>
+              <ul class="catalogue" id="katalog"></ul>
+              <div class="actions">
+                <div class="approve">
+                  <button class="button primary" type="button" data-akcja="zatwierdz" data-w-stanie="zatwierdzenie"
+                          title="Po zatwierdzeniu automat przypisze zdania do koszyków.">
+                    <svg class="icon" aria-hidden="true"><use href="#check"/></svg>Zatwierdź katalog
+                  </button>
+                  <span class="count">Wywołania modelu po zatwierdzeniu: <strong id="wywolania"></strong></span>
+                </div>
+                <button class="button" type="button" data-akcja="od-nowa" data-w-stanie="zatwierdzenie"
+                        title="Usunie wyniki dalszych kroków i przygotuje nowy katalog.">
+                  <svg class="icon" aria-hidden="true"><use href="#repeat"/></svg>Ułóż katalog od nowa
+                </button>
+              </div>
+            </section>
+
+            <section data-stan="ukladanie" hidden>
+              <div class="status working">
+                <h3><svg class="icon" aria-hidden="true"><use href="#clock"/></svg>Układam: krok 2 z 4</h3>
+                <progress value="2" max="4" aria-label="Postęp układania koszyków">2 z 4</progress>
+              </div>
+            </section>
+
+            <section data-stan="dopisywanie" hidden>
+              <div class="status working">
+                <h3><svg class="icon" aria-hidden="true"><use href="#clock"/></svg>Dopisuję nowe fakty: 2 z 5</h3>
+                <progress value="2" max="5" aria-label="Postęp dopisywania faktów">2 z 5</progress>
+              </div>
+            </section>
+
+            <section data-stan="gotowe">
+              <div class="status ready">
+                <h3><svg class="icon" aria-hidden="true"><use href="#check"/></svg>Gotowe</h3>
+              </div>
+              <h3 class="list-title"><svg class="icon" aria-hidden="true"><use href="#basket"/></svg>Koszyki i przypisane zdania</h3>
+              <div class="results" id="koszyki"></div>
+              <details class="results" id="bez-koszyka">
+                <summary>Zdania bez koszyka <span class="count">2 zdania</span><svg class="icon chevron" aria-hidden="true"><use href="#down"/></svg></summary>
+                <ul>
+                  <li>Zebrałem adresy punktów odbioru materiałów.</li>
+                  <li>Ułożyłem plan przekazania sprzętu między salami.</li>
+                </ul>
+              </details>
+            </section>
+
+            <section data-stan="zatrzymane" hidden>
+              <div class="status stopped">
+                <h3><svg class="icon" aria-hidden="true"><use href="#pause"/></svg>Zatrzymane: model AI nie odpowiedział na czas</h3>
+              </div>
+              <div class="actions">
+                <button class="button primary" type="button" data-akcja="ponow" data-w-stanie="zatrzymane"
+                        title="Ponów układanie koszyków.">
+                  <svg class="icon" aria-hidden="true"><use href="#repeat"/></svg>Spróbuj ponownie
+                </button>
+              </div>
+            </section>
+          </div>
+        </article>
+      </div>
+    </main>
+  </div>
+
+  <template id="wiersz-koszyka">
+    <details data-koszyk>
+      <summary><span class="name"></span><span class="count"></span><svg class="icon chevron" aria-hidden="true"><use href="#down"/></svg></summary>
+      <ul></ul>
+    </details>
+  </template>
+
+  <script>
+    // Wymyślone dane do podglądu układu i rozwijania zdań.
+    const tematyczne = [
+      {
+        nazwa: "Analityka i pomiar",
+        opis: "Pomiary ruchu, kontrola danych i porównywanie wyników.",
+        zdania: ["Porównałem liczbę zapisów z dwóch wersji formularza.", "Sprawdziłem, czy pomiar nie liczy dwukrotnie tej samej wizyty."]
+      },
+      {
+        nazwa: "Kampanie płatne",
+        opis: "Planowanie budżetu, przygotowanie reklam i sprawdzanie kosztów.",
+        zdania: ["Rozpisałem budżet tygodniowy dla trzech zestawów reklam."]
+      },
+      {
+        nazwa: "Treści i redakcja",
+        opis: "Pisanie i poprawianie materiałów dla odbiorców.",
+        zdania: ["Skróciłem instrukcję rejestracji do trzech kroków.", "Przygotowałem dwa warianty zaproszenia na warsztaty."]
+      },
+      {
+        nazwa: "Badania odbiorców",
+        opis: "Zbieranie opinii i porządkowanie wniosków z rozmów.",
+        zdania: ["Uporządkowałem uwagi z ankiety według najczęstszych tematów."]
+      },
+      {
+        nazwa: "Organizacja pracy",
+        opis: "Ustalanie kolejności zadań i pilnowanie terminów.",
+        zdania: ["Zaplanowałem kolejność testów przed publikacją formularza."]
+      }
+    ];
+    const doswiadczenie = {
+      nazwa: "Doświadczenie zawodowe",
+      zdania: tematyczne[0].zdania,
+      sekcja: "Projekt zapisów na warsztaty"
+    };
+
+    for (const {nazwa, opis} of tematyczne) {
+      const wiersz = document.createElement("li");
+      const tytul = document.createElement("strong");
+      const opisKoszyka = document.createElement("p");
+      tytul.textContent = nazwa;
+      opisKoszyka.textContent = opis;
+      wiersz.append(tytul, opisKoszyka);
+      document.querySelector("#katalog").append(wiersz);
+    }
+    document.querySelector("#wywolania").textContent = 3 * tematyczne.length + 3;
+
+    for (const {nazwa, zdania, sekcja} of [doswiadczenie, ...tematyczne]) {
+      const wiersz = document.querySelector("#wiersz-koszyka").content.firstElementChild.cloneNode(true);
+      wiersz.querySelector(".name").textContent = nazwa;
+      wiersz.querySelector(".count").textContent = zdania.length + (zdania.length === 1 ? " zdanie" : " zdania");
+      for (const zdanie of zdania) {
+        const element = document.createElement("li");
+        if (sekcja) {
+          const naglowek = document.createElement("span");
+          naglowek.className = "source";
+          naglowek.textContent = sekcja;
+          element.append(naglowek);
+        }
+        element.append(zdanie);
+        wiersz.querySelector("ul").append(element);
+      }
+      document.querySelector("#koszyki").append(wiersz);
+    }
+
+    const panele = [...document.querySelectorAll("[data-stan]")];
+    const przelaczniki = [...document.querySelectorAll("[data-podglad]")];
+    let aktualizacja;
+
+    function pokazStan(stan, oglos = false) {
+      clearTimeout(aktualizacja);
+      const panel = panele.find(element => element.dataset.stan === stan) ??
+        panele.find(element => element.dataset.stan === "gotowe");
+      for (const element of panele) element.hidden = element !== panel;
+      for (const przycisk of przelaczniki) {
+        przycisk.setAttribute("aria-pressed", przycisk.dataset.podglad === panel.dataset.stan);
+      }
+      if (oglos) document.querySelector("#komunikat").textContent = panel.querySelector("h3").textContent.trim();
+    }
+
+    for (const przycisk of przelaczniki) {
+      przycisk.addEventListener("click", () => {
+        history.replaceState(null, "", "#" + przycisk.dataset.podglad);
+        pokazStan(przycisk.dataset.podglad, true);
+      });
+    }
+    window.addEventListener("hashchange", () => pokazStan(location.hash.slice(1), true));
+    pokazStan(location.hash.slice(1));
+
+    // Akcje pokazują przykładową zmianę stanu w otwartym widoku.
+    const przebiegi = {
+      start: ["katalog", "zatwierdzenie"],
+      "od-nowa": ["katalog", "zatwierdzenie"],
+      zatwierdz: ["ukladanie", "gotowe"],
+      ponow: ["ukladanie", "gotowe"]
+    };
+    for (const przycisk of document.querySelectorAll("[data-akcja]")) {
+      przycisk.addEventListener("click", () => {
+        const [praca, nastepny] = przebiegi[przycisk.dataset.akcja];
+        pokazStan(praca, true);
+        aktualizacja = setTimeout(() => pokazStan(nastepny, true), 3000);
+      });
+    }
+  </script>
+</body>
+</html>

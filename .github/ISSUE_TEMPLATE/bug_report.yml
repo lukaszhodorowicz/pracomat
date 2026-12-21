@@ -1,0 +1,58 @@
+name: Bug report
+description: Something does not work as described
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting. Remove personal data (CV, phone, email, salary, tokens) from everything you paste.
+        Zgłoszenie możesz napisać po polsku.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Ustawienia → Szukanie
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Panel message or log
+      description: The message from the panel or the lines from the log, without personal data.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `git describe --tags` or the release you installed.
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options:
+        - macOS (Apple silicon)
+        - macOS (Intel)
+        - Linux (x64)
+        - Linux (arm64)
+    validations:
+      required: true
+  - type: dropdown
+    id: model
+    attributes:
+      label: AI model
+      options:
+        - Claude subscription (claude)
+        - Anthropic API key
+        - ChatGPT (codex)
+        - Not relevant

@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Wypełniacz aplikacji o pracę",
+  "version": "1.0",
+  "description": "Wypełnia formularz aplikacyjny danymi z gotowej paczki cv-match i wgrywa CV oraz list. Wysyłkę klika człowiek.",
+  "permissions": ["nativeMessaging", "activeTab", "scripting", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "tlo.js" },
+  "action": { "default_title": "Wypełnij aplikację z paczki" },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["wypelniacz.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

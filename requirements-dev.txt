@@ -1,0 +1,8 @@
+# Zależności do uruchomienia testów (wspólny proces testów na GitHubie instaluje ten plik; lokalnie:
+# pip install -r requirements-dev.txt, potem bash .github/testy.sh).
+-r requirements.txt
+pytest
+# PyYAML: tests/czujka ładuje bin/linkedin-api.py, który importuje yaml.
+PyYAML
+# jinja2: tests/automat/test_model_pol_zapytanie.py renderuje oficjalny szablon rozmowy NuExtract3 (tylko testy).
+jinja2

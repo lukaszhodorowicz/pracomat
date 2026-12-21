@@ -1,0 +1,16 @@
+# Wzór usługi systemd (Linux): jeden bieg wysyłki cv-match (jedno zadanie i koniec). Odpala ją cv-match-wysylka.timer. NIE instalować bez zgody właściciela.
+# Instrukcja: README-instalacja.md, sekcja „Wysyłka na Linuksie”. Chrome dostaje ekran z `[przegladarka] ekran`
+# w wysylka-mac.toml (bez monitora: :98 z cv-match-ekran.service), więc tu nie ustawiamy DISPLAY.
+# Inny bieg wysyłki albo polecenie logowania trzymające blokadę: bieg kończy się kodem 0 z komunikatem, to nie błąd.
+[Unit]
+Description=cv-match: jeden bieg wysyłki (Chrome)
+After=network-online.target cv-match-ekran.service
+Wants=cv-match-ekran.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/sciezka/do/cv-match
+ExecStart=/sciezka/do/venv/bin/python -m automat.wysylka_mac --config /sciezka/do/cv-match/config/wysylka-mac.toml --raz
+# systemd ma krótki PATH; agent woła program `claude`, więc wpisz katalog, w którym leży (`command -v claude`).
+Environment=PATH=/sciezka/do/domu/.local/bin:/usr/local/bin:/usr/bin:/bin
+Nice=10

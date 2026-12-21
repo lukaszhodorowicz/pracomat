@@ -1,0 +1,34 @@
+[skladnia]
+# Opcjonalny rodzajnik przed nazwą miejsca nie jest częścią odczytanej nazwy.
+rodzajnik = "the"
+# Przyrostek odróżnia zapis ograniczenia od zwykłego wystąpienia skrótu.
+przyrostek_skrotu = "only"
+
+[kraj]
+regiony_dopuszczone = ["Polska", "Poland", "Europe", "EMEA", "Worldwide", "Anywhere", ", PL"]
+kraje_z_jawnym_dopuszczeniem = ["United States", "Canada"]
+miejscowosci = [
+  "warszaw", "warsaw", "krak", "cracow", "wrocł", "wrocl",
+  "gdańsk", "gdansk", "gdyni", "sopot", "poznań", "poznan",
+  "łódź", "lodz", "katowic", "rzesz", "szczecin", "bydgoszcz",
+  "lublin", "toruń", "torun", "opol", "białystok", "bialystok",
+  "kielc", "olsztyn", "częstochow", "radom", "gliwic", "bielsk",
+  "piła", "juszkowo", "kędzierzyn",
+]
+zwroty_pobytu = [
+  "*must based in", "*must located in", "*must resid* in", "*must living in", "*must live in",
+  "*must be based in", "*must be located in", "*must be resid* in", "*must be living in", "*must be live in",
+  "*should based in", "*should located in", "*should resid* in", "*should living in", "*should live in",
+  "*should be based in", "*should be located in", "*should be resid* in", "*should be living in", "*should be live in",
+  "*need␠to based in", "*need␠to located in", "*need␠to resid* in", "*need␠to living in", "*need␠to live in",
+  "*need␠to be based in", "*need␠to be located in", "*need␠to be resid* in", "*need␠to be living in", "*need␠to be live in",
+  "*required␠to based in", "*required␠to located in", "*required␠to resid* in", "*required␠to living in", "*required␠to live in",
+  "*required␠to be based in", "*required␠to be located in", "*required␠to be resid* in", "*required␠to be living in", "*required␠to be live in",
+  "*only candidates from", "*only candidates in", "*only candidates based␠in",
+  "*only applicants from", "*only applicants in", "*only applicants based␠in",
+  "*only residents from", "*only residents in", "*only residents based␠in",
+  "*exclusively candidates from", "*exclusively candidates in", "*exclusively candidates based␠in",
+  "*exclusively applicants from", "*exclusively applicants in", "*exclusively applicants based␠in",
+  "*exclusively residents from", "*exclusively residents in", "*exclusively residents based␠in",
+]
+skroty_tylko = ["US", "USA", "U.S.", "UK", "EU"]

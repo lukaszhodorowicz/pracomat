@@ -1,0 +1,22 @@
+{
+    "opis": "Słownik odpowiedzi modelu pól (wartości wyliczeń z szablon_pol_odsiewu.json) na kody Profilu i przeliczenia widełek. Technika odczytu odpowiedzi, nie reguła decyzji: o decyzji rozstrzygają ustawienia konta (odsiew/model_decyzje.py).",
+    "work_mode": {
+        "zdalna": "zdalna",
+        "hybrydowa": "hybrydowa",
+        "lokalna": "stacjonarna"
+    },
+    "contract_type": {
+        "umowa o pracę": "UoP",
+        "b2b": "B2B",
+        "umowa zlecenie": "UZ",
+        "umowa o dzieło": "UoD",
+        "staż / praktyki": "staż",
+        "inna": "inna"
+    },
+    "period": {
+        "godzina": "HOUR",
+        "dzień": "DAY",
+        "miesiąc": "MONTH",
+        "rok": "YEAR"
+    }
+}

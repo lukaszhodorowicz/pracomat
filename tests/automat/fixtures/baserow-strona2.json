@@ -1,0 +1,60 @@
+{
+  "count": 3,
+  "next": null,
+  "results": [
+    {
+      "id": "104",
+      "Company": "Delta Works",
+      "Job Title": "Email Marketing Manager",
+      "Job URL": "https://oferty.example.test/104",
+      "Job ID": "przyklad_104",
+      "Kanał": "Workable",
+      "Kanał URL": "https://apply.workable.com/delta/104",
+      "Triaż": "KANDYDAT",
+      "Ocena wstępna": "78% (mediana z 3, wstępna)",
+      "Posted": "2026-11-01",
+      "Pobrano": "2026-11-01T07:00:00.000000Z",
+      "Location": "Remote",
+      "Salary": "",
+      "Powód odsiewu": "",
+      "Status aplikacji": "",
+      "Job Description": "Opis testowy."
+    },
+    {
+      "id": "105",
+      "Company": "Epsilon Sp. z o.o.",
+      "Job Title": "Marketing Specialist",
+      "Job URL": "https://oferty.example.test/105",
+      "Job ID": "przyklad_105",
+      "Kanał": "Lever",
+      "Kanał URL": "https://jobs.lever.co/epsilon/105",
+      "Triaż": "KANDYDAT",
+      "Ocena wstępna": "88% (mediana z 3, wstępna)",
+      "Posted": "2026-11-03",
+      "Pobrano": "2026-11-03T10:00:00.000000Z",
+      "Location": "Remote",
+      "Salary": "",
+      "Powód odsiewu": "",
+      "Status aplikacji": "WYSŁANE 2026-10-20 (Epsilon / formularz Lever)",
+      "Job Description": "Wiersz ze statusem: nie jest kandydatem."
+    },
+    {
+      "id": "106",
+      "Company": "Zeta Labs",
+      "Job Title": "Product Marketing Lead",
+      "Job URL": "https://oferty.example.test/106",
+      "Job ID": "przyklad_106",
+      "Kanał": "WYSLANE bez ogonka",
+      "Kanał URL": "",
+      "Triaż": "KANDYDAT",
+      "Ocena wstępna": "70% (mediana z 3, wstępna)",
+      "Posted": "2026-10-10",
+      "Pobrano": "2026-10-10T07:00:00.000000Z",
+      "Location": "Remote",
+      "Salary": "",
+      "Powód odsiewu": "",
+      "Status aplikacji": "WYSLANE 2026-10-12 (Zeta Labs / mail)",
+      "Job Description": "Wiersz wysłany, pisownia bez ogonka."
+    }
+  ]
+}

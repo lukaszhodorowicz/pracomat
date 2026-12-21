@@ -1,0 +1,140 @@
+{
+ "fakty": [
+  {
+   "temat": "profil",
+   "sekcja": "",
+   "tresc": "Specjalistka ds. marketingu internetowego.",
+   "cytat": "Specjalistka ds. marketingu internetowego z pięcioletnim doświadczeniem",
+   "znacznik": "",
+   "liczba": false
+  },
+  {
+   "temat": "profil",
+   "sekcja": "",
+   "tresc": "Ma pięć lat doświadczenia w kampaniach płatnych i newsletterach.",
+   "cytat": "z pięcioletnim doświadczeniem w kampaniach płatnych i newsletterach",
+   "znacznik": "",
+   "liczba": true
+  },
+  {
+   "temat": "profil",
+   "sekcja": "",
+   "tresc": "Pracuje zdalnie.",
+   "cytat": "Pracuje zdalnie, po polsku i angielsku",
+   "znacznik": "",
+   "liczba": false
+  },
+  {
+   "temat": "doswiadczenie",
+   "sekcja": "Firma Przykładowa sp. z o.o. · 2021 – obecnie",
+   "tresc": "**Stanowisko** — specjalistka ds. marketingu.",
+   "cytat": "Specjalistka ds. marketingu · Firma Przykładowa sp. z o.o. · 2021 – obecnie",
+   "znacznik": "",
+   "liczba": true
+  },
+  {
+   "temat": "doswiadczenie",
+   "sekcja": "Firma Przykładowa sp. z o.o. · 2021 – obecnie",
+   "tresc": "Prowadzi kampanie płatne w wyszukiwarce i w mediach społecznościowych dla sklepu internetowego.",
+   "cytat": "Prowadzi kampanie płatne w wyszukiwarce i w mediach społecznościowych dla sklepu internetowego",
+   "znacznik": "",
+   "liczba": false
+  },
+  {
+   "temat": "doswiadczenie",
+   "sekcja": "Firma Przykładowa sp. z o.o. · 2021 – obecnie",
+   "tresc": "Buduje i wysyła newsletter dla bazy 12 tysięcy adresów.",
+   "cytat": "Buduje i wysyła newsletter dla bazy 12 tysięcy adresów",
+   "znacznik": "",
+   "liczba": true
+  },
+  {
+   "temat": "doswiadczenie",
+   "sekcja": "Firma Przykładowa sp. z o.o. · 2021 – obecnie",
+   "tresc": "Samodzielnie układa automatyzacje powitalne.",
+   "cytat": "samodzielnie układa automatyzacje powitalne",
+   "znacznik": "",
+   "liczba": false
+  },
+  {
+   "temat": "doswiadczenie",
+   "sekcja": "Firma Przykładowa sp. z o.o. · 2021 – obecnie",
+   "tresc": "Zarządza automatyzacjami powitalnymi.",
+   "cytat": "samodzielnie układa automatyzacje powitalne",
+   "znacznik": "",
+   "liczba": false
+  },
+  {
+   "temat": "doswiadczenie",
+   "sekcja": "Firma Przykładowa sp. z o.o. · 2021 – obecnie",
+   "tresc": "Raportuje wyniki w arkuszu i prostej tablicy w narzędziu analitycznym.",
+   "cytat": "Raportuje wyniki w arkuszu i prostej tablicy w narzędziu analitycznym",
+   "znacznik": "",
+   "liczba": false
+  },
+  {
+   "temat": "doswiadczenie",
+   "sekcja": "Agencja Wzorowa · 2019 – 2021",
+   "tresc": "**Stanowisko** — asystentka marketingu.",
+   "cytat": "Asystentka marketingu · Agencja Wzorowa · 2019 – 2021",
+   "znacznik": "",
+   "liczba": true
+  },
+  {
+   "temat": "doswiadczenie",
+   "sekcja": "Agencja Wzorowa · 2019 – 2021",
+   "tresc": "Przygotowywała treści do mediów społecznościowych i raporty miesięczne dla pięciu klientów.",
+   "cytat": "Przygotowywała treści do mediów społecznościowych i raporty miesięczne dla pięciu klientów",
+   "znacznik": "",
+   "liczba": true
+  },
+  {
+   "temat": "umiejetnosci",
+   "sekcja": "Kampanie i analityka",
+   "tresc": "Zna Google Ads i Meta Ads.",
+   "cytat": "Google Ads, Meta Ads",
+   "znacznik": "",
+   "liczba": false
+  },
+  {
+   "temat": "umiejetnosci",
+   "sekcja": "Kampanie i analityka",
+   "tresc": "Zna Google Analytics.",
+   "cytat": "Google Analytics",
+   "znacznik": "",
+   "liczba": false
+  },
+  {
+   "temat": "umiejetnosci",
+   "sekcja": "Narzędzia",
+   "tresc": "Zna podstawy HTML.",
+   "cytat": "podstawy HTML",
+   "znacznik": "⚠",
+   "liczba": false
+  },
+  {
+   "temat": "edukacja",
+   "sekcja": "",
+   "tresc": "Licencjat z zarządzania, Uniwersytet Przykładowy, 2019.",
+   "cytat": "Licencjat z zarządzania, Uniwersytet Przykładowy, 2019",
+   "znacznik": "",
+   "liczba": true
+  },
+  {
+   "temat": "jezyki",
+   "sekcja": "",
+   "tresc": "**Polski** — ojczysty.",
+   "cytat": "Polski ojczysty",
+   "znacznik": "",
+   "liczba": false
+  },
+  {
+   "temat": "jezyki",
+   "sekcja": "",
+   "tresc": "**Angielski** — B2.",
+   "cytat": "angielski B2",
+   "znacznik": "",
+   "liczba": true
+  }
+ ]
+}

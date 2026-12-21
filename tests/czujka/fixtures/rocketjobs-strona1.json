@@ -1,0 +1,887 @@
+{
+ "data": [
+  {
+   "guid": "c737a43c-fb08-4919-9348-fe0ac99291f9",
+   "slug": "valueships--growth-associate---ceo-office--wroclaw-pm",
+   "title": "🚀 Growth Associate – CEO Office 🚀",
+   "workplaceType": "remote",
+   "workingTime": "full_time",
+   "experienceLevel": "junior",
+   "category": {
+    "key": "pm",
+    "parentKey": null
+   },
+   "city": "Wrocław",
+   "street": "Wielka",
+   "latitude": 51.0925617,
+   "longitude": 17.0229204,
+   "isRemoteInterview": false,
+   "companyName": "Valueships",
+   "companyLogoThumbUrl": "https://imgproxy.justjoinit.tech/JZIyz-rFuQ2Vz67qQjY0yWvqvYsPeIkag3vDG3RF5jg/h:200/w:200/plain/https://public.rocketjobs.pl/companies/logos/original/d35717a656271851d419c3f46cc7275691a808b0.png",
+   "publishedAt": "2026-11-20T10:40:00.4749682Z",
+   "isOpenToHireUkrainians": false,
+   "locations": [
+    {
+     "city": "Wrocław",
+     "street": "Wielka",
+     "latitude": 51.0925617,
+     "longitude": 17.0229204,
+     "slug": "valueships--growth-associate---ceo-office--wroclaw-pm"
+    },
+    {
+     "city": "Warszawa",
+     "street": "-",
+     "latitude": 52.2296756,
+     "longitude": 21.0122287,
+     "slug": "valueships--growth-associate---ceo-office--warszawa-pm"
+    },
+    {
+     "city": "Kraków",
+     "street": "-",
+     "latitude": 50.06465009999999,
+     "longitude": 19.9449799,
+     "slug": "valueships--growth-associate---ceo-office--krakow-pm"
+    },
+    {
+     "city": "Poznań",
+     "street": "-",
+     "latitude": 52.40567859999999,
+     "longitude": 16.9312766,
+     "slug": "valueships--growth-associate---ceo-office--poznan-pm"
+    },
+    {
+     "city": "Gdańsk",
+     "street": "-",
+     "latitude": 54.35202520000001,
+     "longitude": 18.6466384,
+     "slug": "valueships--growth-associate---ceo-office--gdansk-pm"
+    }
+   ],
+   "employmentTypes": [
+    {
+     "from": 5000.0,
+     "fromPerUnit": 5000.0,
+     "to": 7500.0,
+     "toPerUnit": 7500.0,
+     "currency": "PLN",
+     "currencySource": "original",
+     "type": "b2b",
+     "unit": "Month",
+     "gross": false
+    },
+    {
+     "from": 5000.0,
+     "fromPerUnit": 5000.0,
+     "to": 7500.0,
+     "toPerUnit": 7500.0,
+     "currency": "PLN",
+     "currencySource": "original",
+     "type": "mandate_contract",
+     "unit": "Month",
+     "gross": true
+    },
+    {
+     "from": 1250.0,
+     "fromPerUnit": 1249.78128827455,
+     "to": 1875.0,
+     "toPerUnit": 1874.671932411825,
+     "currency": "USD",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Month",
+     "gross": false
+    },
+    {
+     "from": 1250.0,
+     "fromPerUnit": 1249.78128827455,
+     "to": 1875.0,
+     "toPerUnit": 1874.671932411825,
+     "currency": "USD",
+     "currencySource": "conversion",
+     "type": "mandate_contract",
+     "unit": "Month",
+     "gross": true
+    },
+    {
+     "from": 1135.0,
+     "fromPerUnit": 1135.12531783509,
+     "to": 1703.0,
+     "toPerUnit": 1702.687976752635,
+     "currency": "EUR",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Month",
+     "gross": false
+    },
+    {
+     "from": 1135.0,
+     "fromPerUnit": 1135.12531783509,
+     "to": 1703.0,
+     "toPerUnit": 1702.687976752635,
+     "currency": "EUR",
+     "currencySource": "conversion",
+     "type": "mandate_contract",
+     "unit": "Month",
+     "gross": true
+    },
+    {
+     "from": 1050.0,
+     "fromPerUnit": 1050.26571722646,
+     "to": 1575.0,
+     "toPerUnit": 1575.39857583969,
+     "currency": "CHF",
+     "currencySource": "conversion",
+     "type": "mandate_contract",
+     "unit": "Month",
+     "gross": true
+    },
+    {
+     "from": 1050.0,
+     "fromPerUnit": 1050.26571722646,
+     "to": 1575.0,
+     "toPerUnit": 1575.39857583969,
+     "currency": "CHF",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Month",
+     "gross": false
+    },
+    {
+     "from": 948.0,
+     "fromPerUnit": 947.543966040025,
+     "to": 1421.0,
+     "toPerUnit": 1421.3159490600376,
+     "currency": "GBP",
+     "currencySource": "conversion",
+     "type": "mandate_contract",
+     "unit": "Month",
+     "gross": true
+    },
+    {
+     "from": 948.0,
+     "fromPerUnit": 947.543966040025,
+     "to": 1421.0,
+     "toPerUnit": 1421.3159490600376,
+     "currency": "GBP",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Month",
+     "gross": false
+    }
+   ],
+   "requiredSkills": [
+    {
+     "skillId": "5a5f6fbf-6c2f-4b6e-8f2f-c9a6e42422be",
+     "name": "Communication Skills",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "c9939b58-c942-47a2-bd26-be0161f08ada",
+     "name": "multitasking",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "9348ceb6-47aa-4bb1-af02-168dcf4c01c0",
+     "name": "organization skills",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "b2ef41c5-2863-4c9a-89ac-257627198e66",
+     "name": "proactivity",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "8f235435-d876-4e2b-97e6-e2d3b6cae7a9",
+     "name": "Ownership",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "42e80c5f-1828-4444-8617-45287a1a7993",
+     "name": "quick learning",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "88811a91-e1a6-4466-8a87-b8bb27519125",
+     "name": "Interest in sales & marketing",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "eede36bd-3705-4a0b-95d4-54c70feb6e3f",
+     "name": "AI",
+     "level": 1,
+     "group": null
+    }
+   ],
+   "niceToHaveSkills": [
+    {
+     "skillId": "9e7b13b7-9982-497e-b818-a6ffba36f940",
+     "name": "B2B marketing",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "0d68abc1-0ab6-4e67-97f2-0c6c93cce03d",
+     "name": "sales support",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "21990849-10ab-4943-ae22-0b7bb5929f9f",
+     "name": "event organization",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "dc5becaa-34c2-4e60-9cc5-b7db2e3af8ba",
+     "name": "Assistant / office support",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "8d066798-347a-48f9-84ba-24e32effac47",
+     "name": "LinkedIn",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "2e16ca81-12dc-4d73-8b3f-824d2144d6e3",
+     "name": "social media",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "f5b0b9e2-8f70-4726-869f-feca5eecbfcd",
+     "name": "Copywriting (English)",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "477c46a8-e072-4aeb-ac50-500c11a19370",
+     "name": "Canva",
+     "level": 1,
+     "group": null
+    }
+   ],
+   "languages": [
+    {
+     "code": "pl",
+     "level": "C2"
+    },
+    {
+     "code": "en",
+     "level": "B2"
+    }
+   ],
+   "isPromoted": false,
+   "isSuperOffer": false,
+   "applyMethod": "form",
+   "applyUrl": null,
+   "lastPublishedAt": "2026-11-05T10:38:36.019821Z",
+   "expiredAt": "2027-02-03T22:59:59.999999Z",
+   "companyProfileSlug": null,
+   "hybridWorkSchedule": null
+  },
+  {
+   "guid": "7d979aa8-9244-40f2-a94e-9bf40a6c40ec",
+   "slug": "youriteams-financial-services-consulting-lead-warszawa-finanse-kontroling",
+   "title": "Financial Services Consulting Lead",
+   "workplaceType": "remote",
+   "workingTime": "full_time",
+   "experienceLevel": "manager",
+   "category": {
+    "key": "finanse-kontroling",
+    "parentKey": "finanse"
+   },
+   "city": "Warszawa",
+   "street": "Nowy Świat",
+   "latitude": 52.233993,
+   "longitude": 21.0190775,
+   "isRemoteInterview": false,
+   "companyName": "YourITeams",
+   "companyLogoThumbUrl": "https://imgproxy.justjoinit.tech/wraufC8Bbjnf9O3v5-_CA1gnlclzEO57CC0emF3vcBc/h:200/w:200/plain/https://s3.eu-west-1.amazonaws.com/images.justjoin.it/organization-units/c9cb52ebb3154f8695e145f7cf0d03a2/logos/1791987542_01a13ac7ea717b3aa7fcb940565ed2db.png",
+   "publishedAt": "2026-11-20T10:28:28.4004572Z",
+   "isOpenToHireUkrainians": false,
+   "locations": [
+    {
+     "city": "Warszawa",
+     "street": "Nowy Świat",
+     "latitude": 52.233993,
+     "longitude": 21.0190775,
+     "slug": "youriteams-financial-services-consulting-lead-warszawa-finanse-kontroling"
+    }
+   ],
+   "employmentTypes": [
+    {
+     "from": 25200.0,
+     "fromPerUnit": 150.0,
+     "to": 30240.0,
+     "toPerUnit": 180.0,
+     "currency": "PLN",
+     "currencySource": "original",
+     "type": "b2b",
+     "unit": "Hour",
+     "gross": false
+    },
+    {
+     "from": 6272.0,
+     "fromPerUnit": 37.3357228195938,
+     "to": 7527.0,
+     "toPerUnit": 44.80286738351256,
+     "currency": "USD",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Hour",
+     "gross": false
+    },
+    {
+     "from": 5706.0,
+     "fromPerUnit": 33.96354579418095,
+     "to": 6847.0,
+     "toPerUnit": 40.75625495301714,
+     "currency": "EUR",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Hour",
+     "gross": false
+    },
+    {
+     "from": 5285.0,
+     "fromPerUnit": 31.45709252579475,
+     "to": 6342.0,
+     "toPerUnit": 37.7485110309537,
+     "currency": "CHF",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Hour",
+     "gross": false
+    },
+    {
+     "from": 4771.0,
+     "fromPerUnit": 28.4004847016055,
+     "to": 5726.0,
+     "toPerUnit": 34.0805816419266,
+     "currency": "GBP",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Hour",
+     "gross": false
+    }
+   ],
+   "requiredSkills": [
+    {
+     "skillId": "4eb96c76-9303-4fa9-9938-3dcb49121b22",
+     "name": "finanse",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "8dc47a39-2071-492f-b79b-9bd9e51d59d3",
+     "name": "analiza finansowa",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "eede36bd-3705-4a0b-95d4-54c70feb6e3f",
+     "name": "AI",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "9f64da2c-7363-4b1c-9a86-3945141a2023",
+     "name": "business analysis",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "5f80d24a-1b32-4f4f-b44f-3422cb8f5dd1",
+     "name": "Workshop facilitation",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "7139f8d9-3c3d-4e86-bf65-349f1dba0f3b",
+     "name": "requirements analysis",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "01fb7331-09a9-49c4-9d9b-ae1b1548dec1",
+     "name": "business case development",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "90898a55-5f1d-48e8-a678-69283f11ce7b",
+     "name": "banking",
+     "level": 1,
+     "group": null
+    }
+   ],
+   "niceToHaveSkills": [],
+   "languages": [
+    {
+     "code": "pl",
+     "level": "C1"
+    },
+    {
+     "code": "en",
+     "level": "C1"
+    }
+   ],
+   "isPromoted": false,
+   "isSuperOffer": false,
+   "applyMethod": "external",
+   "applyUrl": "https://youriteams.traffit.com/public/an/e3163488dbc3901a7b71caa377e96ac939696370",
+   "lastPublishedAt": "2026-11-20T10:28:28.4004572Z",
+   "expiredAt": "2026-12-23T22:59:59.999Z",
+   "companyProfileSlug": null,
+   "hybridWorkSchedule": null
+  },
+  {
+   "guid": "eced46bf-6cf7-401b-8be7-139fea0c7a57",
+   "slug": "deviniti-transformation-lead-wroclaw-pm",
+   "title": "Transformation Lead",
+   "workplaceType": "remote",
+   "workingTime": "b2b_contract",
+   "experienceLevel": "senior",
+   "category": {
+    "key": "pm",
+    "parentKey": null
+   },
+   "city": "Wrocław",
+   "street": "Sudecka 153",
+   "latitude": 51.07957589999999,
+   "longitude": 17.0149499,
+   "isRemoteInterview": false,
+   "companyName": "Deviniti",
+   "companyLogoThumbUrl": "https://imgproxy.justjoinit.tech/Qw3ikiuweQXI4T_4a6ufi2JSunt9kHL1vJeBLDv6I4E/h:200/w:200/plain/https://public.justjoin.it/companies/logos/original/009ca95c1f346b3ee03aab856f771ef3986e8ee8.png",
+   "publishedAt": "2026-11-20T10:25:01.416101Z",
+   "isOpenToHireUkrainians": false,
+   "locations": [
+    {
+     "city": "Wrocław",
+     "street": "Sudecka 153",
+     "latitude": 51.07957589999999,
+     "longitude": 17.0149499,
+     "slug": "deviniti-transformation-lead-wroclaw-pm"
+    }
+   ],
+   "employmentTypes": [
+    {
+     "from": 30000.0,
+     "fromPerUnit": 30000.0,
+     "to": 33600.0,
+     "toPerUnit": 33600.0,
+     "currency": "PLN",
+     "currencySource": "original",
+     "type": "b2b",
+     "unit": "Month",
+     "gross": false
+    },
+    {
+     "from": 7499.0,
+     "fromPerUnit": 7498.6877296473,
+     "to": 8399.0,
+     "toPerUnit": 8398.530257204977,
+     "currency": "USD",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Month",
+     "gross": false
+    },
+    {
+     "from": 6811.0,
+     "fromPerUnit": 6810.75190701054,
+     "to": 7628.0,
+     "toPerUnit": 7628.042135851805,
+     "currency": "EUR",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Month",
+     "gross": false
+    },
+    {
+     "from": 6302.0,
+     "fromPerUnit": 6301.59430335876,
+     "to": 7058.0,
+     "toPerUnit": 7057.785619761811,
+     "currency": "CHF",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Month",
+     "gross": false
+    },
+    {
+     "from": 5685.0,
+     "fromPerUnit": 5685.26379624015,
+     "to": 6367.0,
+     "toPerUnit": 6367.495451788968,
+     "currency": "GBP",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Month",
+     "gross": false
+    }
+   ],
+   "requiredSkills": [
+    {
+     "skillId": "08fa865f-7d78-46f8-a2f4-b5b1e20c9bba",
+     "name": "transformation",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "7083c6ae-99cc-4aa5-b971-06435fb7cb01",
+     "name": "zarządzanie projektami",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "6123e0ce-e9b0-4ff8-8e39-01ac23ed6be4",
+     "name": "zarządzanie zespołem",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "01fe3d37-a5b3-45f7-888a-091aea807a8f",
+     "name": "branża IT",
+     "level": 1,
+     "group": null
+    }
+   ],
+   "niceToHaveSkills": [
+    {
+     "skillId": "528bc668-72a9-4f5f-8587-a4f3d24162a4",
+     "name": "PMP",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "82c2014a-e1c0-43ea-9bb6-0453c36504b4",
+     "name": "Prince2",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "a433af9c-89d4-4f2e-88ca-3cd3d15ff751",
+     "name": "ITIL",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "6c4eb475-9ed9-4212-a74f-794cefc57870",
+     "name": "MSP",
+     "level": 1,
+     "group": null
+    }
+   ],
+   "languages": [
+    {
+     "code": "en",
+     "level": "C1"
+    },
+    {
+     "code": "pl",
+     "level": "C2"
+    }
+   ],
+   "isPromoted": false,
+   "isSuperOffer": false,
+   "applyMethod": "external",
+   "applyUrl": "https://deviniti.traffit.com/public/form/a/368bbb444035264bef02b4bb1d12e258734c703542773d3d",
+   "lastPublishedAt": "2026-11-12T10:22:11.797971Z",
+   "expiredAt": "2026-12-12T10:22:11.797971Z",
+   "companyProfileSlug": "deviniti-3",
+   "hybridWorkSchedule": null
+  },
+  {
+   "guid": "11e91678-f28b-47dc-9f50-10831bfdad96",
+   "slug": "xebia-gcp-analytics-engineer-wroclaw-bi-data",
+   "title": "GCP Analytics Engineer",
+   "workplaceType": "remote",
+   "workingTime": "b2b_contract",
+   "experienceLevel": "senior",
+   "category": {
+    "key": "bi-data",
+    "parentKey": null
+   },
+   "city": "Wrocław",
+   "street": "Sucha 3",
+   "latitude": 51.09733689999999,
+   "longitude": 17.0343223,
+   "isRemoteInterview": false,
+   "companyName": "Xebia",
+   "companyLogoThumbUrl": "https://imgproxy.justjoinit.tech/B9WiDyrR8sOcvRSQZDUdZ_8fp69vsSonGtFBLVtRqz4/h:200/w:200/plain/https://public.rocketjobs.pl/companies/logos/original/c6b9bb761dab322d88b1ceab21728320d5ebf93a.png",
+   "publishedAt": "2026-11-20T09:55:12.459116Z",
+   "isOpenToHireUkrainians": false,
+   "locations": [
+    {
+     "city": "Wrocław",
+     "street": "Sucha 3",
+     "latitude": 51.09733689999999,
+     "longitude": 17.0343223,
+     "slug": "xebia-gcp-analytics-engineer-wroclaw-bi-data"
+    }
+   ],
+   "employmentTypes": [
+    {
+     "from": 20160.0,
+     "fromPerUnit": 120.0,
+     "to": 30240.0,
+     "toPerUnit": 180.0,
+     "currency": "PLN",
+     "currencySource": "original",
+     "type": "b2b",
+     "unit": "Hour",
+     "gross": false
+    },
+    {
+     "from": 5100.0,
+     "fromPerUnit": 30.35976319384704,
+     "to": 7651.0,
+     "toPerUnit": 45.53964479077056,
+     "currency": "USD",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Hour",
+     "gross": false
+    },
+    {
+     "from": 4558.0,
+     "fromPerUnit": 27.12906653403564,
+     "to": 6837.0,
+     "toPerUnit": 40.69359980105346,
+     "currency": "EUR",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Hour",
+     "gross": false
+    },
+    {
+     "from": 4172.0,
+     "fromPerUnit": 24.83238142537872,
+     "to": 6258.0,
+     "toPerUnit": 37.24857213806808,
+     "currency": "CHF",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Hour",
+     "gross": false
+    },
+    {
+     "from": 3801.0,
+     "fromPerUnit": 22.625714124102,
+     "to": 5702.0,
+     "toPerUnit": 33.938571186153,
+     "currency": "GBP",
+     "currencySource": "conversion",
+     "type": "b2b",
+     "unit": "Hour",
+     "gross": false
+    }
+   ],
+   "requiredSkills": [
+    {
+     "skillId": "bdc5ef15-56c1-4576-8295-afb66917edbb",
+     "name": "DBT",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "239d43c5-e61c-48ec-9a40-5f2b2c64fac2",
+     "name": "SQL",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "e2a7e422-0887-45e8-aee8-a1c927f8e369",
+     "name": "BigQuery",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "f58e1af8-e08f-4413-8a53-d484c8602bd5",
+     "name": "Docker",
+     "level": 1,
+     "group": null
+    }
+   ],
+   "niceToHaveSkills": [
+    {
+     "skillId": "d75c7b09-a61b-4dba-b302-2b9e226bd908",
+     "name": "Apache Airflow",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "f5f88be9-deab-4cb9-8c04-ce6773567ec6",
+     "name": "Google Cloud Storage",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "e0ee8573-e204-4772-b150-5baad17197ec",
+     "name": "Kubernetes",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "709bf9dc-0ea0-416a-b7bb-67c98d0ba2eb",
+     "name": "Data Engineering",
+     "level": 1,
+     "group": null
+    }
+   ],
+   "languages": [],
+   "isPromoted": false,
+   "isSuperOffer": false,
+   "applyMethod": "external",
+   "applyUrl": "https://grnh.se/ahy9hjcb4us",
+   "lastPublishedAt": "2026-10-21T09:52:58.974994Z",
+   "expiredAt": "2027-01-19T10:42:29.081Z",
+   "companyProfileSlug": null,
+   "hybridWorkSchedule": null
+  },
+  {
+   "guid": "92db6913-cbe9-4511-8160-c5e14562cfec",
+   "slug": "antal-sp-z-o-o--sap-payroll-specialist-with-german-remote-wroclaw-hr-payroll",
+   "title": "SAP Payroll Specialist with German | Remote",
+   "workplaceType": "remote",
+   "workingTime": "full_time",
+   "experienceLevel": "senior",
+   "category": {
+    "key": "hr-payroll",
+    "parentKey": "hr"
+   },
+   "city": "Wrocław",
+   "street": "Antal",
+   "latitude": 51.101742,
+   "longitude": 17.05987,
+   "isRemoteInterview": false,
+   "companyName": "Antal Sp. z o.o.",
+   "companyLogoThumbUrl": "https://imgproxy.justjoinit.tech/wdjK-LI-nqHFgMoOvY8u5Yrfq1iOOPFAsz53Lp0vh8M/h:200/w:200/plain/https://s3.eu-west-1.amazonaws.com/images.justjoin.it/organization-units/1a3f1e55768a4e489a5b95e2abbae51c/logos/1787043416_01a0141688a6742fa60e8fb9f887bc62.png",
+   "publishedAt": "2026-11-20T09:55:12.4493008Z",
+   "isOpenToHireUkrainians": false,
+   "locations": [
+    {
+     "city": "Wrocław",
+     "street": "Antal",
+     "latitude": 51.101742,
+     "longitude": 17.05987,
+     "slug": "antal-sp-z-o-o--sap-payroll-specialist-with-german-remote-wroclaw-hr-payroll"
+    }
+   ],
+   "employmentTypes": [
+    {
+     "from": null,
+     "fromPerUnit": null,
+     "to": null,
+     "toPerUnit": null,
+     "currency": "EUR",
+     "currencySource": "conversion",
+     "type": "permanent",
+     "unit": "month",
+     "gross": true
+    },
+    {
+     "from": null,
+     "fromPerUnit": null,
+     "to": null,
+     "toPerUnit": null,
+     "currency": "GBP",
+     "currencySource": "conversion",
+     "type": "permanent",
+     "unit": "month",
+     "gross": true
+    },
+    {
+     "from": null,
+     "fromPerUnit": null,
+     "to": null,
+     "toPerUnit": null,
+     "currency": "USD",
+     "currencySource": "conversion",
+     "type": "permanent",
+     "unit": "month",
+     "gross": true
+    },
+    {
+     "from": null,
+     "fromPerUnit": null,
+     "to": null,
+     "toPerUnit": null,
+     "currency": "CHF",
+     "currencySource": "conversion",
+     "type": "permanent",
+     "unit": "month",
+     "gross": true
+    },
+    {
+     "from": null,
+     "fromPerUnit": null,
+     "to": null,
+     "toPerUnit": null,
+     "currency": "PLN",
+     "currencySource": "original",
+     "type": "permanent",
+     "unit": "month",
+     "gross": true
+    }
+   ],
+   "requiredSkills": [
+    {
+     "skillId": "b374665f-8b1a-4a9a-8d18-c43e582b2a86",
+     "name": "SAP",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "6a3d9b9b-aa65-4d3c-8edd-5a6b5ab56f24",
+     "name": "Płace",
+     "level": 1,
+     "group": null
+    },
+    {
+     "skillId": "7b606db0-4e7c-4182-8362-2c40589da1fb",
+     "name": "SAP PY",
+     "level": 1,
+     "group": null
+    }
+   ],
+   "niceToHaveSkills": [],
+   "languages": [
+    {
+     "code": "de",
+     "level": "B1"
+    }
+   ],
+   "isPromoted": false,
+   "isSuperOffer": false,
+   "applyMethod": "external",
+   "applyUrl": "https://antalpl.traffit.com/public/form/a/422137a7293958dc432aa0b502a143ba643579637a314d3d?source=rocketjobs.pl",
+   "lastPublishedAt": "2026-11-05T09:55:07.624529Z",
+   "expiredAt": "2026-12-31T22:59:59.999Z",
+   "companyProfileSlug": null,
+   "hybridWorkSchedule": null
+  }
+ ],
+ "meta": {
+  "from": 0,
+  "totalItems": 1299,
+  "prev": {
+   "cursor": null,
+   "itemsCount": 100
+  },
+  "next": {
+   "cursor": 100,
+   "itemsCount": 100
+  }
+ }
+}

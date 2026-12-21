@@ -1,0 +1,28 @@
+name: New job board
+description: Suggest a job board Pracomat should watch
+labels: ["job board", "enhancement"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Job board address
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: market
+    attributes:
+      label: Countries and kinds of jobs it covers
+    validations:
+      required: true
+  - type: textarea
+    id: access
+    attributes:
+      label: How offers can be read
+      description: A public API, an RSS feed, a sitemap or only HTML pages? Does its terms of use allow automated reading?
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Help
+      options:
+        - label: I can write the module for this job board (`czujka/zrodla/`)

@@ -1,0 +1,63 @@
+# Repozytorium trzyma tylko kod. Wszystko inne jest domyślnie poza gitem,
+# żeby dane osobowe (CV, teczki, rozmowy, rekruterzy) nie trafiły na GitHub.
+# Nowy katalog z kodem dopisujesz niżej jako wyjątek „!”.
+/*
+
+!/.gitignore
+!/README.md
+!/README.pl.md
+!/LICENSE
+!/CONTRIBUTING.md
+!/CODE_OF_CONDUCT.md
+!/SECURITY.md
+!/CHANGELOG.md
+!/README-instalacja.md
+!/LEARNED.md
+!/CLAUDE.md
+!/AGENTS.md
+!/.claude-plugin/
+# .claude/: do gita idzie tylko .claude/skills/ (dowiązania do skilli z skills/)
+!/.claude/
+/.claude/*
+!/.claude/skills/
+!/skills/
+!/commands/
+!/bin/
+!/vps/
+!/rozszerzenie/
+!/tests/
+!/docs/
+!/automat/
+!/czujka/
+!/odsiew/
+!/potok/
+# wejście wspólnych procesów GitHuba (testy, wydanie) i polecenia testów
+!/.github/
+# config/: do gita idzie tylko config/przyklad/ (wzory bez danych)
+!/config/
+/config/*
+!/config/przyklad/
+
+# dane/: do gita idzie tylko dane/przyklad/ (zmyślony kandydat jako szablon bazy faktów)
+!/dane/
+
+/dane/*
+!/dane/przyklad/
+
+# lokalna historia domknięć raportu ofert (dane osobowe); w repozytorium tylko wzór domkniete.przyklad.json
+/skills/raport-ofert/domkniete.json
+
+# śmieci i kopie zapasowe w dopuszczonych katalogach
+__pycache__/
+.ruff_cache/
+*.pyc
+.DS_Store
+*.bak
+*.bak-*
+*.bak.*
+
+# kopie przepływów n8n i strażnika z kluczami w środku
+/vps/backup-*.json
+/vps/straznik-backup-*.json
+!/requirements.txt
+!/requirements-dev.txt

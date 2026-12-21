@@ -1,0 +1,784 @@
+# Domyślne listy słów i progi odsiewu oraz alarmu AI (wczytywane przez odsiew/wzorce.py i odsiew/ustawienia.py).
+# Składnia słów i fraz (bez wielkości liter, bez wyrażeń regularnych):
+# - bez gwiazdek: całe słowo lub fraza (np. "AI", "lub zdaln*"),
+# - gwiazdka * na początku lub końcu frazy: znosi granicę słowa bez wydłużania dopasowania (np. "*geo", "*praca stacjonarna*"),
+# - podwójna gwiazdka ** na końcu frazy: dopisuje końcówkę słowa do dopasowanego cytatu (np. "*tryb pracy: praca hybrydow**"),
+# - gwiazdka * w środku frazy: dowolna końcówka tego słowa (np. "sztuczn* inteligencj*", "*zdaln* /"),
+# - znak # oznacza dowolną liczbę całkowitą (np. "*# dni z biura*" — odstęp po # jest wymagany),
+# - trzy kropki ... oznaczają fragment w tym samym zdaniu do 45 znaków (np. "*office-based work ... # days*"),
+# - dwie kropki .. oznaczają krótki fragment w tym samym zdaniu do 25 znaków (np. "*at least # days a week ..").
+
+[wzorce]
+blokada_3b = [
+  "*tryb*",
+  "*zdaln*",
+  "*hybryd*",
+  "*geo",
+  "*lokaliz*",
+  "*strefa czasow*",
+]
+
+tryb_pracy = [
+  "*remote*",
+  "*zdaln*",
+  "*hybryd*",
+  "*hybrid*",
+  "*on-site*",
+  "*on site*",
+  "*onsite*",
+  "*stacjonarn*",
+  "*w biurze*",
+  "*in-office*",
+  "*in office*",
+  "*home office*",
+  "*homeoffice*",
+  "*praca z domu*",
+  "*relocat*",
+  "*siedzib*",
+]
+
+geo = [
+  "*worldwide*",
+  "*anywhere*",
+  "*EMEA*",
+  "*Europe*",
+  "*European*",
+  "*Poland*",
+  "*Polsk*",
+  "*time zone*",
+  "*timezone*",
+  "*strefa czasow*",
+  "*eligible to work*",
+  "*work authorization*",
+  "*residing*",
+  "*based in*",
+  "*contractor*",
+  "*visa*",
+  "*sponsorship*",
+]
+
+formula_pracuj_nie = [
+  "*praca w pełni zdalna: nie*",
+  "*praca w pelni zdalna: nie*",
+]
+
+zdalna_nie = [
+  "work in office", "work in the office", "work in our office",
+  "work from office", "work from the office", "work from our office",
+  "# days/week in office", "# days/week in the office", "# days/week at HQ",
+  "not a fully remote role", "non-fully remote role", "no fully remote work",
+  "nie jest praca w pełni zdalna", "not remote", "no remote", "non-remote", "remote work is not available",
+  "office attendance required", "attendance in the office is required", "wymagana obecność w biurze",
+  "no working remotely", "remote is not supported", "remote work is not possible", "zdalność niemożliwa",
+  "praca zdalna jest niedostępna", "non remote position", "remote not possible", "brak pracy zdalnej", "bez pracy zdalnej",
+  # Polskie formuły liczby dni z biura / w biurze (wymagany odstęp po liczbie)
+  "*# dni z biura*",
+  "*# dni w biurze*",
+  "*# dni w tygodniu w siedzibie*",
+  "*praca w biurze*", "*prac* w biurze*", "*work in the office*", "*work from the office*",
+  "*# dni pracy z biura*",
+  "*# dni pracy w biurze*",
+  "*jeden dni z biura*",
+  "*jeden dni w biurze*",
+  "*jeden dni pracy z biura*",
+  "*jeden dni pracy w biurze*",
+  "*dwa dni z biura*",
+  "*dwa dni w biurze*",
+  "*dwa dni pracy z biura*",
+  "*dwa dni pracy w biurze*",
+  "*trzy dni z biura*",
+  "*trzy dni w biurze*",
+  "*trzy dni pracy z biura*",
+  "*trzy dni pracy w biurze*",
+  "*cztery dni z biura*",
+  "*cztery dni w biurze*",
+  "*cztery dni pracy z biura*",
+  "*cztery dni pracy w biurze*",
+  "*pięć dni z biura*",
+  "*pięć dni w biurze*",
+  "*pięć dni pracy z biura*",
+  "*pięć dni pracy w biurze*",
+  # Metadane pracuj.pl (końcówka ** zachowuje pełne słowo hybrydowa/hybrydowy w cytacie)
+  "*tryb pracy: praca stacjonarna, praca hybrydow**",
+  "*tryb pracy: praca stacjonarna, hybrydow**",
+  "*tryb pracy: praca hybrydow**",
+  "*tryb pracy: hybrydow**",
+  # Angielskie formuły dni w biurze (days/day w jawnych parach)
+  "*# days a week from the office*",
+  "*# days a week from our office*",
+  "*# days a week from office*",
+  "*# days a week in the office*",
+  "*# days a week in our office*",
+  "*# days a week in office*",
+  "*# days a week at the office*",
+  "*# days a week at our office*",
+  "*# days a week at office*",
+  "*# days per week from the office*",
+  "*# days per week from our office*",
+  "*# days per week from office*",
+  "*# days per week in the office*",
+  "*# days per week in our office*",
+  "*# days per week in office*",
+  "*# days per week at the office*",
+  "*# days per week at our office*",
+  "*# days per week at office*",
+  "*# days a month from the office*",
+  "*# days a month from our office*",
+  "*# days a month from office*",
+  "*# days a month in the office*",
+  "*# days a month in our office*",
+  "*# days a month in office*",
+  "*# days a month at the office*",
+  "*# days a month at our office*",
+  "*# days a month at office*",
+  "*# days per month from the office*",
+  "*# days per month from our office*",
+  "*# days per month from office*",
+  "*# days per month in the office*",
+  "*# days per month in our office*",
+  "*# days per month in office*",
+  "*# days per month at the office*",
+  "*# days per month at our office*",
+  "*# days per month at office*",
+  "*# day a week from the office*",
+  "*# day a week from our office*",
+  "*# day a week from office*",
+  "*# day a week in the office*",
+  "*# day a week in our office*",
+  "*# day a week in office*",
+  "*# day a week at the office*",
+  "*# day a week at our office*",
+  "*# day a week at office*",
+  "*# day per week from the office*",
+  "*# day per week from our office*",
+  "*# day per week from office*",
+  "*# day per week in the office*",
+  "*# day per week in our office*",
+  "*# day per week in office*",
+  "*# day per week at the office*",
+  "*# day per week at our office*",
+  "*# day per week at office*",
+  "*# day a month from the office*",
+  "*# day a month from our office*",
+  "*# day a month from office*",
+  "*# day a month in the office*",
+  "*# day a month in our office*",
+  "*# day a month in office*",
+  "*# day a month at the office*",
+  "*# day a month at our office*",
+  "*# day a month at office*",
+  "*# day per month from the office*",
+  "*# day per month from our office*",
+  "*# day per month from office*",
+  "*# day per month in the office*",
+  "*# day per month in our office*",
+  "*# day per month in office*",
+  "*# day per month at the office*",
+  "*# day per month at our office*",
+  "*# day per month at office*",
+  "*# days of onsite work a week*",
+  "*# days of onsite work per week*",
+  "*# days of onsite a week*",
+  "*# days of onsite per week*",
+  "*# days of on-site work a week*",
+  "*# days of on-site work per week*",
+  "*# days of on-site a week*",
+  "*# days of on-site per week*",
+  "*# days of in-office work a week*",
+  "*# days of in-office work per week*",
+  "*# days of in-office a week*",
+  "*# days of in-office per week*",
+  "*# days of in office work a week*",
+  "*# days of in office work per week*",
+  "*# days of in office a week*",
+  "*# days of in office per week*",
+  "*# days onsite work a week*",
+  "*# days onsite work per week*",
+  "*# days onsite a week*",
+  "*# days onsite per week*",
+  "*# days on-site work a week*",
+  "*# days on-site work per week*",
+  "*# days on-site a week*",
+  "*# days on-site per week*",
+  "*# days in-office work a week*",
+  "*# days in-office work per week*",
+  "*# days in-office a week*",
+  "*# days in-office per week*",
+  "*# days in office work a week*",
+  "*# days in office work per week*",
+  "*# days in office a week*",
+  "*# days in office per week*",
+  "*# day of onsite work a week*",
+  "*# day of onsite work per week*",
+  "*# day of onsite a week*",
+  "*# day of onsite per week*",
+  "*# day of on-site work a week*",
+  "*# day of on-site work per week*",
+  "*# day of on-site a week*",
+  "*# day of on-site per week*",
+  "*# day of in-office work a week*",
+  "*# day of in-office work per week*",
+  "*# day of in-office a week*",
+  "*# day of in-office per week*",
+  "*# day of in office work a week*",
+  "*# day of in office work per week*",
+  "*# day of in office a week*",
+  "*# day of in office per week*",
+  "*# day onsite work a week*",
+  "*# day onsite work per week*",
+  "*# day onsite a week*",
+  "*# day onsite per week*",
+  "*# day on-site work a week*",
+  "*# day on-site work per week*",
+  "*# day on-site a week*",
+  "*# day on-site per week*",
+  "*# day in-office work a week*",
+  "*# day in-office work per week*",
+  "*# day in-office a week*",
+  "*# day in-office per week*",
+  "*# day in office work a week*",
+  "*# day in office work per week*",
+  "*# day in office a week*",
+  "*# day in office per week*",
+  "*from the office # days a week*",
+  "*from the office # days per week*",
+  "*from the office # days a month*",
+  "*from the office # days per month*",
+  "*from the office # day a week*",
+  "*from the office # day per week*",
+  "*from the office # day a month*",
+  "*from the office # day per month*",
+  "*from our office # days a week*",
+  "*from our office # days per week*",
+  "*from our office # days a month*",
+  "*from our office # days per month*",
+  "*from our office # day a week*",
+  "*from our office # day per week*",
+  "*from our office # day a month*",
+  "*from our office # day per month*",
+  "*from office # days a week*",
+  "*from office # days per week*",
+  "*from office # days a month*",
+  "*from office # days per month*",
+  "*from office # day a week*",
+  "*from office # day per week*",
+  "*from office # day a month*",
+  "*from office # day per month*",
+  "*in the office # days a week*",
+  "*in the office # days per week*",
+  "*in the office # days a month*",
+  "*in the office # days per month*",
+  "*in the office # day a week*",
+  "*in the office # day per week*",
+  "*in the office # day a month*",
+  "*in the office # day per month*",
+  "*in our office # days a week*",
+  "*in our office # days per week*",
+  "*in our office # days a month*",
+  "*in our office # days per month*",
+  "*in our office # day a week*",
+  "*in our office # day per week*",
+  "*in our office # day a month*",
+  "*in our office # day per month*",
+  "*in office # days a week*",
+  "*in office # days per week*",
+  "*in office # days a month*",
+  "*in office # days per month*",
+  "*in office # day a week*",
+  "*in office # day per week*",
+  "*in office # day a month*",
+  "*in office # day per month*",
+  "*# days in office*",
+  "*# day in office*",
+  # Minimalna liczba dni w biurze (ogon .. zachowuje zasięg 25 znaków w tym samym zdaniu)
+  "*min. # days in the office ..",
+  "*min. # days in office ..",
+  "*min. # days a week ..",
+  "*min. # days per week ..",
+  "*min. # days a month ..",
+  "*min. # days per month ..",
+  "*min. # days in week ..",
+  "*min. # days in the week ..",
+  "*min. # days in month ..",
+  "*min. # days in the month ..",
+  "*min. # day in the office ..",
+  "*min. # day in office ..",
+  "*min. # day a week ..",
+  "*min. # day per week ..",
+  "*min. # day a month ..",
+  "*min. # day per month ..",
+  "*min. # day in week ..",
+  "*min. # day in the week ..",
+  "*min. # day in month ..",
+  "*min. # day in the month ..",
+  "*min # days in the office ..",
+  "*min # days in office ..",
+  "*min # days a week ..",
+  "*min # days per week ..",
+  "*min # days a month ..",
+  "*min # days per month ..",
+  "*min # days in week ..",
+  "*min # days in the week ..",
+  "*min # days in month ..",
+  "*min # days in the month ..",
+  "*min # day in the office ..",
+  "*min # day in office ..",
+  "*min # day a week ..",
+  "*min # day per week ..",
+  "*min # day a month ..",
+  "*min # day per month ..",
+  "*min # day in week ..",
+  "*min # day in the week ..",
+  "*min # day in month ..",
+  "*min # day in the month ..",
+  "*minimum # days in the office ..",
+  "*minimum # days in office ..",
+  "*minimum # days a week ..",
+  "*minimum # days per week ..",
+  "*minimum # days a month ..",
+  "*minimum # days per month ..",
+  "*minimum # days in week ..",
+  "*minimum # days in the week ..",
+  "*minimum # days in month ..",
+  "*minimum # days in the month ..",
+  "*minimum # day in the office ..",
+  "*minimum # day in office ..",
+  "*minimum # day a week ..",
+  "*minimum # day per week ..",
+  "*minimum # day a month ..",
+  "*minimum # day per month ..",
+  "*minimum # day in week ..",
+  "*minimum # day in the week ..",
+  "*minimum # day in month ..",
+  "*minimum # day in the month ..",
+  "*at least # days in the office ..",
+  "*at least # days in office ..",
+  "*at least # days a week ..",
+  "*at least # days per week ..",
+  "*at least # days a month ..",
+  "*at least # days per month ..",
+  "*at least # days in week ..",
+  "*at least # days in the week ..",
+  "*at least # days in month ..",
+  "*at least # days in the month ..",
+  "*at least # day in the office ..",
+  "*at least # day in office ..",
+  "*at least # day a week ..",
+  "*at least # day per week ..",
+  "*at least # day a month ..",
+  "*at least # day per month ..",
+  "*at least # day in week ..",
+  "*at least # day in the week ..",
+  "*at least # day in month ..",
+  "*at least # day in the month ..",
+  # Jawne wykluczenia zdalności (EN) i jawna praca stacjonarna (PL)
+  "*full-time onsite work*",
+  "*full-time on-site work*",
+  "*full time onsite work*",
+  "*full time on-site work*",
+  "*ability to work onsite ... no remote*",
+  "*no remote flexibility*",
+  "*no remote option*",
+  "*no remote work*",
+  "fully remote: no",
+  "*praca stacjonarna*",
+  "*office-based work ... # days*",
+  "*office-based work ... # day*",
+  "*officebased work ... # days*",
+  "*officebased work ... # day*",
+]
+
+obecnosc_symboliczna = [
+  "*1 day a month*",
+  "*1 day per month*",
+  "*1 days a month*",
+  "*1 days per month*",
+  "*2 days a month*",
+  "*2 days per month*",
+  "*2 day a month*",
+  "*2 day per month*",
+  "*1day a month*",
+  "*1day per month*",
+  "*1days a month*",
+  "*1days per month*",
+  "*2days a month*",
+  "*2days per month*",
+  "*2day a month*",
+  "*2day per month*",
+  "*1 dzień w miesi*",
+  "*1 dzień na miesi*",
+  "*1 dni w miesi*",
+  "*1 dni na miesi*",
+  "*2 dni w miesi*",
+  "*2 dni na miesi*",
+  "*2 dzień w miesi*",
+  "*2 dzień na miesi*",
+  "*1dzień w miesi*",
+  "*1dzień na miesi*",
+  "*1dni w miesi*",
+  "*1dni na miesi*",
+  "*2dni w miesi*",
+  "*2dni na miesi*",
+  "*2dzień w miesi*",
+  "*2dzień na miesi*",
+]
+
+zdalna_gdziekolwiek = [
+  "*fully remote*", "*fully-remote*", "*100% remote*", "*completely remote*", "*entirely remote*",
+  "*forma pracy: zdaln*",
+  "*100% zdaln*",
+  "*w pełni zdaln*",
+  "*w pelni zdaln*",
+]
+
+zdalna_gdziekolwiek_wyjatki = [
+  "*w pełni zdaln*: nie",
+  "*w pelni zdaln*: nie",
+]
+
+zdalna_tak = [
+  "work entirely remotely", "remote role", "remote position", "remote job", "remote work",
+  "*fully remote*",
+  "*fully-remote*",
+  "*fullyremote*",
+  "*100% remote*",
+  "*100%-remote*",
+  "*completely remote*",
+  "*completely-remote*",
+  "*completelyremote*",
+  "*entirely remote*",
+  "*entirely-remote*",
+  "*entirelyremote*",
+  "remote-first role",
+  "remote first role",
+  "*remote (in poland*",
+  "*this role is remote*",
+  "*this role is fully remote*",
+  "*this position is remote*",
+  "*this position is fully remote*",
+  "*this job is remote*",
+  "*this job is fully remote*",
+  "*role is remote*",
+  "*role is fully remote*",
+  "*position is remote*",
+  "*position is fully remote*",
+  "*job is remote*",
+  "*job is fully remote*",
+  "*open to remote*",
+  "*open to fully remote*",
+  "*hiring remotely*",
+  "*work from any*",
+  "*work from home*",
+  "*w pełni zdaln*",
+  "*w pelni zdaln*",
+  "*pełni zdaln*",
+  "*pelni zdaln*",
+  "*100% zdaln*",
+  "*całkowicie zdaln*",
+  "*calkowicie zdaln*",
+  "*współpracujemy zdaln*",
+  "*wspolpracujemy zdaln*",
+  "*praca w pełni zdalna: tak*",
+  "*praca w pelni zdalna: tak*",
+  "*tryb pracy: zdaln*",
+  "*tryb pracy: praca zdaln*",
+  "*model pracy: zdaln*",
+  "praca zdalna",
+  "*praca całkowicie zdalna z dowolnego*",
+  "*praca calkowicie zdalna z dowolnego*",
+  "*praca zdalna z dowolnego*",
+]
+
+# Adresy w ofercie (strona_firmy, adres_aplikowania): wartości z prototypu etapu 1 (adresy_www.py, pola_adresow.py).
+# Fragmenty domen portali i usług technicznych, których adresy nie są stroną firmy ani adresem aplikowania.
+adresy_portale = [
+  "linkedin.", "licdn.", "justjoin.", "rocketjobs.", "nofluffjobs.", "pracuj.pl", "remoterocketship.",
+  "workingnomads.", "jobicy.", "himalayas.", "remoteok.", "gstatic.", "googleapis.", "schema.org", "w3.org",
+]
+# Dostawcy poczty ogólnej: domena e-maila u nich nie jest domeną firmy (nazwa przed pierwszą kropką albo cała domena).
+adresy_poczta = [
+  "gmail", "googlemail", "wp", "o2", "onet", "interia", "op", "outlook", "hotmail", "live", "yahoo", "icloud",
+  "proton", "protonmail", "gazeta",
+]
+# Systemy rekrutacyjne i ścieżki aplikowania w adresie linku z opisu.
+adresy_ats = [
+  "*lever.co*", "*greenhouse.io*", "*ashbyhq.com*", "*workable.com*", "*smartrecruiters.com*", "*recruitee.com*",
+  "*teamtailor.com*", "*bamboohr.com*", "*personio.*", "*jobvite.com*", "*icims.com*", "*myworkdayjobs.com*",
+  "*erecruiter.pl*", "*traffit.com*", "*elevato*", "*peopleforce.io*", "*breezy.hr*", "*RecruitmentForm*", "*/apply",
+]
+# Słowa wokół linku w opisie, które opisują go jako adres aplikowania.
+adresy_link_aplikowania = ["*apply url*", "*applyurl*", "*aplikuj*"]
+# Słowa prośby o zgłoszenie obok e-maila w opisie (e-mail staje się adresem aplikowania).
+adresy_aplikuj = [
+  "apply", "application", "aplik*", "zgłosz*", "prześlij", "przesyła*", "wyślij", "wysyła*", "send", "submit", "CV",
+  "resume",
+]
+# Nazwy skrzynek rekrutacyjnych (część e-maila przed @); inne e-maile są pomijane jako nierekrutacyjne.
+adresy_mail_rekrutacja = [
+  "*rekrut*", "*recruit*", "*career*", "*kariera*", "*job", "*jobs", "*praca*", "*hr", "*talent*", "*hiring*",
+]
+# Szum w nazwie firmy pomijany przy sprawdzaniu, czy domena zawiera nazwę firmy.
+adresy_szum_firmy = [
+  "sp", "z", "o", "oo", "s.a", "sa", "ltd", "limited", "llc", "inc", "gmbh", "group", "grupa", "corporation",
+  "corp", "company", "polska", "poland",
+]
+
+koncowki_firm = [
+  "poland",
+  "polska",
+  "ltd",
+  "inc",
+  "gmbh",
+  "group",
+  "s.a.",
+  "sp. z o.o.",
+]
+
+firmy_blokowane = []
+
+# Dodatkowe frazy wspierają starsze konfiguracje i liczbę zapisaną słownie.
+sygnaly_biurowe = ["obecnosc*"]
+wzmianka_zdalnosci = []
+sygnaly_hybrydy = [
+  "praca hybrydow**", "tryb hybrydow**", "model hybrydow**", "model pracy: hybrydow**",
+  "tryb pracy: hybrydow**", "hybrid work", "hybrid role", "work mode: hybrid", "work model: hybrid",
+  "work arrangement: hybrid", "role is hybrid", "hybrid office schedule", "hybrid days", "hybridized schedule",
+]
+etykieta_zdalna = [
+  "work arrangement: home office work", "workplace type: home office work", "work arrangement: praca zdalna", "work arrangement: fully remote",
+  "model pracy: home office work", "forma pracy: home office work", "tryb pracy: home office work", "work model: home office work",
+  "workplace type: praca zdalna", "workplace type: fully remote", "work mode: home office work", "work type: home office work",
+  "model pracy: praca zdalna", "model pracy: fully remote", "forma pracy: praca zdalna", "forma pracy: fully remote",
+  "work arrangement: zdalnie", "praca w pełni zdalna: tak", "tryb pracy: praca zdalna", "tryb pracy: fully remote",
+  "work model: praca zdalna", "work model: fully remote", "work arrangement: zdalna", "work arrangement: zdalny",
+  "work arrangement: remote", "work mode: praca zdalna", "work mode: fully remote", "workplace type: zdalnie",
+  "work type: praca zdalna", "work type: fully remote", "workplace type: zdalna", "workplace type: zdalny",
+  "workplace type: remote", "model pracy: zdalnie", "forma pracy: zdalnie", "tryb pracy: zdalnie",
+  "model pracy: zdalna", "model pracy: zdalny", "model pracy: remote", "forma pracy: zdalna",
+  "forma pracy: zdalny", "forma pracy: remote", "work model: zdalnie", "tryb pracy: zdalna",
+  "tryb pracy: zdalny", "tryb pracy: remote", "work mode: zdalnie", "work model: zdalna",
+  "work model: zdalny", "work model: remote", "work type: zdalnie", "location: remotely",
+  "work mode: zdalna", "work mode: zdalny", "work mode: remote", "work type: zdalna",
+  "work type: zdalny", "work type: remote", "location: remote",
+]
+metadane_zdalne = ["remote", "zdalnie", "praca zdalna", "zdalna", "home office work"]
+
+etykieta_hybrydowa = [
+  "work arrangement: praca hybrydowa", "workplace type: praca hybrydowa", "work arrangement: hybrid work", "model pracy: praca hybrydowa",
+  "forma pracy: praca hybrydowa", "tryb pracy: praca hybrydowa", "work model: praca hybrydowa", "workplace type: hybrid work",
+  "work arrangement: hybrydowo", "work arrangement: hybrydowa", "work arrangement: hybrydowy", "work mode: praca hybrydowa",
+  "work type: praca hybrydowa", "workplace type: hybrydowo", "workplace type: hybrydowa", "workplace type: hybrydowy",
+  "model pracy: hybrid work", "forma pracy: hybrid work", "work arrangement: hybrid", "tryb pracy: hybrid work",
+  "work model: hybrid work", "model pracy: hybrydowo", "model pracy: hybrydowa", "model pracy: hybrydowy",
+  "forma pracy: hybrydowo", "forma pracy: hybrydowa", "forma pracy: hybrydowy", "work mode: hybrid work",
+  "workplace type: hybrid", "work type: hybrid work", "tryb pracy: hybrydowo", "tryb pracy: hybrydowa",
+  "tryb pracy: hybrydowy", "work model: hybrydowo", "work model: hybrydowa", "work model: hybrydowy",
+  "work mode: hybrydowo", "work mode: hybrydowa", "work mode: hybrydowy", "work type: hybrydowo",
+  "work type: hybrydowa", "work type: hybrydowy", "model pracy: hybrid", "forma pracy: hybrid",
+  "tryb pracy: hybrid", "work model: hybrid", "work mode: hybrid", "work type: hybrid",
+]
+etykieta_stacjonarna = [
+  "work arrangement: praca stacjonarna", "work arrangement: full office work", "workplace type: praca stacjonarna", "workplace type: full office work",
+  "model pracy: praca stacjonarna", "forma pracy: praca stacjonarna", "work arrangement: stacjonarnie", "tryb pracy: praca stacjonarna",
+  "model pracy: full office work", "forma pracy: full office work", "work model: praca stacjonarna", "work arrangement: stacjonarna",
+  "work arrangement: stacjonarny", "tryb pracy: full office work", "work mode: praca stacjonarna", "work model: full office work",
+  "workplace type: stacjonarnie", "work type: praca stacjonarna", "work mode: full office work", "workplace type: stacjonarna",
+  "workplace type: stacjonarny", "work type: full office work", "model pracy: stacjonarnie", "forma pracy: stacjonarnie",
+  "work arrangement: on-site", "tryb pracy: stacjonarnie", "model pracy: stacjonarna", "model pracy: stacjonarny",
+  "forma pracy: stacjonarna", "forma pracy: stacjonarny", "work model: stacjonarnie", "work arrangement: office",
+  "work arrangement: onsite", "tryb pracy: stacjonarna", "tryb pracy: stacjonarny", "work mode: stacjonarnie",
+  "work model: stacjonarna", "work model: stacjonarny", "workplace type: on-site", "work type: stacjonarnie",
+  "work mode: stacjonarna", "work mode: stacjonarny", "workplace type: office", "workplace type: onsite",
+  "work type: stacjonarna", "work type: stacjonarny", "model pracy: on-site", "forma pracy: on-site",
+  "tryb pracy: on-site", "model pracy: office", "model pracy: onsite", "forma pracy: office",
+  "forma pracy: onsite", "work model: on-site", "tryb pracy: office", "tryb pracy: onsite",
+  "work mode: on-site", "work model: office", "work model: onsite", "work type: on-site",
+  "work mode: office", "work mode: onsite", "work type: office", "work type: onsite",
+]
+metadane_hybrydowe = ["hybrid", "hybrydowo", "hybrydowa", "praca hybrydowa", "hybrid work"]
+metadane_stacjonarne = ["office", "onsite", "on-site", "stacjonarnie", "stacjonarna", "praca stacjonarna", "full office work"]
+otoczka_trybu = [
+  "ADVERTISEMENT", "REKLAMA: RocketJobs poleca", "©",
+]
+zdania_otoczki_trybu = []
+sekcje_otoczki_trybu = [
+  "office location", "lokalizacja biura", "about the company", "tech stack", "required skills",
+  "wymagane obowiązki i umiejętności", "umiejętności i technologie",
+]
+naglowki_opisu_trybu = ["Job description", "Opis stanowiska", "Opis oferty", "Opis ogłoszenia", "Offer description"]
+alternatywa_trybu = ["lub", "albo", "or", "ty wybierasz", "dopuszczalna praca", "dopuszczamy pracę"]
+lacznik_etykiety_trybu = []
+kontekst_techniczny_trybu = [
+  "hybrid search", "wyszukiwanie hybrydowe", "modele hybrydowe", "chmura hybrydowa",
+  "MS Office", "Microsoft Office", "Home Office Stipend", "back office", "medical office", "office software tools", "office supplies",
+  "on-site deployments", "on-site installation", "remote control", "remote access", "remote sensing", "non-corporate",
+]
+
+tryb_hybrydowy = [
+  "praca hybrydowa", "tryb hybrydowy", "model pracy: hybrydowo", "hybrid role", "hybrid work model",
+  "hybrid work", "hybrid working", "tryb pracy: hybrydowo", "work mode: hybrid",
+  "work model: hybrid", "work arrangement: hybrid", "this role is hybrid",
+  "# days in the office", "# days per week in the office", "# dni z biura", "# dni w biurze",
+]
+tryb_stacjonarny = [
+  "praca stacjonarna", "tryb stacjonarny", "work model: onsite", "work model: on-site",
+  "this role is on-site", "this role is onsite", "this role can be on-site", "this role can be onsite", "on-site only", "onsite only",
+  "on-site role", "onsite role", "on-site position", "fully onsite", "fully on-site",
+  "work from the office full time", "praca wyłącznie w biurze",
+  "in-office role", "this role is office-based", "office-based work", "office-based role",
+  "praca w biurze", "work from office", "work from the office", "work in the office",
+]
+
+etykieta_miejsca_pracy = ["miejsce pracy:", "biuro:", "work location:", "office location:"]
+
+adres_biura = [
+  "biuro:", "adres biura:", "office:", "siedziba:", "office location:", "office address:", "our office is located in", "our office is in",
+  "biuro znajduje się w", "our offices are in", "offices are located in", "located in",
+  "zlokalizowan* w", "biuro mieści się w", "biuro mieści się przy", "nasze biuro jest w",
+]
+zaprzeczenie_trybu = ["bez"]
+kontekst_poza_rola = [
+  "rozmow*", "rekrutac*", "interview*", "recruitment", "hiring process", "hiring remotely",
+  "fully remote team", "fully remote company", "our team operates", "nasz klient", "u klienta", "our client", "client’s", "client's",
+]
+
+# Gotowe wyrażenia widoczne na listach wspólnych; własne wpisy to nadal frazy.
+[wzorce_regex]
+sygnaly_biurowe = [
+  '\b(biur\w*|siedzib\w*|oddzia\w*|offic\w*|hq|headquarters?|on[- ]?site|in[- ]person|stacjonarn\w*|zlokalizowan\w*|located\s+in|ul\.)',
+  '\b(obecno\w*|attendance|presence|commut\w*|dojazd\w*|doje[zż]d[zż]\w*|visit\w*)\b|^(?:\d+|one|two|three|four|five|jeden|dwa|trzy|cztery|pięć)\s*(?:days?|dni|dzie[nń]|dniach)(?:\s*(?:/|a\s+|per\s+|w\s+)(?:week|month|tygodniu|miesiącu))?[.!?]?$|\b(once|twice)\s+(a|per)\s+(week|month)\b',
+]
+etykieta_hybrydowa = ['^(?:hybrid|hybrydowo|hybrydowa)$']
+etykieta_stacjonarna = ['^(?:office|stacjonarnie|stacjonarna)$']
+metadane_hybrydowe = ['(?:.*\s)?\((?:hybrid|hybrydowo)\)', '(?:praca hybrydowa|hybrid work)\s*\([^)]*\)']
+metadane_stacjonarne = ['(?:.*\s)?\((?:onsite|on-site|office|stacjonarnie)\)']
+otoczka_trybu = [
+  '(?:^|(?<=[.!?\n]))[ \t]*(?:\#{1,6}[ \t]+)?(?:Similar offers|Recommended offers?|Rekomendowane oferty|Podobne oferty|Zobacz też)\b(?=[: \t]*$|[ \t]*\n|[ \t]+(?-i:[A-ZĄĆĘŁŃÓŚŹŻ])|[ \t]*:)',
+  '\b(?:Similar offers|Recommended offers?|Rekomendowane oferty|Podobne oferty|Zobacz też)\s*:',
+  '(?m:^[ \t]*(?:\#{1,6}[ \t]+)?Recommended[ \t]*:?[ \t]*$)|\bRecommended(?=\s*:|\s+Work mode:|[ \t]+(?-i:[A-ZĄĆĘŁŃÓŚŹŻ])[^.!?\n]*$)',
+  '\b(?P<polecane_inline>Similar offers|Recommended offers?|Rekomendowane oferty|Podobne oferty|Zobacz też)\b',
+]
+zdania_otoczki_trybu = [
+  '(?:^|(?<=[.!?\n]))[ \t]*(?:\#{1,6}[ \t]+)?(?P<stopka>privacy policy|polityka prywatności|terms of service)(?=[ \t]*(?::|\n|$)|[ \t]+(?:work mode|tryb pracy|location)\s*:)',
+  '(?:^|(?<=[.!?\n]))[ \t]*(?:the data controller is(?=[^.!?\n]*(?:registered office|personal data|privacy))|informujemy, że administratorem danych|administratorem danych jest|aplikując zgadzam się na przetwarzanie|this site is protected by recaptcha)\b',
+]
+lacznik_etykiety_trybu = ['(?:\s*[,/|]\s*(?:(?:or|lub|albo)\s+)?|\s+(?:or|lub|albo|z możliwością)\s+)']
+kontekst_techniczny_trybu = [
+  '\b(?:design|build|develop|support|provide|implement|maintain|deliver|integrate)\s+(?:(?:a|the)\s+)?hybrid (?:work|working)\b(?=\s+(?:tooling|tools|software|systems|platforms|models?\s+for\s+(?:customers|clients))\b)',
+  '\b(?:our|the company[’\x27]s) office (?:is|was) (?:(?:located|based) )?in\b', '\b(?:spółk\w*|firm\w*)\s+z siedzibą\s+(?:w|przy)\b(?:\s+ul\.)?',
+  '\b(?:our|the company[’\x27]s) headquarters? (?:are|is|were|was) (?:(?:located|based) )?in\b',
+  '\bsiedziba (?:firmy|spółki) (?:(?:mieści|znajduje) się|jest zlokalizowana) (?:w|przy)\b(?:\s+ul\.)?',
+]
+tryb_hybrydowy = [
+  '(?:^|(?<=, ))(?:\d+|one|two|three|four|five)\s+days?\s*(?:/|a\s+|per\s+)(?:week|month)\b(?=[.!?]?\s*$|\s+(?:at HQ|in (?:the |our )?office)\b)',
+  '^(?:\d+|jeden|dwa|trzy|cztery|pięć)\s+(?:dni|dzień)\s+w\s+(?:tygodniu|miesiącu)[.!?]?$',
+  '\bprac[ęay]\s+hybrydow\w*\b', '\b(?:role|position|job)\b[^.,;!?]*\bhybrid model\b',
+  # Liczba albo zakres dni tygodnia lub miesiąca w biurze, w dowolnej kolejności.
+  '(?<![\d.,:/])(?:[1-4]|one|two|three|four)(?:\s*[-–—]\s*[1-4]|\s+(?:to|or)\s+(?:[1-4]|two|three|four))?\s+days?\s+(?:a|per|each|every)\s+(?:week|month)\b[^.;!?]{0,25}?\b(?:office|on[- ]?site|hq|in[- ]person)\b',
+  '\b(?:office|on[- ]?site|hq|in[- ]person)\b[^.;!?]{0,25}?(?<![\d.,:/])(?:[1-4]|one|two|three|four)(?:\s*[-–—]\s*[1-4]|\s+(?:to|or)\s+(?:[1-4]|two|three|four))?\s+days?\s+(?:a|per|each|every)\s+(?:week|month)\b',
+  '(?<![\d.,:/])(?:[1-4]|jeden|dwa|trzy|cztery|raz|dwa razy)(?:\s*[-–—]\s*[1-4]|\s+(?:do|lub)\s+[1-4])?(?:\s+(?:dni|dzień|dnia|razy))?\s+(?:w|na)\s+(?:tygodniu|tydzień|miesiącu|miesiąc)\b[^.;!?]{0,25}?\b(?:biur\w*|siedzib\w*|stacjonarn\w*)',
+  '\b(?:biur\w*|siedzib\w*|stacjonarn\w*)[^.;!?]{0,25}?(?<![\d.,:/])(?:[1-4]|jeden|dwa|trzy|cztery|raz|dwa razy)(?:\s*[-–—]\s*[1-4]|\s+(?:do|lub)\s+[1-4])?(?:\s+(?:dni|dzień|dnia|razy))?\s+(?:w|na)\s+(?:tygodniu|tydzień|miesiącu|miesiąc)\b',
+  '\bwork(?:ing)?\s+in\s+a\s+hybrid model\b',
+  '\b(?:trybie|modelu|systemie)\s+hybrydowym\b', '\bhybrydow\w+\s+(?:tryb|model|system)\w*\s+pracy\b',
+]
+zdalna_tak = [
+  '\bhybrid\s+or\s+(?P<tryb>remote)\b', '\b(?:trybie|modelu)\s+zdalnym\b', '\bzdaln\w+\s+(?:tryb|model)\w*\s+pracy\b',
+  '\bprac[ęa]\s+zdaln\w+',
+]
+alternatywa_trybu = [
+  '\b(?P<hybrydowa>hybrid|hybrydowa)(?=\s+(?:or|lub|albo)\b)',
+  '(?:(?<=or )|(?<=lub )|(?<=albo ))(?P<stacjonarna>z biura|from (?:the )?office)\b',
+  '\bprac[ęay]\s+hybrydow\w*[^.!?]*?\b(?:lub|albo)\s+(?P<zdalna>zdalnie)\b',
+]
+sygnaly_hybrydy = ['^\s*(?:hybrid|hybrydowo)[.!]?\s*$']
+etykieta_zdalna = ['^\s*(?:praca zdalna|remote|zdalnie)\s*$']
+metadane_zdalne = ['(?:.*\s)?\(remote\)', '(?:.*\s)?\(zdalnie\)', 'pracy zdalnej']
+wzmianka_zdalnosci = ['(remote|zdaln\w*|stacjonarn\w*|on[- ]?site)']
+tryb_stacjonarny = [
+  '\b(?:trybie|modelu)\s+stacjonarnym\b', '\bstacjonarn\w+\s+(?:tryb|model)\w*\s+pracy\b', '\bprac[ęay]\s+stacjonarn\w*\b',
+  '^(?:stacjonarn\w*|on[- ]?site|in-office|office-based)\b(?=\s*(?:[.!?]?$|\d|(?:or|lub|in)\b))',
+]
+adres_biura = [
+  '\b(?:biur\w*|siedzib\w*|oddzia\w*)\s+(?:(?:jest|są)\s+)?(?:(?:zlokalizowan\w*|znajduj\w*\s+się|mieś\w*\s+się|pracuj\w*|działa\w*|funkcjonuj\w*)\s+)?(?:w|przy)\s+',
+  '\b(?:(?P<przedrostek>our|the)\s+)?(?(przedrostek)|(?=(?-i:[A-ZĄĆĘŁŃÓŚŹŻÀ-ÖØ-Þ]))(?!our\b|the\b|this\b|an?\b))(?P<miasto>[^\W\d_]+(?:[ -][^\W\d_]+)*?)\s+(?:offices?|hq|headquarters?)\b',
+  '\b(?:offic\w*|hq|headquarters?)\s+(?:(?:is|are)\s+)?(?:(?:located|based|operat\w*)\s+)?(?:in|at|on)\s+',
+  '\b(?P<ulica>ul\.)',
+]
+zaprzeczenie_trybu = ['\b(not|non|no|nie|niemo[zż]liw\w*)\b|\bnon-']
+
+[alarm_ai]
+tytul = [
+  "AI",
+  "A.I.",
+  "GenAI",
+  "LLM",
+  "GPT",
+  "ML",
+  "machine learning",
+  "artificial intelligence",
+  "sztuczn* inteligencj*",
+  "uczeni* maszynow*",
+  "generative",
+  "generatywn*",
+  "automation",
+  "automatyzacj*",
+  "automatyzacyjn*",
+  "agentów AI",
+  "agentow AI",
+  "AI agent*",
+  "prompt*",
+  "RPA",
+  "no-code",
+  "low-code",
+]
+tresc = [
+  "AI",
+  "GenAI",
+  "LLM",
+  "GPT",
+  "machine learning",
+  "artificial intelligence",
+  "sztuczn* inteligencj*",
+  "generative",
+  "generatywn*",
+  "agentów AI",
+  "agentow AI",
+  "AI agent*",
+  "automatyzacj*",
+  "automation",
+]
+prog_tresc = 5
+
+[progi]
+dociagnij_opis_ponizej = 400
+min_pobrany_opis = 150
+limit_opisow_linkedin = 10
+prog_opisu_znakow = 400
+okno_nowych_h = 24
+dni_wygaszenia = 21
+okno_alternatywy_znakow = 80
+
+# Etykiety obszarów roli wybierane przez model, w kolejności z prototypu.
+[obszary_roli]
+obszary_pasuja = [
+  "automatyzacja procesów i integracje (n8n, Make, Zapier, no-code, API)",
+  "wdrażanie AI i agenci AI",
+  "marketing automation, CRM, martech",
+  "content i marketing ops",
+  "growth i lifecycle przez automatyzację",
+  "szkolenia z AI lub automatyzacji"
+]
+obszary_odpadaja = [
+  "programowanie",
+  "dane, ML, data science",
+  "administracja IT, infrastruktura, DevOps",
+  "strategiczne doradztwo AI dla zarządów",
+  "analityka biznesowa finansów, prawa, HR, płac",
+  "sprzedaż i presales",
+  "marketing produktów fizycznych lub medycznych",
+  "zarządzanie projektami bez automatyzacji",
+  "szkolenia z innej dziedziny niż AI i automatyzacja",
+  "anotacja danych dla AI",
+  "marketing bez automatyzacji",
+  "inny obszar"
+]

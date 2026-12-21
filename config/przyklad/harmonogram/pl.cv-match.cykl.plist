@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wzór zadania launchd (Mac): budzi cykl cv-match co 15 minut (900 s); czy szukać decyduje `[harmonogram]` w automat.toml.
+     NIE instalować bez zgody właściciela. Instrukcja: docs/harmonogram.md.
+     Uśpiony Mac: launchd uruchamia zadanie po przebudzeniu; blokada cykl.lock pilnuje, żeby nie szły dwa naraz. -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>pl.cv-match.cykl</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/sciezka/do/python3</string>
+    <string>-m</string><string>automat.cykl</string>
+    <string>--config</string><string>/sciezka/do/cv-match/config/automat.toml</string>
+  </array>
+  <key>WorkingDirectory</key><string>/sciezka/do/cv-match</string>
+  <key>StartInterval</key><integer>900</integer>
+  <key>RunAtLoad</key><false/>
+  <!-- launchd ma tylko PATH=/usr/bin:/bin:/usr/sbin:/sbin; potok woła program `claude`, więc dopisz katalog, w którym leży
+       (sprawdź: `command -v claude`). Można też dodać klucz CLAUDE_BIN z pełną ścieżką programu. -->
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key><string>/sciezka/do/domu/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+  </dict>
+  <key>Nice</key><integer>10</integer>
+  <key>StandardOutPath</key><string>/sciezka/do/logi/cv-cykl.log</string>
+  <key>StandardErrorPath</key><string>/sciezka/do/logi/cv-cykl.log</string>
+</dict>
+</plist>
