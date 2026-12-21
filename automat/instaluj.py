@@ -39,6 +39,7 @@ PLIKI = (
 PORT_START = 8898
 KATALOG_DANYCH = "moje"  # podkatalog `dane/` na bazę faktów i bazowe CV; stały, bo uruchomiona strona nie przeładowuje ścieżek
 LIMIT_STARTU_S = 20
+LIMIT_STARTU_MAKS_S = 90
 
 
 def wolny_port(od: int = PORT_START) -> int:
@@ -125,7 +126,7 @@ def uruchom_strone(plik: Path, kon) -> bool:
     log = Path(kon["sciezki.stan_db"]).expanduser().parent / "strona.log"
     log.parent.mkdir(parents=True, exist_ok=True)
     with open(log, "ab") as wyjscie:
-        subprocess.Popen(
+        proc = subprocess.Popen(
             [sys.executable, "-m", "automat.uruchom", "serwuj", "--config", str(plik)],
             cwd=REPO,
             stdin=subprocess.DEVNULL,
@@ -133,12 +134,16 @@ def uruchom_strone(plik: Path, kon) -> bool:
             stderr=subprocess.STDOUT,
             start_new_session=True,
         )
-    koniec = time.monotonic() + LIMIT_STARTU_S
-    while time.monotonic() < koniec:
+    teraz = time.monotonic()
+    koniec_maks = teraz + LIMIT_STARTU_MAKS_S
+    while True:
         if _odpowiada(url):
             return True
+        if proc.poll() is not None:
+            return False
+        if time.monotonic() >= koniec_maks:
+            return False
         time.sleep(0.4)
-    return False
 
 
 def zacznij_instalacje_modelu(katalog: Path, w_tle=None, stan=None) -> str:
@@ -202,8 +207,11 @@ def main(argv=None) -> int:
         print(f"Adres kreatora (po uruchomieniu strony): {url}")
         return 0
     if not uruchom_strone(plik, kon):
+        sciezka_logu = Path(kon["sciezki.stan_db"]).expanduser().parent / "strona.log"
         print(
-            f"BŁĄD: strona nie odpowiedziała w {LIMIT_STARTU_S} s; log: {Path(kon['sciezki.stan_db']).expanduser().parent / 'strona.log'}",
+            f"BŁĄD: strona nie odpowiedziała w {LIMIT_STARTU_MAKS_S} s "
+            f"(panel może się jeszcze uruchamiać przy wolnym dysku — sprawdź adres {url} za chwilę "
+            f"oraz log: {sciezka_logu})",
             file=sys.stderr,
         )
         return 1
