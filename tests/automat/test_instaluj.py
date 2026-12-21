@@ -189,5 +189,64 @@ class TestPort(unittest.TestCase):
             self.assertNotEqual(instaluj.wolny_port(zajety), zajety)
 
 
+class TestUruchomienieStrony(Podstawa):
+    def _kon(self):
+        self.instaluj()
+        return self.config / "automat.toml", konfiguracja.wczytaj(
+            str(self.config / "automat.toml")
+        )
+
+    def test_czeka_dluzej_niz_podstawowy_limit_gdy_proces_zyje(self):
+        plik, kon = self._kon()
+        zegar = [0.0]
+
+        def monotonic():
+            return zegar[0]
+
+        def sleep(dt):
+            zegar[0] += 5.0
+
+        odpowiedzi = iter([False, False, False, False, False, True])  # ok. 25 s > 20 s
+        proc = mock.Mock()
+        proc.poll.return_value = None
+
+        with (
+            mock.patch.object(instaluj.subprocess, "Popen", return_value=proc),
+            mock.patch.object(instaluj, "_odpowiada", side_effect=lambda _: next(odpowiedzi)),
+            mock.patch.object(instaluj.time, "monotonic", side_effect=monotonic),
+            mock.patch.object(instaluj.time, "sleep", side_effect=sleep),
+        ):
+            self.assertTrue(instaluj.uruchom_strone(plik, kon))
+        self.assertGreaterEqual(zegar[0], instaluj.LIMIT_STARTU_S)
+
+    def test_konczy_szybko_gdy_proces_padnie(self):
+        plik, kon = self._kon()
+        proc = mock.Mock()
+        proc.poll.return_value = 1
+
+        with (
+            mock.patch.object(instaluj.subprocess, "Popen", return_value=proc),
+            mock.patch.object(instaluj, "_odpowiada", return_value=False),
+            mock.patch.object(instaluj.time, "sleep") as uspij,
+        ):
+            self.assertFalse(instaluj.uruchom_strone(plik, kon))
+        uspij.assert_not_called()
+
+    def test_komunikat_timeoutu_mowi_ze_panel_moze_wciaz_startowac(self):
+        self.instaluj()
+        bledy = io.StringIO()
+        with (
+            mock.patch.object(instaluj, "uruchom_strone", return_value=False),
+            contextlib.redirect_stdout(io.StringIO()),
+            contextlib.redirect_stderr(bledy),
+        ):
+            kod = instaluj.main(["--katalog-config", str(self.config), "--bez-przegladarki"])
+        self.assertEqual(kod, 1)
+        tekst = bledy.getvalue()
+        self.assertIn("może się jeszcze uruchamiać", tekst)
+        self.assertIn("strona.log", tekst)
+        self.assertIn("/start", tekst)
+
+
 if __name__ == "__main__":
     unittest.main()
