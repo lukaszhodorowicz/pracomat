@@ -276,7 +276,7 @@ class TestRamaPoprawkiHTTP(SwiatPelny):
                 self.assertNotIn("CV Match", html)
                 nag = re.search(r'<header\b[^>]*class="[^"]*onboarding-header[^"]*"[^>]*>(.*?)</header>', html, re.S)
                 self.assertIsNotNone(nag)
-                self.assertIn('<span class="brand-name">cv-match</span>', nag.group(1))
+                self.assertIn('<span class="brand-name">Pracomat</span>', nag.group(1))
                 self.assertIn('id="headerAutosavePill"', nag.group(1))
                 self.assertIn("Zapisano automatycznie", nag.group(1))
                 self.assertIn("Pomiń konfigurację", nag.group(1))

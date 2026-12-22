@@ -383,7 +383,7 @@ class TestRamaWszystkieAdresyGet(SwiatPelny):
                 if sciezka == "start" or sciezka.startswith("start/"):
                     self.assertNotIn('aria-label="Główne"', html)
                     self.assertIn("onboarding-shell", html)
-                    self.assertIn("cv-match", html)
+                    self.assertIn("Pracomat", html)
                     continue
 
                 # Menu główne, ikoną przy każdym, aktywnym podświetleniem i licznikiem przy Dziś

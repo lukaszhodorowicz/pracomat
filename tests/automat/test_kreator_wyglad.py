@@ -540,8 +540,8 @@ class TestPoprawki1Do1MakietaKreator(Podstawa):
         kod, html, _ = self.get("start/2")
         self.assertEqual(kod, 200)
 
-        # Pkt 1–3: marka cv-match, plakietka autozapisu z zieloną kropką i godziną, przycisk Pomiń konfigurację
-        self.assertIn('<span class="brand-name">cv-match</span>', html)
+        # Pkt 1–3: marka Pracomat, plakietka autozapisu z zieloną kropką i godziną, przycisk Pomiń konfigurację
+        self.assertIn('<span class="brand-name">Pracomat</span>', html)
         self.assertNotIn('<span class="brand-name">CV Match</span>', html)
         pill = re.search(r'<div[^>]*id="headerAutosavePill"[^>]*>(.*?)</div>', html, re.S)
         self.assertIsNotNone(pill, "brak #headerAutosavePill w nagłówku")
