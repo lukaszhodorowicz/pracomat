@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # cv-match: instalacja i aktualizacja jednym poleceniem (macOS arm64 i x64, Linux x64 i arm64).
 #
-#   curl -fsSL https://github.com/lu'kaszho'dorowicz/cv-match-wydania/releases/latest/download/instaluj.sh | bash
+#   curl -fsSL https://github.com/lu'kaszho'dorowicz/pracomat/releases/latest/download/instaluj.sh | bash
 #
 # Skrypt nie wymaga Gita, Homebrew ani Pythona w systemie: pobiera własnego Pythona 3.12 przez uv, najnowsze wydanie
 # programu (ze sprawdzeniem sumy SHA-256), zakłada środowisko, uruchamia `automat.instaluj`, instaluje model lokalny,
@@ -11,7 +11,7 @@
 # Zgodny z bash 3.2 (macOS). Całość działa w funkcjach wołanych z ostatniej linii: urwane pobranie niczego nie uruchomi.
 set -euo pipefail
 
-REPO_WYDAN="lu""kaszho""dorowicz/cv-match-wydania"
+REPO_WYDAN="lu""kaszho""dorowicz/pracomat"
 ARCHIWUM="cv-match.tar.gz"
 PYTHON_WERSJA="3.12"
 UV_INSTALATOR="${CV_MATCH_UV_INSTALATOR:-https://github.com/astral-sh/uv/releases/latest/download/uv-installer.sh}"

@@ -3,7 +3,7 @@
 Jedno polecenie w Terminalu, takie samo na Macu (procesor arm64 lub x64) i na Linuksie (x64 i arm64):
 
 ```bash
-curl -fsSL https://github.com/lu'kaszho'dorowicz/cv-match-wydania/releases/latest/download/instaluj.sh | bash
+curl -fsSL https://github.com/lu'kaszho'dorowicz/pracomat/releases/latest/download/instaluj.sh | bash
 ```
 
 Nie potrzebujesz Gita, Homebrew ani Pythona. Polecenie:
@@ -79,8 +79,8 @@ Potrzebny jest Python 3.11 albo nowszy, Chrome albo Chromium (tylko do zamiany C
 1. Pobierz paczkę, sprawdź sumę i rozpakuj:
 
    ```
-   curl -fsSLO https://github.com/lu'kaszho'dorowicz/cv-match-wydania/releases/latest/download/cv-match.tar.gz
-   curl -fsSLO https://github.com/lu'kaszho'dorowicz/cv-match-wydania/releases/latest/download/cv-match.tar.gz.sha256
+   curl -fsSLO https://github.com/lu'kaszho'dorowicz/pracomat/releases/latest/download/cv-match.tar.gz
+   curl -fsSLO https://github.com/lu'kaszho'dorowicz/pracomat/releases/latest/download/cv-match.tar.gz.sha256
    shasum -a 256 -c cv-match.tar.gz.sha256
    mkdir cv-match && tar -xzf cv-match.tar.gz -C cv-match --strip-components 1 && cd cv-match
    ```
