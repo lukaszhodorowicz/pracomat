@@ -78,7 +78,7 @@ Po krokach 1-6 próbę na sucho uruchomisz też z terminala. Taka próba nie zap
 python3 -m automat.cykl --config config/automat.toml --na-sucho --portal himalayas
 ```
 
-Zaraz potem wpisz `echo $?`. Jeśli terminal wypisze 0, instalacja działa. Pełna instrukcja instalacji, także na serwerze: [README-instalacja.md](README-instalacja.md).
+Zaraz potem wpisz `echo $?`. Jeśli terminal wypisze 0, instalacja działa. Pełna instrukcja instalacji, także na serwerze: [README-instalacja.md](README-instalacja.md). Harmonogram cyklu: [docs/harmonogram.md](docs/harmonogram.md) ([English](docs/schedule.md)). Logowanie do konta ChatGPT: [docs/logowanie-chatgpt-panel.md](docs/logowanie-chatgpt-panel.md) ([English](docs/chatgpt-login.md)).
 
 ## Koszty
 
