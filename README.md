@@ -1,48 +1,48 @@
 # Pracomat
 
-**English** | [Polski](README.pl.md)
+**Polski** | [English](README.en.md)
 
-Pracomat finds job offers on 13 job boards, screens them against your CV and writes a tailored CV and cover letter for the offers you choose. Checking agents compare each document with a fact base you confirmed, so that it does not add employers, dates, numbers or skills you never gave.
+Pracomat szuka ofert pracy na 13 portalach, ocenia je względem Twojego CV i do wybranych ofert pisze dopasowane CV oraz list motywacyjny. Agenci sprawdzający porównują każdy dokument z bazą faktów zatwierdzoną przez Ciebie, żeby nie dopisał pracodawców, dat, liczb ani umiejętności spoza niej.
 
-It runs on your own computer (macOS or Linux), with a local panel in your browser. For screening and writing it calls an AI provider you choose: a Claude subscription, an Anthropic API key or a ChatGPT subscription.
+Działa na Twoim komputerze (macOS albo Linux), z panelem w przeglądarce. Do oceny ofert i pisania korzysta z modelu AI, którego dostawcę wybierasz: abonament Claude, klucz API Anthropic albo abonament ChatGPT.
 
 > [!WARNING]
-> **Early version (0.1.0).** Pracomat is not finished. Expect bugs, unfinished parts and settings that change between versions. The panel, the code and most documentation are in Polish. Commands, file paths and services still use the project's earlier name, `cv-match`.
+> **Wczesna wersja (0.1.0).** Pracomat nie jest skończony. Będą błędy, niedokończone moduły i ustawienia, które zmienią się między wersjami. Polecenia, ścieżki plików i usługi mają jeszcze starą nazwę projektu, `cv-match`.
 
-![Pracomat settings: autonomy level, daily CV limit and CV quality](docs/zrzuty/ustawienia.png)
+![Ustawienia Pracomatu: poziom samodzielności, dzienny limit CV i jakość CV](docs/zrzuty/ustawienia.png)
 
-## What it does
+## Co robi
 
-1. **Finds offers.** It checks 13 job boards: LinkedIn, Pracuj.pl, Just Join IT, RocketJobs, No Fluff Jobs, Himalayas, Jobicy, RemoteOK, We Work Remotely, Working Nomads, EU Remote Jobs, Remote Rocketship and the Jobs category of the n8n community forum. You set the search phrases and turn each board on or off.
-2. **Screens them.** An AI model compares each offer with your CV and your rules: work mode, location, language. Every rejected offer gets a reason you can read.
-3. **Writes the documents.** For an offer you choose, it researches the company, rewrites your CV for the offer, writes a cover letter and saves both as PDF.
-4. **Checks the documents.** Five checking agents review each document, each for one thing: facts against your fact base (no new employers, dates, numbers or technologies), statements you never confirmed (relocation, work mode, availability, salary), clarity, whether the document is in the language of the offer, and fit to the requirements. They are AI models too, so read the documents before you send them.
-5. **Asks you when something contradicts.** When a document and your fact base disagree, that step waits and the panel shows you a question with buttons. Pracomat does not choose silently.
+1. **Szuka ofert.** Przegląda 13 portali: LinkedIn, Pracuj.pl, Just Join IT, RocketJobs, No Fluff Jobs, Himalayas, Jobicy, RemoteOK, We Work Remotely, Working Nomads, EU Remote Jobs, Remote Rocketship i kategorię Jobs na forum społeczności n8n. Ty ustawiasz frazy i włączasz albo wyłączasz każdy portal.
+2. **Odsiewa.** Model AI porównuje każdą ofertę z Twoim CV i Twoimi zasadami: tryb pracy, miejsce, język. Każda odrzucona oferta ma powód, który możesz przeczytać.
+3. **Pisze dokumenty.** Do oferty, którą wybierzesz, zbiera informacje o firmie, przepisuje CV pod ofertę, pisze list motywacyjny i zapisuje oba jako PDF.
+4. **Sprawdza dokumenty.** Pięciu agentów sprawdza każdy dokument, każdy pod innym kątem: zgodność faktów z Twoją bazą faktów (bez nowych pracodawców, dat, liczb i technologii), deklaracje niepotwierdzone przez Ciebie (przeprowadzka, tryb pracy, dostępność, pensja), jasność tekstu, zgodność języka dokumentu z ofertą i dopasowanie do wymagań. Agenci to też modele AI, więc przeczytaj dokumenty przed wysłaniem.
+5. **Pyta, gdy dane są sprzeczne.** Gdy dokument i baza faktów mówią co innego, ten krok czeka, a panel pokazuje Ci pytanie z przyciskami. Pracomat nie wybiera po cichu.
 
-You set how much Pracomat does on its own. Level 1 (the default) finds, screens and shows offers; you start writing a CV with one click. Level 2 also writes CVs on its own, up to a daily limit. Sending applications is a separate, experimental part (see the table below).
+Ty ustawiasz, ile Pracomat robi sam. Poziom 1 (domyślny) szuka, odsiewa i pokazuje oferty, a pisanie CV uruchamiasz jednym kliknięciem. Poziom 2 pisze też CV sam, do dziennego limitu. Wysyłka aplikacji to osobna, próbna część (tabela niżej).
 
-## Status
+## Stan
 
-| Part | Folder | Status |
+| Część | Katalog | Stan |
 |---|---|---|
-| Job board watcher | `czujka/` | Works |
-| Screening of offers | `odsiew/` | Works |
-| CV and cover letter writing with checks | `automat/` | Works; prompts are still being tuned |
-| Panel and setup wizard | `automat/` | Works; new in December 2026 |
-| Installer for macOS and Linux | `automat/instaluj.py` | New |
-| Filling and sending application forms in your browser | `automat/` | Experimental |
-| Email channel | `automat/` | Off by default, experimental |
-| Windows | | Not supported |
+| Czujka ofert na portalach | `czujka/` | Działa |
+| Odsiew ofert | `odsiew/` | Działa |
+| Pisanie CV i listu ze sprawdzaniem | `automat/` | Działa; prompty wciąż dostrajamy |
+| Panel i kreator pierwszego uruchomienia | `automat/` | Działa; nowe od grudnia 2026 |
+| Instalator na macOS i Linuksa | `automat/instaluj.py` | Nowy |
+| Wypełnianie i wysyłka formularzy w Twojej przeglądarce | `automat/` | Próbne |
+| Kanał pocztowy | `automat/` | Domyślnie wyłączony, próbny |
+| Windows | | Nieobsługiwany |
 
-## Requirements
+## Czego potrzebujesz
 
-- macOS (Apple silicon or Intel) or Linux (x64 or arm64)
-- Python 3.11 or newer
-- About 5 GB of free disk space and 4 GB of RAM for the local model, which extracts fields such as work mode from offers (NuExtract3 on llama.cpp, installed automatically)
-- Google Chrome or Chromium, to save CVs as PDF
-- One AI provider: a Claude subscription through the `claude` command-line tool (Claude Code), an Anthropic API key, or a ChatGPT subscription through the `codex` command-line tool
+- macOS (Apple silicon albo Intel) albo Linux (x64 albo arm64)
+- Python 3.11 albo nowszy
+- Ok. 5 GB wolnego miejsca na dysku i 4 GB pamięci RAM na model lokalny, który wyciąga z ogłoszeń dane, np. tryb pracy (NuExtract3 na llama.cpp, instaluje się automatycznie)
+- Google Chrome albo Chromium, do zapisu dokumentów w PDF
+- Dostęp do jednego modelu AI: abonament Claude (przez program `claude`, czyli Claude Code), klucz API Anthropic albo abonament ChatGPT (przez program `codex`)
 
-## Quick start
+## Szybki start
 
 ```bash
 git clone https://github.com/lukaszhodorowicz/pracomat.git
@@ -53,57 +53,61 @@ pip install -r requirements.txt
 python3 -m automat.instaluj
 ```
 
-The last command copies the example settings to `config/` and creates an empty offer database. Then it starts the panel in the background, starts installing the local model and prints the address of the setup wizard (`http://127.0.0.1:<port>/<token>/start`). Running it again does not overwrite anything.
+Ostatnie polecenie kopiuje wzory ustawień do `config/` i zakłada pustą bazę ofert. Potem uruchamia panel w tle, zaczyna instalować model lokalny i wypisuje adres kreatora (`http://127.0.0.1:<port>/<token>/start`). Powtórne uruchomienie niczego nie nadpisuje.
 
-The wizard has seven steps:
+Kreator ma siedem kroków:
 
-1. Who you are.
-2. Which AI provider to use.
-3. Your CV, the facts taken from it and a few questions about what is missing.
-4. What job you want and on which job boards.
-5. Tools you don't know yet that should not make Pracomat reject an offer.
-6. How much Pracomat may do on its own, and the daily CV limit.
-7. A dry run.
+1. Kim jesteś.
+2. Który model AI.
+3. Twoje CV, fakty z niego i kilka pytań o to, czego w nim brakuje.
+4. Jakiej pracy szukasz i na których portalach.
+5. Narzędzia, których jeszcze nie znasz, a które nie mają być powodem odrzucenia oferty.
+6. Ile Pracomat może robić sam i dzienny limit CV.
+7. Próba na sucho.
 
-After steps 1 to 6 you can also run the dry run from the terminal. It does not save offers and makes no paid model calls:
+Po krokach 1-6 próbę na sucho uruchomisz też z terminala. Nie zapisuje ofert i nie wysyła płatnych zapytań do modelu:
 
 ```bash
 python3 -m automat.cykl --config config/automat.toml --na-sucho --portal himalayas
 ```
 
-Exit code 0 means the installation works. The full installation guide, including headless servers, is in Polish: [README-instalacja.md](README-instalacja.md).
+Jeśli polecenie kończy się kodem 0 (bez błędu), instalacja działa. Pełna instrukcja, także dla serwera bez monitora: [README-instalacja.md](README-instalacja.md).
 
-## Costs
+## Koszty
 
-Screening and CV writing call the AI model. With an API key every screened offer and every CV costs money; with a subscription they use your plan's limits. Set a daily CV limit in the wizard (step 6) or in `config/automat.toml`.
+Odsiew i pisanie CV korzystają z modelu AI. Z kluczem API każda oceniona oferta i każde CV kosztują; z abonamentem zużywają jego limity. Dzienny limit CV ustawisz w kreatorze (krok 6) albo w `config/automat.toml`.
 
-## Responsible use
+## Odpowiedzialne użycie
 
-Pracomat reads job listings that job boards publish. Some job boards, including LinkedIn, forbid automated access in their terms of use. You decide which boards to turn on and you are responsible for following their terms. Your settings, CV, fact base and offers are stored on your computer. To screen offers and write documents, Pracomat sends offer texts, your CV and your fact base to the AI provider you chose. Optional tracing to Langfuse is off by default; if you turn it on, offer descriptions, prompts and model answers are sent there too.
+Pracomat czyta ogłoszenia, które portale publikują. Niektóre portale, w tym LinkedIn, zabraniają w regulaminie automatycznego dostępu. To Ty decydujesz, które portale włączasz, i odpowiadasz za przestrzeganie ich regulaminów. Twoje ustawienia, CV, baza faktów i oferty są przechowywane na Twoim komputerze. Do oceny ofert i pisania Pracomat wysyła treść ofert, CV i bazę faktów do wybranego modelu AI. Zapis przebiegu pracy modelu w zewnętrznej usłudze Langfuse jest domyślnie wyłączony; jeśli go włączysz, trafiają tam też opisy ofert, polecenia i odpowiedzi modelu.
 
-## Project layout
+## Układ repozytorium
 
-| Folder | What is inside |
+| Katalog | Co jest w środku |
 |---|---|
-| `czujka/` | Job board watcher, one module per board in `czujka/zrodla/` |
-| `odsiew/` | Screening of offers |
-| `automat/` | Cycle, CV pipeline, panel, wizard, sending |
-| `automat/agenci/` | Instructions for the checking agents |
-| `vps/` | Gateway to the AI models (Claude, API, Codex) used by the code |
-| `potok/` | Task queue and release checks used by the maintainer |
-| `skills/`, `commands/`, `.claude-plugin/` | Claude Code plugin with the `/dopasuj-cv` command for a single offer |
-| `config/przyklad/` | Example settings |
-| `dane/przyklad/` | A fictional candidate (Anna Wzorcowa) that shows the fact base format |
-| `tests/` | Tests (`pytest`) |
+| `czujka/` | Czujka ofert, jeden moduł na portal w `czujka/zrodla/` |
+| `odsiew/` | Odsiew ofert |
+| `automat/` | Cykl, potok CV, panel, kreator, wysyłka |
+| `automat/agenci/` | Instrukcje agentów sprawdzających |
+| `vps/` | Brama do modeli AI (Claude, API, Codex), z której korzysta kod |
+| `potok/` | Kolejka zadań i kontrole wydania, z których korzysta opiekun projektu |
+| `skills/`, `commands/`, `.claude-plugin/` | Wtyczka Claude Code z poleceniem `/dopasuj-cv` dla jednej oferty |
+| `config/przyklad/` | Wzory ustawień |
+| `dane/przyklad/` | Zmyślona kandydatka (Anna Wzorcowa), wzór bazy faktów |
+| `tests/` | Testy (`pytest`) |
 
-## Contributing
+## Współtworzenie
 
-Contributions are welcome: bug reports, fixes, new job boards, translations. Start with [CONTRIBUTING.md](CONTRIBUTING.md) and the issues labelled [good first issue](https://github.com/lukaszhodorowicz/pracomat/labels/good%20first%20issue). Code, comments and commit messages are in Polish; issues and pull requests in English or Polish are both fine.
+Zapraszamy do zgłaszania błędów, wysyłania poprawek, dodawania portali i tłumaczenia. Zacznij od [CONTRIBUTING.md](CONTRIBUTING.md) i zgłoszeń z etykietą [good first issue](https://github.com/lukaszhodorowicz/pracomat/labels/good%20first%20issue). Kod, komentarze i opisy commitów są po polsku; zgłoszenia i propozycje zmian możesz pisać po polsku albo po angielsku.
 
-Pracomat is developed in a private repository, and this repository receives the code with each release. Pull requests are reviewed here. Accepted changes are applied in the private repository and appear here with the next release, with you credited as co-author.
+Pracomat powstaje w prywatnym repozytorium, a tu trafia jego kod z każdym wydaniem. Twoje propozycje zmian przeglądamy tutaj i przenosimy do prywatnego repozytorium. Wracają tu z następnym wydaniem, z Twoim podpisem jako współautora.
 
-## License
+## Dla rozwijających projekt
 
-[MIT](LICENSE). Bundled: Tabler Icons (MIT, `automat/tabler.LICENSE.txt`) and fonts Inter and Plus Jakarta Sans (SIL Open Font License, `automat/czcionki/OFL.txt`). Downloaded during installation: llama.cpp (MIT) and the NuExtract3 model (Apache-2.0).
+Zasady każdej zmiany w kodzie są w [CLAUDE.md](CLAUDE.md); tę samą treść dla innych agentów kodujących ma [AGENTS.md](AGENTS.md). Jak uruchomić testy i wysłać propozycję zmiany: [CONTRIBUTING.md](CONTRIBUTING.md).
 
-The name Pracomat joins two Polish words: *praca* (work) and *automat*.
+## Licencja
+
+[MIT](LICENSE). W repozytorium: Tabler Icons (MIT, `automat/tabler.LICENSE.txt`) oraz kroje Inter i Plus Jakarta Sans (SIL Open Font License, `automat/czcionki/OFL.txt`). Instalator pobiera llama.cpp (MIT) i model NuExtract3 (Apache-2.0).
+
+Nazwa Pracomat to praca i automat w jednym słowie.

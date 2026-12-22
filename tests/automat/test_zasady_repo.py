@@ -8,7 +8,7 @@ from pathlib import Path
 
 KORZEN = Path(__file__).resolve().parents[2]
 PLIKI_ZASAD = (KORZEN / "CLAUDE.md", KORZEN / "AGENTS.md")
-README = KORZEN / "README.pl.md"  # wersja publiczna: README.md jest po angielsku
+README = KORZEN / "README.md"
 
 _RX_SEKCJA_ZASADY = re.compile(r"^##\s+[123]\.\s+.+$", re.MULTILINE)
 _RX_SCIEZKA = re.compile(r"`((?:automat|czujka|odsiew|tests|\.github)/[^`\s]+)`")

@@ -26,7 +26,7 @@ python3 -m pytest -q tests/automat tests/czujka tests/potok
 
 Tests do not need an AI model or the local model: they use stubs. The same command runs on every pull request on GitHub (`.github/workflows/testy.yml`).
 
-To run the program itself, follow [Quick start](README.md#quick-start).
+To run the program itself, follow [Quick start](README.en.md#quick-start).
 
 ## Project rules
 
