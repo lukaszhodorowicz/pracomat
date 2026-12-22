@@ -102,6 +102,6 @@ class TestPanelTelefon(Podstawa):
             self.assertLessEqual(strona.locator(".cv-topbar").bounding_box()["height"], 65)
             strona.locator(".cv-cykl").click()
             strona.wait_for_url("**/dziennik")
-            strona.get_by_role("link", name="cv-match").click()
+            strona.get_by_role("link", name="Pracomat").click()
             strona.wait_for_url(f"**/{TOKEN}/")
             browser.close()

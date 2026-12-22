@@ -35,7 +35,7 @@ KANAL_CSS = (KATALOG / "rama_kanal.css").read_text(encoding="utf-8")
 AGENT_CSS = (KATALOG / "agent_oferty.css").read_text(encoding="utf-8")
 CSS = (KATALOG / "rama.css").read_text(encoding="utf-8") + "\n" + KANAL_CSS
 IKONY = (KATALOG / "panel_ikony.svg").read_text(encoding="utf-8")
-NAZWA = "cv-match"
+NAZWA = "Pracomat"
 
 IKONA_MARKI = ikona_tabler("wizard-brand", 22, grubosc=2.4)
 
