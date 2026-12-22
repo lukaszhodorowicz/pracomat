@@ -8,6 +8,9 @@ Do archiwum trafiają wyłącznie pliki śledzone przez gita, które pasują do 
 Przed spakowaniem każdy plik przechodzi skan danych prywatnych: reguły testu przenośności
 (`tests/automat/reguly_prywatnosci.py`) oraz ścieżki katalogu domowego administratora, adresy IP i tokeny.
 Jedno trafienie przerywa budowanie kodem 1 i paczka nie powstaje. Skrypt sam nie wchodzi do paczki.
+
+Pliki, które eksport repozytorium Pracomat czyści (`publiczne/eksport.toml`: plik zastępczy z `publiczne/pliki/`
+i `[[zamiany]]`), trafiają do paczki i do skanu w tej samej wersji publicznej co do Pracomatu.
 """
 
 from __future__ import annotations
@@ -22,14 +25,16 @@ import re
 import subprocess
 import sys
 import tarfile
+import tomllib
 from fnmatch import fnmatchcase
 from pathlib import Path
 
 KORZEN = Path(__file__).resolve().parents[1]
 ARCHIWUM, SUMA, INSTALATOR, LISTA, PLIK_WERSJI = "cv-match.tar.gz", "cv-match.tar.gz.sha256", "instaluj.sh", "zawartosc.txt", "WERSJA"
-# Publiczne repozytorium wydań (decyzja właściciela 17.12.2026). Jego adres jest jedynym dozwolonym wystąpieniem
+# Paczki wydań leżą w wydaniach publicznego repozytorium Pracomat (decyzja właściciela 22.12.2026, wcześniej
+# osobne cv-match-wydania z 17.12.2026). Jego adres jest jedynym dozwolonym wystąpieniem
 # nazwy konta autora w paczce; złożony z kawałków, żeby ten plik sam nie zawierał znacznika prywatnego.
-REPO_WYDAN = "lu" + "kasz" + "hodoro" + "wicz/cv-match-wydania"
+REPO_WYDAN = "lu" + "kasz" + "hodoro" + "wicz/pracomat"
 
 # Lista dozwolona: wzorce `fnmatch` na ścieżkach względem repozytorium (`*` obejmuje też podkatalogi).
 DOZWOLONE = (
@@ -165,11 +170,59 @@ def skanuj_tekst(nazwa: str, tekst: str, r) -> list[str]:
     return trafienia
 
 
-def skanuj(sciezki: list[str], korzen: Path = KORZEN, r=None) -> list[str]:
+def _wstaw(tekst: str) -> str:
+    """Wstawki `{{konto}}`, `{{autor}}`, `{{repo}}` tak jak w eksporcie Pracomatu (jedno źródło: bin/eksport-publiczny.py)."""
+    spec = importlib.util.spec_from_file_location("eksport_publiczny", KORZEN / "bin" / "eksport-publiczny.py")
+    modul = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(modul)
+    return modul.wstaw(tekst)
+
+
+def zastepstwa(korzen: Path = KORZEN) -> dict:
+    """Wersje publiczne z `publiczne/eksport.toml`: śledzone pliki zastępcze z `publiczne/pliki/` oraz zamiany tekstu
+    z listą ścieżek, w które trafiają. Bez pliku konfiguracji paczka bierze oryginały."""
+    plik = korzen / "publiczne" / "eksport.toml"
+    if not plik.is_file():
+        return {"pliki": {}, "zamiany": []}
+    with open(plik, "rb") as f:
+        kon = tomllib.load(f)
+    przedrostek = "publiczne/pliki/"
+    pliki = {s.removeprefix(przedrostek): korzen / s for s in sledzone(korzen) if s.startswith(przedrostek)}
+    zamiany = [
+        ({p.relative_to(korzen).as_posix() for p in korzen.glob(z["pliki"]) if p.is_file()}, z["z"], z["na"])
+        for z in kon.get("zamiany", [])
+    ]
+    return {"pliki": pliki, "zamiany": zamiany}
+
+
+def tresc(s: str, korzen: Path = KORZEN, zast: dict | None = None) -> bytes:
+    """Bajty pliku w paczce: plik zastępczy z `publiczne/pliki/`, jeśli jest śledzony, potem zamiany dla tej ścieżki.
+    Dowiązanie (druga nazwa programu w bin/) dostaje wersję publiczną swojego celu, jak w eksporcie Pracomatu."""
+    zast = zastepstwa(korzen) if zast is None else zast
+    klucz, p = s, korzen / s
+    if p.is_symlink():
+        cel, baza = p.resolve(), korzen.resolve()
+        if cel.is_relative_to(baza):
+            klucz = cel.relative_to(baza).as_posix()
+    zastepczy = zast["pliki"].get(klucz)
+    dane = (zastepczy or korzen / klucz).read_bytes()
+    try:
+        tekst = dane.decode("utf-8")
+    except UnicodeDecodeError:
+        return dane
+    nowy = _wstaw(tekst) if zastepczy else tekst
+    for sciezki, z, na in zast["zamiany"]:
+        if klucz in sciezki and z in nowy:
+            nowy = nowy.replace(z, _wstaw(na))
+    return dane if nowy == tekst else nowy.encode("utf-8")
+
+
+def skanuj(sciezki: list[str], korzen: Path = KORZEN, r=None, zast: dict | None = None) -> list[str]:
     r = r or reguly()
+    zast = zastepstwa(korzen) if zast is None else zast
     trafienia = []
     for s in sciezki:
-        dane = (korzen / s).read_bytes()
+        dane = tresc(s, korzen, zast)
         try:
             tekst = dane.decode("utf-8")
         except UnicodeDecodeError:
@@ -186,11 +239,12 @@ def wersja_domyslna(korzen: Path = KORZEN) -> str:
     return w.stdout.strip() or datetime.date.today().strftime("%Y.%m.%d")
 
 
-def spakuj(sciezki: list[str], wersja: str, korzen: Path = KORZEN) -> bytes:
+def spakuj(sciezki: list[str], wersja: str, korzen: Path = KORZEN, zast: dict | None = None) -> bytes:
     """Archiwum tar.gz z jednym katalogiem `cv-match-<wersja>/`; te same pliki dają ten sam bajt w bajt wynik."""
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,40}", wersja):
         raise BladWydania(f"Numer wersji ma niedozwolone znaki: {wersja!r}")
     przedrostek, bufor = f"cv-match-{wersja}/", io.BytesIO()
+    zast = zastepstwa(korzen) if zast is None else zast
 
     def dodaj(tar, nazwa: str, dane: bytes, wykonywalny: bool) -> None:
         info = tarfile.TarInfo(przedrostek + nazwa)
@@ -202,7 +256,7 @@ def spakuj(sciezki: list[str], wersja: str, korzen: Path = KORZEN) -> bytes:
         dodaj(tar, PLIK_WERSJI, (wersja + "\n").encode(), False)
         for s in sciezki:
             p = korzen / s
-            dodaj(tar, s, p.read_bytes(), bool(p.stat().st_mode & 0o111) or s.startswith("bin/"))
+            dodaj(tar, s, tresc(s, korzen, zast), bool(p.stat().st_mode & 0o111) or s.startswith("bin/"))
     return bufor.getvalue()
 
 
@@ -212,14 +266,15 @@ def zbuduj(wyjscie: Path, wersja: str, korzen: Path = KORZEN, sciezki: list[str]
     for wymagany in ("bin/instaluj.sh", "bin/cv-match", "requirements.txt", "automat/instaluj.py"):
         if wymagany not in wybrane:
             raise BladWydania(f"W paczce brakuje wymaganego pliku {wymagany}")
-    trafienia = skanuj(wybrane, korzen, r)
+    zast = zastepstwa(korzen)
+    trafienia = skanuj(wybrane, korzen, r, zast)
     if trafienia:
         raise BladWydania("Skan danych prywatnych zatrzymał wydanie:\n  " + "\n  ".join(trafienia))
-    archiwum = spakuj(wybrane, wersja, korzen)
+    archiwum = spakuj(wybrane, wersja, korzen, zast)
     wyjscie.mkdir(parents=True, exist_ok=True)
     (wyjscie / ARCHIWUM).write_bytes(archiwum)
     (wyjscie / SUMA).write_text(f"{hashlib.sha256(archiwum).hexdigest()}  {ARCHIWUM}\n", encoding="utf-8")
-    (wyjscie / INSTALATOR).write_bytes((korzen / "bin" / "instaluj.sh").read_bytes())
+    (wyjscie / INSTALATOR).write_bytes(tresc("bin/instaluj.sh", korzen, zast))  # ta sama wersja co w archiwum i skanie
     (wyjscie / LISTA).write_text("\n".join([PLIK_WERSJI, *wybrane]) + "\n", encoding="utf-8")
     return wybrane
 
